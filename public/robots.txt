@@ -1,0 +1,16 @@
+# SSGA CAs - Robots.txt
+User-agent: *
+Allow: /
+
+# Disallow admin and private paths
+Disallow: /admin/
+Disallow: /api/
+Disallow: /_next/
+Disallow: /*.json$
+Disallow: /*.xml$
+
+# Sitemap
+Sitemap: https://ssgacas.com/sitemap.xml
+
+# Host
+Host: https://ssgacas.com
