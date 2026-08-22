@@ -42,7 +42,7 @@ export const metadata = {
         card: "summary_large_image",
         title: "SSGA CAs | Chartered Accountants | Audit, Tax & Advisory Services",
         description: "SSGA CAs - Leading Chartered Accountants firm providing comprehensive audit, taxation, corporate compliance, international taxation, NRI services, and business advisory.",
-        images: ["/assets/images/logo/logo3.png"],
+        images: ["/assets/images/logo/ssgaca-logo.svg"],
     },
     verification: {
         google: "[SSGA TO PROVIDE GOOGLE VERIFICATION CODE]",

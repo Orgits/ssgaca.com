@@ -162,7 +162,7 @@ export default function AboutPage() {
                     </div>
                     {/*===== MISSION END=======*/}
                     {/*===== VISION & VALUES=======*/}
-                    <div className="vission-section-area section-padding5">
+                    <div className="vission-section-area section-padding5" style={{ paddingTop: '60px', paddingBottom: '40px' }}>
                         <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor24" />
                         <div className="container">
                             <div className="row align-items-center">
@@ -248,7 +248,7 @@ export default function AboutPage() {
                     </div>
                     {/*===== VISION END=======*/}
                     {/*===== TEAM SECTION=======*/}
-                    <div className="team1-section-area section-padding8">
+                    <div className="team1-section-area section-padding5" style={{ paddingTop: '40px', paddingBottom: '60px' }}>
                         <div className="container">
                             <div className="row">
                                 <div className="col-lg-12">
