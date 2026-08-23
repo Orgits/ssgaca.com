@@ -34,7 +34,6 @@ export const metadata = {
 const industries = [
     {
         name: "Manufacturing & Industrial",
-        href: "/industries/manufacturing",
         description: "Audit, tax, and compliance solutions for manufacturers dealing with complex supply chains, inventory valuation, and regulatory requirements.",
         services: [
             "Statutory & Internal Audit for manufacturing entities",
@@ -47,7 +46,6 @@ const industries = [
     },
     {
         name: "Technology & IT Services",
-        href: "/industries/technology",
         description: "Specialized advisory for tech companies on transfer pricing, international taxation, revenue recognition, and startup compliance.",
         services: [
             "Transfer pricing for software/IT services",
@@ -60,7 +58,6 @@ const industries = [
     },
     {
         name: "Financial Services",
-        href: "/industries/financial-services",
         description: "Regulatory compliance, risk assessment, and audit services for NBFCs, fintech companies, and financial intermediaries.",
         services: [
             "RBI regulatory compliance and reporting",
@@ -73,7 +70,6 @@ const industries = [
     },
     {
         name: "Real Estate & Construction",
-        href: "/industries/real-estate",
         description: "Tax structuring, GST compliance, capital gains advisory, and project finance support for real estate developers and contractors.",
         services: [
             "GST on construction services and works contracts",
@@ -86,7 +82,6 @@ const industries = [
     },
     {
         name: "Healthcare & Pharmaceuticals",
-        href: "/industries/healthcare",
         description: "Compliance, audit, and tax advisory for hospitals, pharma companies, and healthcare providers navigating complex regulations.",
         services: [
             "GST on healthcare services and exemptions",
@@ -99,7 +94,6 @@ const industries = [
     },
     {
         name: "Startups & E-Commerce",
-        href: "/industries/startups",
         description: "End-to-end support for company formation, fundraising compliance, ESOP structuring, and scale-up advisory for high-growth ventures.",
         services: [
             "Company/LLP incorporation and compliance",
@@ -108,6 +102,30 @@ const industries = [
             "GST on e-commerce and marketplace models",
             "Angel tax (Section 56) advisory",
             "Virtual CFO and financial modeling"
+        ]
+    },
+    {
+        name: "Not-for-Profit & NGOs",
+        description: "Specialized compliance, FCRA registration, 12A/80G certification, and grant management for non-profit organizations and social enterprises.",
+        services: [
+            "FCRA registration and compliance",
+            "Section 12A/80G registration and renewal",
+            "Grant fund accounting and utilization",
+            "Form 10B/10BB audit and filing",
+            "Foreign contribution reporting",
+            "Governance and board advisory"
+        ]
+    },
+    {
+        name: "High Net-Worth Individuals (HNIs)",
+        description: "Personal tax planning, wealth structuring, succession planning, and cross-border tax advisory for high net-worth individuals and family offices.",
+        services: [
+            "Personal tax planning and optimization",
+            "Wealth and succession planning",
+            "Family office setup and compliance",
+            "Cross-border tax and residency advisory",
+            "Real estate and investment structuring",
+            "Philanthropy and charitable giving"
         ]
     },
 ]
@@ -145,7 +163,7 @@ export default function IndustriesPage() {
                                                         {industry.services.map((service, sIndex) => (
                                                             <div className="col-lg-6 margin-b16" key={sIndex}>
                                                                 <div className="checkservice-area">
-                                                                    <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> {service}</p>
+                                                                    <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><i className="fa-solid fa-check text-primary me-2" /></span> {service}</p>
                                                                 </div>
                                                             </div>
                                                         ))}
@@ -163,6 +181,13 @@ export default function IndustriesPage() {
                                 ))}
                             </div>
                         </div>
+                    </div>
+                    {/*===== VIEW ALL INDUSTRIES LINK =====*/}
+                    <div className="text-center margin-b40" data-aos="fade-up" data-aos-duration={800}>
+                        <Link href="/industries/details" className="theme6-btn6 font-ks lineh-16 weight-700 color font-16 d-inline-flex align-items-center border rounded-pill px-4 py-3">
+                            View All Industries & Services
+                            <span className="ms-2"><i className="fa-solid fa-arrow-right" /></span>
+                        </Link>
                     </div>
                     {/*===== CTA STARST=======*/}
                     <div className="cta5-section-area section-padding4">

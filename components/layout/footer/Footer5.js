@@ -67,8 +67,8 @@ export default function Footer5() {
                                                         Study</Link></li>
                                                     <li><Link href="/blog2" className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block">Blog</Link>
                                                     </li>
-                                                    <li><Link href="/team" className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block">Team</Link>
-                                                    </li>
+<li><Link href="/about" className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block">Team</Link>
+</li>
                                                 </ul>
                                             </div>
                                         </div>

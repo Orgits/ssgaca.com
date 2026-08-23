@@ -89,6 +89,8 @@ export default function Contact2() {
                                                 </h1>
                                                 <p className="font-outfit font-16 lineh-26 color-17 weight-400 ">
                                                     <a href="https://maps.app.goo.gl/pDQNTLeuY7fXWarn8" target="_blank" rel="noopener noreferrer">Sahil Goyal & Co</a>
+                                                    <br />
+                                                    192, GF, Pocket D-2, Pocket 2, Sector 11, Rohini, Delhi, New Delhi, Delhi – 110085
                                                 </p>
                                             </div>
                                         </div>

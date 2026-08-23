@@ -37,7 +37,7 @@ const teamMembers = [
         name: "CA Sahil Goyal",
         role: "Managing Partner",
         expertise: "Audit & Assurance, Corporate Advisory",
-        image: "/assets/images/sectionimg/team1.png",
+        image: "/assets/images/team/CA Sahil Goel.JPG",
         linkedin: "#",
     },
     {
@@ -189,21 +189,29 @@ export default function AboutPage() {
                                         <span className="about3span font-ks lineh-16 font-16 weight-600 color-29 d-inline-block margin-b20">Our Mission</span>
                                         <h1 className="font-lora font-44 lineh-52 weight-600 color-29 margin-b24">Empowering Businesses Through Expert Guidance</h1>
                                         <p className="font-ks font-16 lineh-28 weight-500 color-30 margin-b20">To deliver exceptional professional services that empower businesses to achieve compliance, optimize tax efficiency, and drive sustainable growth through expert guidance and innovative solutions.</p>
-                                        <p className="font-ks font-16 lineh-28 weight-500 color-30 margin-b28">We are dedicated to achieving favorable results for our clients. Whether it's a complex tax matter, audit engagement, or strategic advisory, we strive for excellence in all aspects of our work.</p>
-                                        <ul className="margin-b32">
+                                        <p className="font-ks font-16 lineh-28 weight-500 color-30 margin-b32">We are dedicated to achieving favorable results for our clients. Whether it's a complex tax matter, audit engagement, or strategic advisory, we strive for excellence in all aspects of our work.</p>
+                                        
+                                        <span className="about3span font-ks lineh-16 font-16 weight-600 color-29 d-inline-block margin-b24">Core Values</span>
+                                        
+                                        <div className="row g-4 margin-b32">
                                             {coreValues.map((value, index) => (
-                                                <li key={index} className="font-ks font-16 lineh-28 weight-500 color-17 margin-b20 d-flex align-items-start">
-                                                    <span className="me-3 mt-1 flex-shrink-0">
-                                                        <img src={value.icon} alt="" width="20" height="20" />
-                                                    </span>
-                                                    <span>
-                                                        <strong className="color-29 d-block margin-b4">{value.title}</strong>
-                                                        {value.description}
-                                                    </span>
-                                                </li>
+                                                <div key={index} className="col-lg-6 col-md-6" data-aos="fade-up" data-aos-duration={800} data-aos-delay={index * 100}>
+                                                    <div className="value-card h-100 p-4 border rounded-4 bg-white shadow-sm hover-shadow transition-all">
+                                                        <div className="d-flex align-items-start gap-3">
+                                                            <div className="value-icon flex-shrink-0 d-inline-flex align-items-center justify-content-center rounded-circle" style={{ width: '56px', height: '56px', backgroundColor: 'rgba(37, 99, 235, 0.1)' }}>
+                                                                <i className="fa-solid fa-check text-primary" style={{ fontSize: '20px' }} />
+                                                            </div>
+                                                            <div>
+                                                                <h3 className="font-lora font-20 lineh-28 weight-600 color-29 margin-b8">{value.title}</h3>
+                                                                <p className="font-ks font-15 lineh-26 weight-400 color-30 margin-b0">{value.description}</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
                                             ))}
-                                        </ul>
-                                        <Link href="/services" className="theme6-btn6 font-ks lineh-16 weight-700 color font-16 d-inline-flex align-items-center">
+                                        </div>
+                                        
+                                        <Link href="/services" className="theme6-btn6 font-ks lineh-16 weight-700 color font-16 d-inline-flex align-items-center margin-t8">
                                             Explore Our Services
                                             <span className="ms-2"><i className="fa-solid fa-arrow-right" /></span>
                                         </Link>
@@ -229,7 +237,7 @@ export default function AboutPage() {
                                     <div key={index} className="col-lg-3 col-md-6" data-aos="fade-up" data-aos-duration={800} data-aos-delay={index * 100}>
                                         <div className="value-card h-100 p-4 text-center border rounded-4 bg-white shadow-sm hover-shadow transition-all">
                                             <div className="value-icon margin-b20 mx-auto d-inline-flex align-items-center justify-content-center rounded-circle" style={{ width: '72px', height: '72px', backgroundColor: 'rgba(37, 99, 235, 0.1)' }}>
-                                                <img src={value.icon} alt="" width="28" height="28" />
+                                                <i className="fa-solid fa-check text-primary" style={{ fontSize: '24px' }} />
                                             </div>
                                             <h3 className="font-lora font-22 lineh-30 weight-600 color-29 margin-b12">{value.title}</h3>
                                             <p className="font-ks font-15 lineh-26 weight-400 color-30">{value.description}</p>
@@ -286,18 +294,11 @@ export default function AboutPage() {
                                                 <p className="font-ks font-14 lineh-22 weight-400 color-30">{member.expertise}</p>
                                             </div>
                                         </div>
-                                    </div>
-                                ))}
-                            </div>
-                            <div className="text-center margin-t40" data-aos="fade-up" data-aos-duration={800}>
-                                <Link href="/team" className="theme6-btn6 font-ks lineh-16 weight-700 color font-16 d-inline-flex align-items-center border rounded-pill px-4 py-3">
-                                    View Full Team
-                                    <span className="ms-2"><i className="fa-solid fa-arrow-right" /></span>
-                                </Link>
-                            </div>
-                        </div>
-                    </div>
-
+                                     </div>
+                                 ))}
+                             </div>
+                         </div>
+                     </div>
                     {/*===== APPROACH / METHODOLOGY SECTION =====*/}
                     <div className="approach-section-area section-padding5">
                         <div className="container">

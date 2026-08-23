@@ -94,34 +94,35 @@ export default function ContactPage() {
                                                 </div>
                                             </div>
                                             <div className="col-lg-6">
-                                                <div className="contact-padding">
-                                                    <div className="contact2-auhtor-section contacrtblogbg">
-                                                        <div className="clock-area">
-                                                            <img src="/assets/images/icons/clock1.svg" alt="" />
-                                                        </div>
-                                                        <div className="contact-location">
-                                                            <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">Visit Our Office</h1>
-                                                            <p className="font-ks font-16 lineh-26 color-30 weight-500 ">
-                                                                [SSGA TO PROVIDE ADDRESS]
-                                                            </p>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                                <div className="contact-padding margin-t">
-                                                    <div className="contact2-auhtor-section contacblogbg contacrtblogbg">
-                                                        <div className="clock-area">
-                                                            <img src="/assets/images/icons/phone4.svg" alt="" />
-                                                        </div>
-                                                        <div className="contact-location">
-                                                            <h1 className="font-20 font-lora lineh-24 color weight-600 margin-b">Call Us</h1>
-                                                            <p className="font-ks font-16 lineh-26 color weight-400 ">
-                                                                <a href="tel:+911234567890" className="color">
-                                                                    +91 12345 67890
-                                                                </a>
-                                                            </p>
-                                                        </div>
-                                                    </div>
-                                                </div>
+<div className="contact-padding">
+                                                     <div className="contact2-auhtor-section contacrtblogbg">
+                                                         <div className="clock-area">
+                                                             <img src="/assets/images/icons/clock1.svg" alt="" />
+                                                         </div>
+                                                         <div className="contact-location">
+                                                             <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">Visit Our Office</h1>
+                                                             <p className="font-ks font-16 lineh-26 color-30 weight-500 ">
+                                                                 Sahil Goyal & Co<br />
+                                                                 192, GF, Pocket D-2, Pocket 2, Sector 11, Rohini, Delhi, New Delhi, Delhi – 110085
+                                                             </p>
+                                                         </div>
+                                                     </div>
+                                                 </div>
+<div className="contact-padding margin-t">
+                                                     <div className="contact2-auhtor-section contacblogbg contacrtblogbg">
+                                                         <div className="clock-area">
+                                                             <img src="/assets/images/icons/phone4.svg" alt="" />
+                                                         </div>
+                                                         <div className="contact-location">
+                                                             <h1 className="font-20 font-lora lineh-24 color weight-600 margin-b">Call Us</h1>
+                                                             <p className="font-ks font-16 lineh-26 color weight-400 ">
+                                                                 <a href="tel:+919953856288" className="color">
+                                                                     +91 99538 56288
+                                                                 </a>
+                                                             </p>
+                                                         </div>
+                                                     </div>
+                                                 </div>
                                                 <div className="contact-padding margin-t ">
                                                     <div className="contact2-auhtor-section contacrtblogbg">
                                                         <div className="clock-area">
@@ -147,7 +148,7 @@ export default function ContactPage() {
                                     <div className="map-section-area">
                                         <div className="mapouter">
                                             <div className="gmap_canvas">
-                                                <iframe className="gmap_iframe" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3769.5!2d77.0!3d28.6!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjfCsDM2JzAwLjQiTiA3N8KwMDBaMDAuMCJF!5e0!3m2!1sen!2sin!4v1234567890" title="SSGA CAs Location" allowFullScreen></iframe>
+                                                <iframe className="gmap_iframe" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3498.5943234590445!2d77.10725207538475!3d28.731667375610808!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d013694652203%3A0x4fb2ab89e8996c72!2sSahil%20Goyal%20%26%20Co!5e0!3m2!1sen!2sin!4v1787424266324!5m2!1sen!2sin" width="600" height="450" style={{ border: 0 }} allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
                                             </div>
                                         </div>
                                     </div>

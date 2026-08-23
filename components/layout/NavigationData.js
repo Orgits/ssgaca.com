@@ -113,5 +113,5 @@ export const mobileMenuContactInfo = {
     phoneHref: "tel:+919953856288",
     email: "info@ssgacas.com",
     emailHref: "mailto:info@ssgacas.com",
-    address: "[SSGA TO PROVIDE ADDRESS]",
+    address: "Sahil Goyal & Co, 192, GF, Pocket D-2, Pocket 2, Sector 11, Rohini, Delhi, New Delhi, Delhi – 110085",
 };

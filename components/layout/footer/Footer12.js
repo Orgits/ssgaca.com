@@ -61,8 +61,8 @@ export default function Footer12() {
                                                         Study</Link></li>
                                                     <li><Link href="/blogmiddle" className="font-outfit font-16 lineh-16 color-21 weight-400 margin-t d-inline-block">Blog</Link>
                                                     </li>
-                                                    <li><Link href="/team" className="font-outfit font-16 lineh-16 color-21 weight-400 margin-t d-inline-block">Team</Link>
-                                                    </li>
+<li><Link href="/about" className="font-outfit font-16 lineh-16 color-21 weight-400 margin-t d-inline-block">Team</Link>
+</li>
                                                 </ul>
                                             </div>
                                         </div>

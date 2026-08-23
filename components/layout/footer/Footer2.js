@@ -65,7 +65,7 @@ export default function Footer2() {
                                             </div>
                                             <div className="email4 margin-t">
                                                 <img src="/assets/images/icons/location3.svg" alt="" />
-                                                <a href="https://maps.app.goo.gl/pDQNTLeuY7fXWarn8" target="_blank" rel="noopener noreferrer" className="font-16 lineh-24 color-21 weight-400 font-outfit">Sahil Goyal & Co, [ADDRESS FROM MAP]</a>
+                                                <a href="https://maps.app.goo.gl/pDQNTLeuY7fXWarn8" target="_blank" rel="noopener noreferrer" className="font-16 lineh-24 color-21 weight-400 font-outfit">Sahil Goyal & Co, 192, GF, Pocket D-2, Pocket 2, Sector 11, Rohini, Delhi, New Delhi, Delhi – 110085</a>
                                             </div>
                                             <div className="email4 margin-t">
                                                 <img src="/assets/images/icons/phone5.svg" alt="" />

@@ -95,21 +95,23 @@ export default function ContactPage() {
                                                 </div>
                                             </div>
                                             <div className="col-lg-6">
-                                                <div className="contact-padding">
-                                                    <div className="contact2-auhtor-section contacrtblogbg">
-                                                        <div className="clock-area">
-                                                            <img src="/assets/images/icons/clock1.svg" alt="" />
-                                                        </div>
-                                                        <div className="contact-location">
-                                                            <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">Visit Our Office</h1>
-                                                            <p className="font-ks font-16 lineh-26 color-30 weight-500 ">
-                                                                <a href="https://maps.app.goo.gl/pDQNTLeuY7fXWarn8" target="_blank" rel="noopener noreferrer" className="font-ks font-16 lineh-26 color-30 weight-500 ">
-                                                                Sahil Goyal & Co
-                                                            </a>
-                                                            </p>
-                                                        </div>
-                                                    </div>
-                                                </div>
+<div className="contact-padding">
+                                                     <div className="contact2-auhtor-section contacrtblogbg">
+                                                         <div className="clock-area">
+                                                             <img src="/assets/images/icons/clock1.svg" alt="" />
+                                                         </div>
+                                                         <div className="contact-location">
+                                                             <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">Visit Our Office</h1>
+                                                             <p className="font-ks font-16 lineh-26 color-30 weight-500 ">
+                                                                 <a href="https://maps.app.goo.gl/pDQNTLeuY7fXWarn8" target="_blank" rel="noopener noreferrer" className="font-ks font-16 lineh-26 color-30 weight-500 ">
+                                                                 Sahil Goyal & Co
+                                                                 </a>
+                                                                 <br />
+                                                                 192, GF, Pocket D-2, Pocket 2, Sector 11, Rohini, Delhi, New Delhi, Delhi – 110085
+                                                             </p>
+                                                         </div>
+                                                     </div>
+                                                 </div>
                                                 <div className="contact-padding margin-t">
                                                     <div className="contact2-auhtor-section contacblogbg contacrtblogbg">
                                                         <div className="clock-area">
