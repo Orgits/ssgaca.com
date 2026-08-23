@@ -131,8 +131,8 @@ export default function ContactPage() {
                                                         <div className="contact-location">
                                                             <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">Email Us</h1>
                                                             <p className="font-ks font-16 lineh-26 color-30 weight-400 ">
-                                                                <a href="mailto:info@ssgacas.com" className="color-17">
-                                                                    info@ssgacas.com
+                                                                <a href="mailto:info@ssgaca.com" className="color-17">
+                                                                    info@ssgaca.com
                                                                 </a>
                                                             </p>
                                                         </div>
@@ -194,7 +194,7 @@ export default function ContactPage() {
                                                         </h2>
                                                         <div id="collapseTwo" className={isActive.key == 2 ? "accordion-collapse collapse show" : "accordion-collapse collapse"} data-bs-parent="#accordionExample">
                                                             <div className="accordion-body">
-                                                                <p className="font-ks font-16 lineh-26 weight-500 color-30 ">You can schedule a consultation by filling out the contact form on this page, calling us at +91 12345 67890, or emailing info@ssgacas.com. Our team will respond within 30 minutes during business hours.</p>
+                                                                <p className="font-ks font-16 lineh-26 weight-500 color-30 ">You can schedule a consultation by filling out the contact form on this page, calling us at +91 12345 67890, or emailing info@ssgaca.com. Our team will respond within 30 minutes during business hours.</p>
                                                             </div>
                                                         </div>
                                                     </div>

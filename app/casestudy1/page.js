@@ -6,7 +6,7 @@ export default function Home() {
     return (
         <>
 
-            <Layout headerStyle={1} footerStyle={1} breadcrumbTitle="Case Study">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Case Study">
                 <div>
                     <div className="casestudy-section-area section-padding5">
                         <div className="container">

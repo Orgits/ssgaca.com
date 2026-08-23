@@ -51,7 +51,7 @@ export default function Footer9() {
                                                 <div className="image5">
                                                     <img src="/assets/images/icons/email5.png" alt="" />
                                                 </div>
-                                                <Link href="/mailto:info@taxvice.com" className="font-ks font-16 lineh-24 weight-500 colorhp1">info@taxvice.com</Link>
+                                                <Link href="/mailto:info@ssgaca.com" className="font-ks font-16 lineh-24 weight-500 colorhp1">info@ssgaca.com</Link>
                                             </div>
                                             <div className="location-icon4 margin-t">
                                                 <div className="imgge5">

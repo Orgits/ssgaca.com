@@ -106,7 +106,7 @@ export default function Contact7() {
                                             <div className="icons6list">
                                                 <h1 className="font-20 weight-600 color39 lineh-20 font-lora margin-b ts">Email us
                                                     today</h1>
-                                                <Link href="/mailto:info@taxvice.com" className="font-ks font-16 lineh-26 weight-500 colorhp1 ts">info@taxvice.com</Link>
+                                                <Link href="/mailto:info@ssgaca.com" className="font-ks font-16 lineh-26 weight-500 colorhp1 ts">info@ssgaca.com</Link>
                                                 <br />
                                                 <Link href="/mailto:Consult@gmail.com" className="font-ks font-16 lineh-26 weight-500 colorhp1 ts">Consult@gmail.com</Link>
                                             </div>

@@ -51,7 +51,7 @@ export default function Footer8() {
                                             <h1 className="font-20 color39 lineh-20 font-ks margin-b24 weight-600">Contact Us</h1>
                                             <div className="email4">
                                                 <img src="/assets/images/icons/email5.png" alt="" />
-                                                <Link href="/mailto:info@taxvice.com" className="font-16 lineh-24 colorhp1 weight-500 font-ks">info@taxvice.com</Link>
+                                                <Link href="/mailto:info@ssgaca.com" className="font-16 lineh-24 colorhp1 weight-500 font-ks">info@ssgaca.com</Link>
                                             </div>
                                             <span className="location-fooetr ">
                                                 <img src="/assets/images/icons/location4.svg" alt="" className="heightwidth" />

@@ -107,7 +107,7 @@ export default function Contact5() {
                                             <div className="icons6list">
                                                 <h1 className="font-20 weight-600 colorwel lineh-20 font-lora margin-b ts">Email us
                                                     today</h1>
-                                                <Link href="/mailto:info@taxvice.com" className="font-nunito font-16 lineh-26 weight-500 color-nuni ts">info@taxvice.com</Link>
+                                                <Link href="/mailto:info@ssgaca.com" className="font-nunito font-16 lineh-26 weight-500 color-nuni ts">info@ssgaca.com</Link>
                                                 <br />
                                                 <Link href="/mailto:Consult@gmail.com" className="font-nunito font-16 lineh-26 weight-500 color-nuni ts">Consult@gmail.com</Link>
                                             </div>

@@ -35,7 +35,7 @@ export default function About11() {
                                     </div>
                                 </div>
                                 <div className="aboutcounter-area" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={600}>
-                                    <h1 className="font-40 font-outfit lineh-40 color"><CounterUp count={15} /></h1>
+                                    <h1 className="font-40 font-outfit lineh-40 color"><CounterUp count={9} /></h1>
                                     <p className="font-16 lineh-26 weight-400 color font-outfit">Years of Experience</p>
                                 </div>
                             </div>

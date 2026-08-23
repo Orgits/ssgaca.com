@@ -13,7 +13,7 @@ export default function About10() {
                             <div className="about10-images" data-aos="zoom-out" data-aos-duration={1200}>
                                 <img src="/assets/images/sectionimg/aboutauthor1.png" alt="" />
                                 <div className="experiance-area" data-aos="fade-left" data-aos-duration={1200}>
-                                    <h1 className="font-44 font-lora weight-600 color margin-b10"><CounterUp count={15} />
+                                    <h1 className="font-44 font-lora weight-600 color margin-b10"><CounterUp count={9} />
                                     </h1>
                                     <p className="font-ks lineh-16 font-16 weight-500 color">Years of Experience</p>
                                 </div>

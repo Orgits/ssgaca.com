@@ -213,7 +213,7 @@ const industries = [
 export default function IndustriesDetailsPage() {
     return (
         <>
-            <Layout headerStyle={1} footerStyle={1} breadcrumbTitle="Industries We Serve">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Industries We Serve">
                 <div>
                     <div className="serviceleft-section-area section-padding5">
                         <div className="container">
@@ -223,7 +223,7 @@ export default function IndustriesDetailsPage() {
                                         <img src="/assets/images/sectionimg/servicev1img1.png" alt="Industries We Serve" />
                                         <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">Industries We Serve</h1>
                                         <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">SSGA CAs provides specialized audit, tax, and advisory services across diverse industries. Our professionals combine technical excellence with deep sector-specific insights to deliver tailored solutions that address the unique challenges and opportunities of each industry.</p>
-                                        <p className="font-ks font-16 lineh-26 weight-500 color-30">With 15+ years of experience serving 500+ clients across 10+ industries, we understand the regulatory landscape, operational complexities, and strategic imperatives that define each sector. Our integrated approach ensures that industry-specific nuances are considered in every engagement.</p>
+                                        <p className="font-ks font-16 lineh-26 weight-500 color-30">With 9+ years of experience serving 500+ clients across 10+ industries, we understand the regulatory landscape, operational complexities, and strategic imperatives that define each sector. Our integrated approach ensures that industry-specific nuances are considered in every engagement.</p>
                                         <div className="border30" />
                                         <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">Sector-Specific Expertise</h1>
                                         <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b24">Our industry coverage spans traditional and emerging sectors, each supported by dedicated professionals with deep domain knowledge:</p>
@@ -306,7 +306,7 @@ export default function IndustriesDetailsPage() {
                                     <div className="needed-section margin-t32">
                                         <h1 className="font-lora font-24 lineh-30 weight-600 color-29 margin-b24">Need Industry-Specific Advisory?</h1>
                                         <Link href="tel:+919953856288" className="font-16 weight-700 color font-ks lineh-16 d-block margin-b16"><img src="/assets/images/icons/phone9.svg" alt="" className="me-2" />+91 99538 56288</Link>
-                                        <Link href="mailto:info@ssgacas.com" className="font-16 weight-500 color-30 font-ks lineh-16 d-block"><img src="/assets/images/icons/email4.svg" alt="" className="me-2" />info@ssgacas.com</Link>
+                                        <Link href="mailto:info@ssgaca.com" className="font-16 weight-500 color-30 font-ks lineh-16 d-block"><img src="/assets/images/icons/email4.svg" alt="" className="me-2" />info@ssgaca.com</Link>
                                     </div>
                                     <div className="quito-contact margin-t32">
                                         <h1 className="font-24 lineh-24 weight-600 color-29 font-lora margin-b20">Request a Consultation</h1>

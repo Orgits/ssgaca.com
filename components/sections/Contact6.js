@@ -110,7 +110,7 @@ export default function Contact6() {
                                                 <div className="contact-location">
                                                     <h1 className="font-20 font-lora lineh-24 color-h7 weight-600 margin-b ts">Email
                                                         us today</h1>
-                                                    <p className="font-ks font-16 lineh-26 color-hp weight-400 ts"><Link href="/mailto:info@taxvice.com" className="color-17 ts">info@taxvice.com</Link></p>
+                                                    <p className="font-ks font-16 lineh-26 color-hp weight-400 ts"><Link href="/mailto:info@ssgaca.com" className="color-17 ts">info@ssgaca.com</Link></p>
                                                 </div>
                                             </div>
                                         </div>

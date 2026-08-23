@@ -103,7 +103,7 @@ export default function Footer3() {
                                 <div className="law-firm-list">
                                     <ul>
                                         <li><Link href="/tel:123-456-7890" className="font-16 font-ks lineh-16 weight-500 color-21 margin-t"> <img src="/assets/images/icons/phone2.png" alt="" />123-456-7890 </Link></li>
-                                        <li><Link href="mailto:info@ssgacas.com" className="font-16 font-ks lineh-16 weight-500 color-21 margin-t"><img src="/assets/images/icons/email2.svg" alt="" />info@ssgacas.com </Link></li>
+                                        <li><Link href="mailto:info@ssgaca.com" className="font-16 font-ks lineh-16 weight-500 color-21 margin-t"><img src="/assets/images/icons/email2.svg" alt="" />info@ssgaca.com </Link></li>
                                     </ul>
                                     <span className="location-fooetr">
                                         <img src="/assets/images/icons/location2.png" alt="" />

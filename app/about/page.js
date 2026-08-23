@@ -4,7 +4,7 @@ import Link from "next/link";
 
 export const metadata = {
     title: "About SSGA CAs | Leading Chartered Accountants Firm",
-    description: "Learn about SSGA CAs - a premier Chartered Accountants firm with 15+ years of experience, 500+ clients served, and a team of 25+ professionals delivering excellence in audit, tax, and advisory services.",
+    description: "Learn about SSGA CAs - a premier Chartered Accountants firm with 9+ years of experience, 500+ clients served, and a team of 25+ professionals delivering excellence in audit, tax, and advisory services.",
     keywords: ["About SSGA CAs", "Chartered Accountants Firm", "Audit Firm India", "Tax Advisory Firm", "CA Firm", "Professional Services"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
@@ -133,7 +133,7 @@ export default function AboutPage() {
                                                 <div className="col-lg-6 col-md-6">
                                                     <div className="counter3-boxarea4 text-center p-3">
                                                         <div className="counter4-boxarea4">
-                                                            <h1 className="font-lora font-40 lineh-40 color-29 margin-b weight-600"><CounterUp count={15} />+</h1>
+                                                            <h1 className="font-lora font-40 lineh-40 color-29 margin-b weight-600"><CounterUp count={9} />+</h1>
                                                             <p className="font-ks font-16 lineh-16 weight-500 color-30">Years of Experience</p>
                                                         </div>
                                                     </div>

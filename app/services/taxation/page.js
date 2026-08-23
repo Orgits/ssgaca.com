@@ -75,7 +75,7 @@ export default function TaxationPage() {
 
     return (
         <>
-            <Layout headerStyle={1} footerStyle={1} breadcrumbTitle="Taxation & Litigation">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Taxation & Litigation">
                 <div>
                     <div className="serviceleft-section-area section-padding5">
                         <div className="container">
@@ -164,7 +164,7 @@ export default function TaxationPage() {
                                     <div className="needed-section margin-t32">
                                         <h1 className="font-lora font-24 lineh-30 weight-600 color-29 margin-b24">If You Need Any Help Contact With Us</h1>
                                         <Link href="tel:+919953856288" className="font-16 weight-700 color fon-ks lineh-16 d-block margin-b16"><img src="/assets/images/icons/phone9.svg" alt="" className="me-2" />+91 99538 56288</Link>
-                                        <Link href="mailto:info@ssgacas.com" className="font-16 weight-500 color-30 fon-ks lineh-16 d-block"><img src="/assets/images/icons/email4.svg" alt="" className="me-2" />info@ssgacas.com</Link>
+                                        <Link href="mailto:info@ssgaca.com" className="font-16 weight-500 color-30 fon-ks lineh-16 d-block"><img src="/assets/images/icons/email4.svg" alt="" className="me-2" />info@ssgaca.com</Link>
                                     </div>
                                     <div className="quito-contact margin-t32">
                                         <h1 className="font-24 lineh-24 weight-600 color-29 font-lora margin-b20">Get A Free Quote</h1>
@@ -339,7 +339,7 @@ export default function TaxationPage() {
                                                                 </h2>
                                                                 <div id="collapseEight" className={isActive.key == 8 ? "accordion-collapse collapse show" : "accordion-collapse collapse"} data-bs-parent="#accordionExample">
                                                                     <div className="accordion-body">
-                                                                        <p className="font-ks font-16 lineh-26 weight-500 color-30">Contact us through our website, call +91 99538 56288, or email info@ssgacas.com. We'll schedule a discovery meeting to understand your tax requirements, propose a tailored engagement plan with scope and fees, and commence services upon agreement.</p>
+                                                                        <p className="font-ks font-16 lineh-26 weight-500 color-30">Contact us through our website, call +91 99538 56288, or email info@ssgaca.com. We'll schedule a discovery meeting to understand your tax requirements, propose a tailored engagement plan with scope and fees, and commence services upon agreement.</p>
                                                                     </div>
                                                                 </div>
                                                             </div>

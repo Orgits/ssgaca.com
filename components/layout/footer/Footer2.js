@@ -60,7 +60,7 @@ export default function Footer2() {
                                             <h1 className="font-20 color-21 lineh-20 font-outfit margin-b24 weight-600">Contact Us</h1>
                                             <div className="email4">
                                                 <img src="/assets/images/icons/email4.svg" alt="" />
-                                                <Link href="mailto:info@ssgacas.com" className="font-16 lineh-24 color-21 weight-400 font-outfit">info@ssgacas.com</Link>
+                                                <Link href="mailto:info@ssgaca.com" className="font-16 lineh-24 color-21 weight-400 font-outfit">info@ssgaca.com</Link>
                                             </div>
                                             <div className="email4 margin-t">
                                                 <img src="/assets/images/icons/location3.svg" alt="" />

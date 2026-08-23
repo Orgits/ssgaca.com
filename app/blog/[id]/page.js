@@ -17,7 +17,7 @@ export default function BlogDetails() {
 
     return (
         <>
-            <Layout headerStyle={1} footerStyle={1} breadcrumbTitle="Blog Middle">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Blog Middle">
                 {blogPost && (
                     <>
 

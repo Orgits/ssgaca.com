@@ -115,7 +115,7 @@ export default function Contact2() {
                                             <div className="contact-location">
                                                 <h1 className="font-20 font-outfit lineh-24 color-17 weight-600 margin-b">Email us
                                                     today</h1>
-                                                <p className="font-outfit font-16 lineh-26 color-17 weight-400 "><Link href="mailto:info@ssgacas.com" className="color-17">info@ssgacas.com</Link></p>
+                                                <p className="font-outfit font-16 lineh-26 color-17 weight-400 "><Link href="mailto:info@ssgaca.com" className="color-17">info@ssgaca.com</Link></p>
                                             </div>
                                         </div>
                                     </div>

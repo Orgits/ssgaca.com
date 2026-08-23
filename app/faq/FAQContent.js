@@ -10,7 +10,7 @@ const faqs = [
     },
     {
         question: "How can I schedule a consultation?",
-        answer: "You can schedule a consultation by filling out the contact form on our Contact page, calling us at +91 99538 56288, or emailing info@ssgacas.com. Our team will respond within 30 minutes during business hours."
+        answer: "You can schedule a consultation by filling out the contact form on our Contact page, calling us at +91 99538 56288, or emailing info@ssgaca.com. Our team will respond within 30 minutes during business hours."
     },
     {
         question: "What industries do you specialize in?",

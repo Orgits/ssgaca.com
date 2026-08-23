@@ -57,7 +57,7 @@ export default function Conatact1() {
                                         </div>
                                         <div className="location-text">
                                             <p className="font-20 font-ks lineh-20 color weight-700 margin-b">Email Address</p>
-<Link href="mailto:info@ssgacas.com" className="font-16 lineh-26 font-ks weight-500 color">info@ssgacas.com</Link>
+<Link href="mailto:info@ssgaca.com" className="font-16 lineh-26 font-ks weight-500 color">info@ssgaca.com</Link>
                                         </div>
                                     </div>
                                 </div>

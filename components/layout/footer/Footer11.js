@@ -73,11 +73,11 @@ export default function Footer11() {
                                             </h1>
                                             <div className="email4">
                                                 <img src="/assets/images/icons/email4.svg" alt="" />
-                                                <Link href="/mailto:info@taxvice.com" className="font-16 lineh-24 color-21 weight-400 font-outfit">info@taxvice.com</Link>
+                                                <Link href="/mailto:info@ssgaca.com" className="font-16 lineh-24 color-21 weight-400 font-outfit">info@ssgaca.com</Link>
                                             </div>
                                             <div className="email4 margin-t">
                                                 <img src="/assets/images/icons/location3.svg" alt="" />
-                                                <Link href="/mailto:info@taxvice.com" className="font-16 lineh-24 color-21 weight-400 font-outfit">8708 Technology
+                                                <Link href="/mailto:info@ssgaca.com" className="font-16 lineh-24 color-21 weight-400 font-outfit">8708 Technology
                                                     Forest Pl Suite 125 -G, The Woodlands, TX 77381</Link>
                                             </div>
                                             <div className="email4 margin-t">

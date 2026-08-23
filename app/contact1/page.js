@@ -23,7 +23,7 @@ export default function Home() {
     return (
         <>
 
-            <Layout headerStyle={1} footerStyle={1} breadcrumbTitle="Contact Us">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Contact Us">
                 <div>
                     <div className="cotactinner-section-area section-padding5">
                         <div className="container">

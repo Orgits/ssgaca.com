@@ -7,7 +7,7 @@ export default function Home() {
     return (
         <>
 
-            <Layout headerStyle={1} footerStyle={1} breadcrumbTitle="Blogs">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Blogs">
                 <div>
                     <div className="cloginner-3-sevtion-area section-padding5">
                         <div className="container">
