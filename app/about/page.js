@@ -37,7 +37,7 @@ const teamMembers = [
         name: "CA Sahil Goyal",
         role: "Managing Partner",
         expertise: "Audit & Assurance, Corporate Advisory",
-        image: "/assets/images/team/CA Sahil Goel.JPG",
+        image: "/assets/images/sectionimg/team4.png",
         linkedin: "#",
     },
     {

@@ -88,10 +88,6 @@ export const navigationItems = [
         ],
     },
     {
-        label: "Who We Serve",
-        href: "/who-we-serve",
-    },
-    {
         label: "FAQ",
         href: "/faq",
     },
