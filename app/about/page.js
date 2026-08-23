@@ -30,362 +30,353 @@ export const metadata = {
         description: "Learn about SSGA CAs - a premier Chartered Accountants firm delivering excellence in audit, tax, and advisory services.",
         images: ["/assets/images/logo/logo3.png"],
     },
-}
+};
+
+const teamMembers = [
+    {
+        name: "CA Sahil Goyal",
+        role: "Managing Partner",
+        expertise: "Audit & Assurance, Corporate Advisory",
+        image: "/assets/images/sectionimg/team1.png",
+        linkedin: "#",
+    },
+    {
+        name: "CA Priya Sharma",
+        role: "Partner - Tax & Litigation",
+        expertise: "Direct Tax, International Taxation, Dispute Resolution",
+        image: "/assets/images/sectionimg/team2.png",
+        linkedin: "#",
+    },
+    {
+        name: "CA Rajesh Kumar",
+        role: "Partner - Audit & Assurance",
+        expertise: "Statutory Audit, Internal Audit, Risk Advisory",
+        image: "/assets/images/sectionimg/team3.png",
+        linkedin: "#",
+    },
+    {
+        name: "CA Amit Patel",
+        role: "Partner - International Tax",
+        expertise: "Transfer Pricing, Cross-Border Taxation, DTAA",
+        image: "/assets/images/sectionimg/team1.png",
+        linkedin: "#",
+    },
+];
+
+const coreValues = [
+    {
+        icon: "/assets/images/icons/check1.png",
+        title: "Integrity",
+        description: "Uncompromising honesty, transparency, and ethical conduct in every engagement we undertake.",
+    },
+    {
+        icon: "/assets/images/icons/check1.png",
+        title: "Excellence",
+        description: "Commitment to the highest standards of professional competence and service quality delivery.",
+    },
+    {
+        icon: "/assets/images/icons/check1.png",
+        title: "Client-Centricity",
+        description: "Deep understanding of client needs with tailored, practical solutions that drive real outcomes.",
+    },
+    {
+        icon: "/assets/images/icons/check1.png",
+        title: "Innovation",
+        description: "Leveraging technology and modern methodologies to deliver superior, efficient outcomes.",
+    },
+];
+
+const differentiators = [
+    {
+        title: "Cross-Domain Expertise",
+        description: "Integrated audit, tax, and advisory services under one roof for seamless, holistic solutions.",
+    },
+    {
+        title: "Proactive Approach",
+        description: "Identifying opportunities and risks before they become issues, not just reacting to them.",
+    },
+    {
+        title: "Global Perspective",
+        description: "International tax and compliance expertise for cross-border operations and expansions.",
+    },
+    {
+        title: "Technology-Driven",
+        description: "Modern tools and platforms for efficient, transparent, and collaborative service delivery.",
+    },
+];
 
 export default function AboutPage() {
     return (
         <>
             <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="About SSGA CAs">
                 <div>
-                    {/*===== ABOUT STARTS=======*/}
+                    {/*===== HERO / INTRO SECTION =====*/}
                     <div className="about3-section-area section-padding5">
                         <div className="container">
                             <div className="row align-items-center">
-                                <div className="col-lg-6">
+                                <div className="col-lg-6" data-aos="fade-right" data-aos-duration={1000}>
                                     <div className="about3-images1">
-                                        <img src="/assets/images/sectionimg/about3-img1.png" alt="SSGA CAs Team" />
+                                        <img src="/assets/images/sectionimg/about3-img1.png" alt="SSGA CAs Team" className="img-fluid" />
                                         <img src="/assets/images/elementor/elementor17.png" alt="" className="elementor-9 keyframe3" />
                                     </div>
                                 </div>
-                                <div className="col-lg-6">
+                                <div className="col-lg-6" data-aos="fade-left" data-aos-duration={1000}>
                                     <div className="about3-textarea1">
                                         <span className="about3span font-ks lineh-16 font-16 weight-600 color-29 d-inline-block margin-b24">About SSGA CAs</span>
-                                        <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20">Your Trusted Partner in Audit, Tax & Advisory</h1>
-                                        <p className="font-ks font-16 lineh-26 weight-500 color-30 ">SSGA CAs is a premier Chartered Accountants firm committed to delivering excellence in audit, taxation, corporate compliance, and business advisory services. With a team of experienced CAs, Company Secretaries, and CPAs, we serve clients across diverse industries with integrity, professionalism, and deep domain expertise.</p>
-                                        <div className="counter3-area3">
-                                            <div className="row">
+                                        <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b24">Your Trusted Partner in Audit, Tax & Advisory</h1>
+                                        <div className="margin-b24">
+                                            <p className="font-ks font-16 lineh-28 weight-500 color-30 margin-b20">SSGA CAs is a premier Chartered Accountants firm committed to delivering excellence in audit, taxation, corporate compliance, and business advisory services. With a team of experienced CAs, Company Secretaries, and CPAs, we serve clients across diverse industries with integrity, professionalism, and deep domain expertise.</p>
+                                            <p className="font-ks font-16 lineh-28 weight-500 color-30">Our approach combines technical excellence with practical business insights. We don't just ensure compliance—we help you identify opportunities, mitigate risks, and achieve your strategic objectives. From startups to established enterprises, from domestic operations to cross-border transactions, SSGA CAs is your trusted advisor at every stage of your business journey.</p>
+                                        </div>
+                                        <div className="counter3-area3 margin-b32">
+                                            <div className="row g-3">
                                                 <div className="col-lg-6 col-md-6">
-                                                    <div className="counter3-boxarea4 text-center margin-b20 margin-t32">
+                                                    <div className="counter3-boxarea4 text-center p-3">
                                                         <div className="counter4-boxarea4">
-                                                            <h1 className="font-lora font-40 lineh-40 color-29 margin-b weight-600">
-                                                                <CounterUp count={15} />+
-                                                            </h1>
+                                                            <h1 className="font-lora font-40 lineh-40 color-29 margin-b weight-600"><CounterUp count={15} />+</h1>
                                                             <p className="font-ks font-16 lineh-16 weight-500 color-30">Years of Experience</p>
                                                         </div>
                                                     </div>
                                                 </div>
                                                 <div className="col-lg-6 col-md-6">
-                                                    <div className="counter3-boxarea4 text-center margin-b20 margin-t32">
+                                                    <div className="counter3-boxarea4 text-center p-3">
                                                         <div className="counter4-boxarea4">
-                                                            <h1 className="font-lora font-40 lineh-40 color-29 margin-b weight-600">
-                                                                <CounterUp count={500} />+
-                                                            </h1>
+                                                            <h1 className="font-lora font-40 lineh-40 color-29 margin-b weight-600"><CounterUp count={500} />+</h1>
                                                             <p className="font-ks font-16 lineh-16 weight-500 color-30">Clients Served</p>
                                                         </div>
                                                     </div>
                                                 </div>
                                                 <div className="col-lg-6 col-md-6">
-                                                    <div className="counter3-boxarea4 text-center">
+                                                    <div className="counter3-boxarea4 text-center p-3">
                                                         <div className="counter4-boxarea4">
-                                                            <h1 className="font-lora font-40 lineh-40 color-29 margin-b weight-600">
-                                                                <CounterUp count={25} />+
-                                                            </h1>
+                                                            <h1 className="font-lora font-40 lineh-40 color-29 margin-b weight-600"><CounterUp count={25} />+</h1>
                                                             <p className="font-ks font-16 lineh-16 weight-500 color-30">Professional Team</p>
                                                         </div>
                                                     </div>
                                                 </div>
                                                 <div className="col-lg-6 col-md-6">
-                                                    <div className="counter3-boxarea4 text-center">
+                                                    <div className="counter3-boxarea4 text-center p-3">
                                                         <div className="counter4-boxarea4">
-                                                            <h1 className="font-lora font-40 lineh-40 color-29 margin-b weight-600">
-                                                                <CounterUp count={10} />+
-                                                            </h1>
+                                                            <h1 className="font-lora font-40 lineh-40 color-29 margin-b weight-600"><CounterUp count={10} />+</h1>
                                                             <p className="font-ks font-16 lineh-16 weight-500 color-30">Industries Served</p>
                                                         </div>
                                                     </div>
                                                 </div>
                                             </div>
                                         </div>
-                                        <Link href="/contact" className="theme6-btn6 font-ks lineh-16 weight-700 color font-16 margin-t32">
+                                        <Link href="/contact" className="theme6-btn6 font-ks lineh-16 weight-700 color font-16 margin-t16 d-inline-flex align-items-center">
                                             Get in Touch
-                                            <span>
-                                                <i className="fa-solid fa-arrow-right" />
-                                            </span>
+                                            <span className="ms-2"><i className="fa-solid fa-arrow-right" /></span>
                                         </Link>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
-                    {/*===== ABOUT END=======*/}
-                    {/*===== MISSION & VALUES =======*/}
-                    <div className="mission-area-starts section-padding5">
+
+                    {/*===== MISSION SECTION =====*/}
+                    <div className="mission-area-starts section-padding5 bg-light-gray">
                         <div className="container">
                             <div className="row align-items-center">
-                                <div className="col-lg-6">
+                                <div className="col-lg-6 order-lg-2" data-aos="fade-left" data-aos-duration={1000}>
                                     <div className="missionimg">
-                                        <img src="/assets/images/sectionimg/missionimg1.png" alt="SSGA CAs Mission" className="missionimg2" />
+                                        <img src="/assets/images/sectionimg/missionimg1.png" alt="SSGA CAs Mission" className="missionimg2 img-fluid" />
                                         <img src="/assets/images/elementor/elementor17.png" alt="" className="elementor-9 keyframe3" />
                                     </div>
                                 </div>
-                                <div className="col-lg-6">
+                                <div className="col-lg-6 order-lg-1" data-aos="fade-right" data-aos-duration={1000}>
                                     <div className="missiontextarea">
-                                        <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20">Our Mission</h1>
-                                        <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b">To deliver exceptional professional services that empower businesses to achieve compliance, optimize tax efficiency, and drive sustainable growth through expert guidance and innovative solutions.</p>
-                                        <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b">We are dedicated to achieving favorable results for our clients. Whether it's a complex tax matter, audit engagement, or strategic advisory, we strive for excellence in all aspects of our work.</p>
-                                        <ul>
-                                            <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
-                                                <span>
-                                                    <img src="/assets/images/icons/check1.png" alt="" />
-                                                </span>
-                                                Client-Focused Solutions and Results
-                                            </li>
-                                            <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
-                                                <span>
-                                                    <img src="/assets/images/icons/check1.png" alt="" />
-                                                </span>
-                                                Integrity, Ethics & Professional Independence
-                                            </li>
-                                            <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
-                                                <span>
-                                                    <img src="/assets/images/icons/check1.png" alt="" />
-                                                </span>
-                                                Technical Excellence with Practical Insights
-                                            </li>
-                                            <li className="font-ks font-16 lineh-16 weight-600 color-17">
-                                                <span>
-                                                    <img src="/assets/images/icons/check1.png" alt="" />
-                                                </span>
-                                                Long-Term Partnerships Built on Trust
-                                            </li>
+                                        <span className="about3span font-ks lineh-16 font-16 weight-600 color-29 d-inline-block margin-b20">Our Mission</span>
+                                        <h1 className="font-lora font-44 lineh-52 weight-600 color-29 margin-b24">Empowering Businesses Through Expert Guidance</h1>
+                                        <p className="font-ks font-16 lineh-28 weight-500 color-30 margin-b20">To deliver exceptional professional services that empower businesses to achieve compliance, optimize tax efficiency, and drive sustainable growth through expert guidance and innovative solutions.</p>
+                                        <p className="font-ks font-16 lineh-28 weight-500 color-30 margin-b28">We are dedicated to achieving favorable results for our clients. Whether it's a complex tax matter, audit engagement, or strategic advisory, we strive for excellence in all aspects of our work.</p>
+                                        <ul className="margin-b32">
+                                            {coreValues.map((value, index) => (
+                                                <li key={index} className="font-ks font-16 lineh-28 weight-500 color-17 margin-b20 d-flex align-items-start">
+                                                    <span className="me-3 mt-1 flex-shrink-0">
+                                                        <img src={value.icon} alt="" width="20" height="20" />
+                                                    </span>
+                                                    <span>
+                                                        <strong className="color-29 d-block margin-b4">{value.title}</strong>
+                                                        {value.description}
+                                                    </span>
+                                                </li>
+                                            ))}
                                         </ul>
-                                        <Link href="/services" className="theme6-btn6 font-ks lineh-16 weight-700 color font-16 margin-t32">
+                                        <Link href="/services" className="theme6-btn6 font-ks lineh-16 weight-700 color font-16 d-inline-flex align-items-center">
                                             Explore Our Services
-                                            <span>
-                                                <i className="fa-solid fa-arrow-right" />
-                                            </span>
+                                            <span className="ms-2"><i className="fa-solid fa-arrow-right" /></span>
                                         </Link>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
-                    {/*===== MISSION END=======*/}
-                    {/*===== VISION & VALUES=======*/}
-                    <div className="vission-section-area section-padding5" style={{ paddingTop: '60px', paddingBottom: '40px' }}>
+
+                    {/*===== VISION & VALUES SECTION =====*/}
+                    <div className="vission-section-area section-padding5">
                         <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor24" />
                         <div className="container">
-                            <div className="row align-items-center">
-                                <div className="col-lg-6">
-                                    <div className="vission-textarea">
-                                        <h1 className="font-48 lineh-56 font-lora weight-600 color-29 margin-b20">Our Vision & Values</h1>
-                                        <p className="font-16 lineh-26 weight-500 color-30 margin-b24">To be the most trusted and respected professional services firm in India, recognized for our unwavering commitment to client success, technical excellence, and ethical practice.</p>
-                                        <div className="border7 margin-b20" />
-                                        <div className="nav-section-area">
-                                            <ul className="nav nav-pills mb-3" id="pills-tab" role="tablist">
-                                                <li className="nav-item" role="presentation">
-                                                    <button className="nav-link active nav-btn1" id="pills-home-tab" data-bs-toggle="pill" data-bs-target="#pills-home" type="button" role="tab" aria-controls="pills-home" aria-selected="true">
-                                                        Our Vision
-                                                    </button>
-                                                </li>
-                                                <li className="nav-item" role="presentation">
-                                                    <button className="nav-link nav-btn1" id="pills-profile-tab" data-bs-toggle="pill" data-bs-target="#pills-profile" type="button" role="tab" aria-controls="pills-profile" aria-selected="false">
-                                                        Core Values
-                                                    </button>
-                                                </li>
-                                                <li className="nav-item" role="presentation">
-                                                    <button className="nav-link nav-btn1" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#pills-contact" type="button" role="tab" aria-controls="pills-contact" aria-selected="false">
-                                                        Why Choose SSGA CAs
-                                                    </button>
-                                                </li>
-                                            </ul>
-                                            <div className="tab-content" id="pills-tabContent">
-                                                <div className="tab-pane fade show active" id="pills-home" role="tabpanel" aria-labelledby="pills-home-tab" tabIndex={0}>
-                                                    <p className="font-ks font-16 weight-500 lineh-26 margin-b20 color-30">
-                                                        <span className="weight-700 color-29">Trusted Advisor:</span> To be the first choice for businesses seeking reliable, expert guidance across audit, tax, and advisory domains.
-                                                    </p>
-                                                    <p className="font-ks font-16 weight-500 lineh-26 color-30">
-                                                        <span className="weight-700 color-29">Excellence Delivered:</span> Consistently exceeding client expectations through technical rigor, innovative thinking, and proactive service delivery.
-                                                    </p>
-                                                </div>
-                                                <div className="tab-pane fade" id="pills-profile" role="tabpanel" aria-labelledby="pills-profile-tab" tabIndex={0}>
-                                                    <p className="font-ks font-16 weight-500 lineh-26 margin-b20 color-30">
-                                                        <span className="weight-700 color-29">Integrity:</span> Uncompromising honesty, transparency, and ethical conduct in every engagement.
-                                                    </p>
-                                                    <p className="font-ks font-16 weight-500 lineh-26 margin-b20 color-30">
-                                                        <span className="weight-700 color-29">Excellence:</span> Commitment to the highest standards of professional competence and service quality.
-                                                    </p>
-                                                    <p className="font-ks font-16 weight-500 lineh-26 margin-b20 color-30">
-                                                        <span className="weight-700 color-29">Client-Centricity:</span> Deep understanding of client needs with tailored, practical solutions.
-                                                    </p>
-                                                    <p className="font-ks font-16 weight-500 lineh-26 color-30">
-                                                        <span className="weight-700 color-29">Innovation:</span> Leveraging technology and modern methodologies to deliver superior outcomes.
-                                                    </p>
-                                                </div>
-                                                <div className="tab-pane fade" id="pills-contact" role="tabpanel" aria-labelledby="pills-contact-tab" tabIndex={0}>
-                                                    <p className="font-ks font-16 weight-500 lineh-26 margin-b20 color-30">
-                                                        <span className="weight-700 color-29">Cross-Domain Expertise:</span> Integrated audit, tax, and advisory services under one roof.
-                                                    </p>
-                                                    <p className="font-ks font-16 weight-500 lineh-26 margin-b20 color-30">
-                                                        <span className="weight-700 color-29">Proactive Approach:</span> Identifying opportunities and risks before they become issues.
-                                                    </p>
-                                                    <p className="font-ks font-16 weight-500 lineh-26 margin-b20 color-30">
-                                                        <span className="weight-700 color-29">Global Perspective:</span> International tax and compliance expertise for cross-border operations.
-                                                    </p>
-                                                    <p className="font-ks font-16 weight-500 lineh-26 color-30">
-                                                        <span className="weight-700 color-29">Technology-Driven:</span> Modern tools and platforms for efficient, transparent service delivery.
-                                                    </p>
-                                                </div>
+                            <div className="row">
+                                <div className="col-lg-12 text-center margin-b60" data-aos="fade-up" data-aos-duration={800}>
+                                    <span className="about3span font-ks lineh-16 font-16 weight-600 color-29 d-inline-block margin-b20">Vision & Values</span>
+                                    <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20">Guiding Principles That Define Us</h1>
+                                    <p className="font-ks font-16 lineh-28 weight-500 color-30 mx-auto" style={{ maxWidth: '720px' }}>To be the most trusted and respected professional services firm in India, recognized for our unwavering commitment to client success, technical excellence, and ethical practice.</p>
+                                </div>
+                            </div>
+                            <div className="row g-4 margin-b50">
+                                {coreValues.map((value, index) => (
+                                    <div key={index} className="col-lg-3 col-md-6" data-aos="fade-up" data-aos-duration={800} data-aos-delay={index * 100}>
+                                        <div className="value-card h-100 p-4 text-center border rounded-4 bg-white shadow-sm hover-shadow transition-all">
+                                            <div className="value-icon margin-b20 mx-auto d-inline-flex align-items-center justify-content-center rounded-circle" style={{ width: '72px', height: '72px', backgroundColor: 'rgba(37, 99, 235, 0.1)' }}>
+                                                <img src={value.icon} alt="" width="28" height="28" />
                                             </div>
+                                            <h3 className="font-lora font-22 lineh-30 weight-600 color-29 margin-b12">{value.title}</h3>
+                                            <p className="font-ks font-15 lineh-26 weight-400 color-30">{value.description}</p>
                                         </div>
-                                        <Link href="/contact" className="theme6-btn6 font-ks lineh-16 weight-700 color font-16 margin-t32">
-                                            Partner with Us
-                                            <span>
-                                                <i className="fa-solid fa-arrow-right" />
-                                            </span>
-                                        </Link>
                                     </div>
-                                </div>
-                                <div className="col-lg-6">
-                                    <div className="vissionimages">
-                                        <img src="/assets/images/sectionimg/vissionimg.png" alt="SSGA CAs Vision" />
-                                        <img src="/assets/images/elementor/elementor17.png" alt="" className="elementor-23 keyframe3" />
+                                ))}
+                            </div>
+                            <div className="border7 margin-b40 mx-auto" style={{ maxWidth: '200px' }} />
+                            <div className="row g-4 margin-b40">
+                                {differentiators.map((diff, index) => (
+                                    <div key={index} className="col-lg-3 col-md-6" data-aos="fade-up" data-aos-duration={800} data-aos-delay={index * 100}>
+                                        <div className="diff-card h-100 p-4 text-center border rounded-4 bg-white shadow-sm hover-shadow transition-all">
+                                            <h3 className="font-lora font-20 lineh-28 weight-600 color-29 margin-b12">{diff.title}</h3>
+                                            <p className="font-ks font-15 lineh-26 weight-400 color-30">{diff.description}</p>
+                                        </div>
                                     </div>
-                                </div>
+                                ))}
+                            </div>
+                            <div className="text-center" data-aos="fade-up" data-aos-duration={800}>
+                                <Link href="/contact" className="theme6-btn6 font-ks lineh-16 weight-700 color font-16 d-inline-flex align-items-center justify-content-center">
+                                    Partner with Us
+                                    <span className="ms-2"><i className="fa-solid fa-arrow-right" /></span>
+                                </Link>
                             </div>
                         </div>
                         <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor25" />
                     </div>
-                    {/*===== VISION END=======*/}
-                    {/*===== TEAM SECTION=======*/}
-                    <div className="team1-section-area section-padding5" style={{ paddingTop: '40px', paddingBottom: '60px' }}>
+
+                    {/*===== LEADERSHIP TEAM SECTION =====*/}
+                    <div className="team1-section-area section-padding5 bg-light-gray">
                         <div className="container">
                             <div className="row">
-                                <div className="col-lg-12">
-                                    <div className="team-section-textarea text-center margin-b60">
-                                        <span className="about3span font-ks lineh-16 font-16 weight-600 color-29 d-inline-block margin-b24">Our Leadership</span>
-                                        <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20 clienth2">
-                                            Meet Our Expert Team
-                                        </h1>
-                                    </div>
+                                <div className="col-lg-12 text-center margin-b60" data-aos="fade-up" data-aos-duration={800}>
+                                    <span className="about3span font-ks lineh-16 font-16 weight-600 color-29 d-inline-block margin-b20">Our Leadership</span>
+                                    <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20">Meet Our Expert Team</h1>
+                                    <p className="font-ks font-16 lineh-28 weight-500 color-30 mx-auto" style={{ maxWidth: '720px' }}>Our partners bring decades of combined experience across audit, taxation, international tax, and corporate advisory. Each leader is deeply committed to delivering exceptional value and building lasting client relationships.</p>
                                 </div>
                             </div>
+                            <div className="row g-4">
+                                {teamMembers.map((member, index) => (
+                                    <div key={index} className="col-lg-3 col-md-6" data-aos="fade-up" data-aos-duration={800} data-aos-delay={index * 100}>
+                                        <div className="project-item-two h-100 bg-white rounded-4 overflow-hidden shadow-sm hover-shadow-lg transition-all">
+                                            <div className="project-thumb-two position-relative">
+                                                <img src={member.image} alt={member.name} className="img-fluid w-100" />
+                                                <div className="project-content-two position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center bg-primary-opacity opacity-0 hover-opacity-100 transition-all">
+                                                    <ul className="d-flex gap-3 justify-content-center">
+                                                        <li><a href={member.linkedin} className="d-flex align-items-center justify-content-center rounded-circle bg-white text-primary" style={{ width: '40px', height: '40px' }}><i className="fa-brands fa-linkedin-in" /></a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <div className="team-pera text-center p-4">
+                                                <h3 className="font-lora font-22 lineh-28 color-29 weight-600 margin-b4">{member.name}</h3>
+                                                <p className="font-ks font-15 lineh-24 weight-500 color-29 margin-b8">{member.role}</p>
+                                                <p className="font-ks font-14 lineh-22 weight-400 color-30">{member.expertise}</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                ))}
+                            </div>
+                            <div className="text-center margin-t40" data-aos="fade-up" data-aos-duration={800}>
+                                <Link href="/team" className="theme6-btn6 font-ks lineh-16 weight-700 color font-16 d-inline-flex align-items-center border rounded-pill px-4 py-3">
+                                    View Full Team
+                                    <span className="ms-2"><i className="fa-solid fa-arrow-right" /></span>
+                                </Link>
+                            </div>
+                        </div>
+                    </div>
+
+                    {/*===== APPROACH / METHODOLOGY SECTION =====*/}
+                    <div className="approach-section-area section-padding5">
+                        <div className="container">
                             <div className="row">
-                                <div className="col-lg-3 margin-b30 col-md-6">
-                                    <div className="project-item-two">
-                                        <div className="project-thumb-two">
-                                            <img src="/assets/images/sectionimg/team1.png" alt="Partner" />
+                                <div className="col-lg-12 text-center margin-b60" data-aos="fade-up" data-aos-duration={800}>
+                                    <span className="about3span font-ks lineh-16 font-16 weight-600 color-29 d-inline-block margin-b20">Our Approach</span>
+                                    <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20">A Structured Process for Consistent Excellence</h1>
+                                    <p className="font-ks font-16 lineh-28 weight-500 color-30 mx-auto" style={{ maxWidth: '720px' }}>We follow a disciplined four-step methodology that ensures every engagement delivers measurable value and actionable insights.</p>
+                                </div>
+                            </div>
+                            <div className="row g-4">
+                                <div className="col-lg-3 col-md-6" data-aos="fade-up" data-aos-duration={800} data-aos-delay={0}>
+                                    <div className="approach-card h-100 p-4 text-center border rounded-4 bg-white shadow-sm position-relative">
+                                        <div className="approach-number position-absolute top-0 start-50 translate-middle-x" style={{ top: '-24px' }}>
+                                            <span className="d-inline-flex align-items-center justify-content-center rounded-circle bg-primary text-white font-lora font-32 weight-700" style={{ width: '64px', height: '64px' }}>01</span>
                                         </div>
-                                        <div className="project-content-two">
-                                            <ul>
-                                                <li>
-                                                    <Link href="#">
-                                                        <i className="fa-brands fa-linkedin" />
-                                                    </Link>
-                                                </li>
-                                            </ul>
-                                        </div>
-                                        <div className="team-pera text-center margin-t">
-                                            <h1 className="font-lora font-24 lineh-24 color-29 weight-600 margin-b12">
-                                                <Link href="/team" className="color-29">
-                                                    [SSGA TO PROVIDE]
-                                                </Link>
-                                            </h1>
-                                            <p className="font-16 lineh-16 weight-500 color-30 font-ks">Managing Partner</p>
+                                        <div className="margin-t28">
+                                            <h3 className="font-lora font-22 lineh-30 weight-600 color-29 margin-b16">Discovery & Understanding</h3>
+                                            <p className="font-ks font-15 lineh-26 weight-400 color-30">We invest time to deeply understand your business, challenges, objectives, and regulatory landscape before proposing solutions.</p>
                                         </div>
                                     </div>
                                 </div>
-                                <div className="col-lg-3 margin-b30 col-md-6">
-                                    <div className="project-item-two">
-                                        <div className="project-thumb-two">
-                                            <img src="/assets/images/sectionimg/team2.png" alt="Partner" />
+                                <div className="col-lg-3 col-md-6" data-aos="fade-up" data-aos-duration={800} data-aos-delay={100}>
+                                    <div className="approach-card h-100 p-4 text-center border rounded-4 bg-white shadow-sm position-relative">
+                                        <div className="approach-number position-absolute top-0 start-50 translate-middle-x" style={{ top: '-24px' }}>
+                                            <span className="d-inline-flex align-items-center justify-content-center rounded-circle bg-primary text-white font-lora font-32 weight-700" style={{ width: '64px', height: '64px' }}>02</span>
                                         </div>
-                                        <div className="project-content-two">
-                                            <ul>
-                                                <li>
-                                                    <Link href="#">
-                                                        <i className="fa-brands fa-linkedin" />
-                                                    </Link>
-                                                </li>
-                                            </ul>
-                                        </div>
-                                        <div className="team-pera text-center margin-t">
-                                            <h1 className="font-lora font-24 lineh-24 color-29 weight-600 margin-b12">
-                                                <Link href="/team" className="color-29">
-                                                    [SSGA TO PROVIDE]
-                                                </Link>
-                                            </h1>
-                                            <p className="font-16 lineh-16 weight-500 color-30 font-ks">Partner - Tax & Litigation</p>
+                                        <div className="margin-t28">
+                                            <h3 className="font-lora font-22 lineh-30 weight-600 color-29 margin-b16">Strategic Planning</h3>
+                                            <p className="font-ks font-15 lineh-26 weight-400 color-30">We develop tailored strategies aligned with your goals, leveraging cross-domain expertise to create comprehensive, actionable roadmaps.</p>
                                         </div>
                                     </div>
                                 </div>
-                                <div className="col-lg-3 margin-b30 col-md-6">
-                                    <div className="project-item-two">
-                                        <div className="project-thumb-two">
-                                            <img src="/assets/images/sectionimg/team3.png" alt="Partner" />
+                                <div className="col-lg-3 col-md-6" data-aos="fade-up" data-aos-duration={800} data-aos-delay={200}>
+                                    <div className="approach-card h-100 p-4 text-center border rounded-4 bg-white shadow-sm position-relative">
+                                        <div className="approach-number position-absolute top-0 start-50 translate-middle-x" style={{ top: '-24px' }}>
+                                            <span className="d-inline-flex align-items-center justify-content-center rounded-circle bg-primary text-white font-lora font-32 weight-700" style={{ width: '64px', height: '64px' }}>03</span>
                                         </div>
-                                        <div className="project-content-two">
-                                            <ul>
-                                                <li>
-                                                    <Link href="#">
-                                                        <i className="fa-brands fa-linkedin" />
-                                                    </Link>
-                                                </li>
-                                            </ul>
-                                        </div>
-                                        <div className="team-pera text-center margin-t">
-                                            <h1 className="font-lora font-24 lineh-24 color-29 weight-600 margin-b12">
-                                                <Link href="/team" className="color-29">
-                                                    [SSGA TO PROVIDE]
-                                                </Link>
-                                            </h1>
-                                            <p className="font-16 lineh-16 weight-500 color-30 font-ks">Partner - Audit & Assurance</p>
+                                        <div className="margin-t28">
+                                            <h3 className="font-lora font-22 lineh-30 weight-600 color-29 margin-b16">Execution & Delivery</h3>
+                                            <p className="font-ks font-15 lineh-26 weight-400 color-30">Our experienced professionals execute with precision, maintaining transparent communication and rigorous quality control throughout.</p>
                                         </div>
                                     </div>
                                 </div>
-                                <div className="col-lg-3 margin-b30 col-md-6">
-                                    <div className="project-item-two">
-                                        <div className="project-thumb-two">
-                                            <img src="/assets/images/sectionimg/team1.png" alt="Partner" />
+                                <div className="col-lg-3 col-md-6" data-aos="fade-up" data-aos-duration={800} data-aos-delay={300}>
+                                    <div className="approach-card h-100 p-4 text-center border rounded-4 bg-white shadow-sm position-relative">
+                                        <div className="approach-number position-absolute top-0 start-50 translate-middle-x" style={{ top: '-24px' }}>
+                                            <span className="d-inline-flex align-items-center justify-content-center rounded-circle bg-primary text-white font-lora font-32 weight-700" style={{ width: '64px', height: '64px' }}>04</span>
                                         </div>
-                                        <div className="project-content-two">
-                                            <ul>
-                                                <li>
-                                                    <Link href="#">
-                                                        <i className="fa-brands fa-linkedin" />
-                                                    </Link>
-                                                </li>
-                                            </ul>
-                                        </div>
-                                        <div className="team-pera text-center margin-t">
-                                            <h1 className="font-lora font-24 lineh-24 color-29 weight-600 margin-b12">
-                                                <Link href="/team" className="color-29">
-                                                    [SSGA TO PROVIDE]
-                                                </Link>
-                                            </h1>
-                                            <p className="font-16 lineh-16 weight-500 color-30 font-ks">Partner - International Tax</p>
+                                        <div className="margin-t28">
+                                            <h3 className="font-lora font-22 lineh-30 weight-600 color-29 margin-b16">Ongoing Support</h3>
+                                            <p className="font-ks font-15 lineh-26 weight-400 color-30">We remain engaged post-delivery, providing continuous advisory, monitoring regulatory changes, and adapting strategies as your business evolves.</p>
                                         </div>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
-                    {/*===== TEAM END=======*/}
-                    {/*===== CTA STARST=======*/}
+
+                    {/*===== CTA SECTION =====*/}
                     <div className="cta5-section-area section-padding4">
                         <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
                         <div className="container">
                             <div className="row align-items-center">
-                                <div className="col-lg-6">
+                                <div className="col-lg-7" data-aos="fade-right" data-aos-duration={1000}>
                                     <div className="cta5-auhtor6-area">
-                                        <h1 className="font-lora font-48 lineh-52 color weight-600 margin-b text-capitalize">Ready to Work with a Trusted Advisor?</h1>
-                                        <p className="font-ks font-16 lineh-26 weight-500 color-21">Discover how SSGA CAs can help your business achieve compliance excellence, tax optimization, and sustainable growth. Schedule a consultation today.</p>
+                                        <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b24">Ready to Work with a Trusted Advisor?</h1>
+                                        <p className="font-ks font-16 lineh-28 weight-500 color-30">Discover how SSGA CAs can help your business achieve compliance excellence, tax optimization, and sustainable growth. Schedule a no-obligation consultation with our partners today.</p>
                                     </div>
                                 </div>
-                                <div className="col-lg-2" />
-                                <div className="col-lg-4">
-                                    <div className="cta5-btn5-sexction">
-                                        <Link href="/contact" className="theme6-btn6 bakgrnd5 font-ks lineh-16 weight-700 color font-16">
+                                <div className="col-lg-5 text-lg-end" data-aos="fade-left" data-aos-duration={1000}>
+                                    <div className="cta5-btn5-sexction d-flex flex-column flex-lg-row gap-3 justify-content-lg-end">
+                                        <Link href="/contact" className="theme6-btn6 bakgrnd5 font-ks lineh-16 weight-700 color font-16 px-4 py-3 d-inline-flex align-items-center justify-content-center">
                                             Schedule Consultation
-                                            <span>
-                                                <i className="fa-solid fa-arrow-right" />
-                                            </span>
+                                            <span className="ms-2"><i className="fa-solid fa-arrow-right" /></span>
                                         </Link>
-                                        <Link href="/contact" className="theme6-btn6 backgrnd6 font-ks lineh-16 weight-700 color-29 font-16">
-                                            Contact Us
-                                            <span>
-                                                <i className="fa-solid fa-arrow-right" />
-                                            </span>
+                                        <Link href="tel:+919953856288" className="theme6-btn6 backgrnd6 font-ks lineh-16 weight-700 color-29 font-16 px-4 py-3 d-inline-flex align-items-center justify-content-center">
+                                            Call Us Now
+                                            <span className="ms-2"><i className="fa-solid fa-phone" /></span>
                                         </Link>
                                     </div>
                                 </div>
@@ -393,7 +384,6 @@ export default function AboutPage() {
                         </div>
                         <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
                     </div>
-                    {/*===== CTA END=======*/}
                 </div>
             </Layout>
         </>
