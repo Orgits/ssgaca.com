@@ -10,7 +10,7 @@ export default function Header13({ scroll, isMobileMenu, handleMobileMenu }) {
                             <div className="col-12">
                                 <div className="header-elements">
                                     <div className="site-logo">
-                                        <Link href="/index1"><img src="/assets/images/logo/logo7.png" alt="" /></Link>
+                                        <Link href="/"><img src="/assets/images/logo/ssgaca-logo.svg" alt="SSGA CAs" style={{ width: '180px', height: 'auto' }} /></Link>
                                     </div>
                                     <div className="main-menu-ex homepage4 main-menu-ex7">
                                         <ul>

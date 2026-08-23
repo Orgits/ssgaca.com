@@ -12670,5 +12670,37 @@ a.solutions2 span i {
 /* other section css */
 
 
+/* Safeguard: Prevent unwanted underlines on navigation and footer links */
+.main-menu-ex li a,
+.main-menu-ex li a:hover,
+.main-menu-ex li a:focus,
+.main-menu-ex li li a,
+.main-menu-ex li li a:hover,
+.main-menu-ex li li a:focus,
+.servicefooter-list ul li a,
+.servicefooter-list ul li a:hover,
+.servicefooter-list ul li a:focus,
+.footer2-section-area a,
+.footer2-section-area a:hover,
+.footer2-section-area a:focus,
+.email4 a,
+.email4 a:hover,
+.email4 a:focus,
+.social2-links ul li a,
+.social2-links ul li a:hover,
+.social2-links ul li a:focus,
+.mobile-menu a,
+.mobile-menu a:hover,
+.mobile-menu a:focus,
+.mobile-nav-list a,
+.mobile-nav-list a:hover,
+.mobile-nav-list a:focus,
+.sub-menu a,
+.sub-menu a:hover,
+.sub-menu a:focus {
+    text-decoration: none !important;
+}
+
+
 
 
