@@ -49,8 +49,8 @@ export default function Footer2() {
                                                     <li><Link href="/" className="font-outfit font-16 color-21 lineh-16 weight-400">Home</Link></li>
                                                     <li><Link href="/about" className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block">About Us</Link></li>
                                                     <li><Link href="/services" className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block">All Services</Link></li>
-                                                    <li><Link href="/industries" className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block">Industries</Link></li>
-                                                    <li><Link href="/insights" className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block">Insights</Link></li>
+                                                    <li><Link href="/who-we-serve" className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block">Who We Serve</Link></li>
+                                                    <li><Link href="/faq" className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block">FAQ</Link></li>
                                                     <li><Link href="/contact" className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block">Contact Us</Link></li>
                                                 </ul>
                                             </div>

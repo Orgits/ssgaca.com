@@ -1,5 +1,7 @@
 import Link from "next/link"
 import { useState } from 'react'
+import { navigationItems, mobileMenuContactInfo } from "@/components/layout/NavigationData"
+
 export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
     const [isActive, setIsActive] = useState({
         status: false,
@@ -18,6 +20,31 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
             })
         }
     }
+
+    const renderSubMenu = (items, parentKey) => {
+        return items.map((item, index) => {
+            const key = `${parentKey}-${index}`
+            const hasSubItems = item.subItems && item.subItems.length > 0
+            return (
+                <li key={key} className={hasSubItems ? "has-sub hash-has-sub" : ""}>
+                    {hasSubItems && (
+                        <span className={isActive.key == key ? "submenu-button submenu-opened" : "submenu-button"} onClick={() => handleToggle(key)}><em /></span>
+                    )}
+                    <Link href={item.href} className="font-ks font-16 weight-500 color-1">{item.label}</Link>
+                    {hasSubItems && (
+                        <ul className="sub-menu" style={{ display: `${isActive.key == key ? "block" : "none"}` }}>
+                            {item.subItems.map((subItem, subIndex) => (
+                                <li key={subIndex}>
+                                    <Link href={subItem.href} className="font-ks font-16 weight-500 color-1">{subItem.label}</Link>
+                                </li>
+                            ))}
+                        </ul>
+                    )}
+                </li>
+            )
+        })
+    }
+
     return (
         <>
             <div className="mobile-header mobile-header-4 d-block d-lg-none homepagesmall">
@@ -45,97 +72,26 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                 </div>
                 <div className="mobile-nav">
                     <ul className="mobile-nav-list">
-                        <li>
-                            <Link href="/" className="font-ks font-18 weight-600 color">Home</Link>
-                        </li>
-                        <li>
-                            <Link href="/about" className="font-ks font-18 weight-600 color">About Us</Link>
-                        </li>
-                        <li className="has-sub hash-has-sub">
-                            <span className={isActive.key == 1 ? "submenu-button submenu-opened" : "submenu-button"} onClick={() => handleToggle(1)}><em /></span>
-                            <Link href="#" className="font-ks font-16 weight-500 color">Services</Link>
-                            <ul className="sub-menu" style={{ display: `${isActive.key == 1 ? "block" : "none"}` }}>
-                                <li className="has-sub hash-has-sub">
-                                    <span className={isActive.key == 11 ? "submenu-button submenu-opened" : "submenu-button"} onClick={() => handleToggle(11)}><em /></span>
-                                    <Link href="/services/audit-assurance" className="font-ks font-16 weight-500 color-1">Audit & Assurance</Link>
-                                    <ul className="sub-menu" style={{ display: `${isActive.key == 11 ? "block" : "none"}` }}>
-                                        <li><Link href="/services/audit-assurance/statutory-audit" className="font-ks font-16 weight-500 color-1">Statutory Audit</Link></li>
-                                        <li><Link href="/services/audit-assurance/internal-audit" className="font-ks font-16 weight-500 color-1">Internal Audit</Link></li>
-                                        <li><Link href="/services/audit-assurance/forensic-audit" className="font-ks font-16 weight-500 color-1">Forensic Audit</Link></li>
-                                        <li><Link href="/services/audit-assurance/due-diligence" className="font-ks font-16 weight-500 color-1">Due Diligence</Link></li>
-                                        <li><Link href="/services/audit-assurance/risk-assessment" className="font-ks font-16 weight-500 color-1">Risk Assessment</Link></li>
-                                    </ul>
-                                </li>
-                                <li className="has-sub hash-has-sub">
-                                    <span className={isActive.key == 12 ? "submenu-button submenu-opened" : "submenu-button"} onClick={() => handleToggle(12)}><em /></span>
-                                    <Link href="/services/taxation" className="font-ks font-16 weight-500 color-1">Taxation & Litigation</Link>
-                                    <ul className="sub-menu" style={{ display: `${isActive.key == 12 ? "block" : "none"}` }}>
-                                        <li><Link href="/services/taxation/income-tax-litigation" className="font-ks font-16 weight-500 color-1">Income Tax Litigation</Link></li>
-                                        <li><Link href="/services/taxation/corporate-law-disputes" className="font-ks font-16 weight-500 color-1">Corporate Law Disputes</Link></li>
-                                        <li><Link href="/services/taxation/personal-tax-filing" className="font-ks font-16 weight-500 color-1">Personal Tax Filing</Link></li>
-                                        <li><Link href="/services/taxation/corporate-tax-filing" className="font-ks font-16 weight-500 color-1">Corporate Tax Filing</Link></li>
-                                    </ul>
-                                </li>
-                                <li className="has-sub hash-has-sub">
-                                    <span className={isActive.key == 13 ? "submenu-button submenu-opened" : "submenu-button"} onClick={() => handleToggle(13)}><em /></span>
-                                    <Link href="/services/international-taxation" className="font-ks font-16 weight-500 color-1">International Taxation</Link>
-                                    <ul className="sub-menu" style={{ display: `${isActive.key == 13 ? "block" : "none"}` }}>
-                                        <li><Link href="/services/international-taxation/transfer-pricing" className="font-ks font-16 weight-500 color-1">Transfer Pricing</Link></li>
-                                        <li><Link href="/services/international-taxation/dtaa" className="font-ks font-16 weight-500 color-1">DTAA Advisory</Link></li>
-                                        <li><Link href="/services/international-taxation/cross-border-taxation" className="font-ks font-16 weight-500 color-1">Cross-Border Taxation</Link></li>
-                                        <li><Link href="/services/international-taxation/expat-taxation" className="font-ks font-16 weight-500 color-1">Expat Taxation</Link></li>
-                                        <li><Link href="/services/international-taxation/foreign-investment-compliance" className="font-ks font-16 weight-500 color-1">Foreign Investment Compliance</Link></li>
-                                    </ul>
-                                </li>
-                                <li className="has-sub hash-has-sub">
-                                    <span className={isActive.key == 14 ? "submenu-button submenu-opened" : "submenu-button"} onClick={() => handleToggle(14)}><em /></span>
-                                    <Link href="/services/corporate-compliance" className="font-ks font-16 weight-500 color-1">Corporate Compliance</Link>
-                                    <ul className="sub-menu" style={{ display: `${isActive.key == 14 ? "block" : "none"}` }}>
-                                        <li><Link href="/services/corporate-compliance/company-formation" className="font-ks font-16 weight-500 color-1">Company Formation</Link></li>
-                                        <li><Link href="/services/corporate-compliance/llp-registration" className="font-ks font-16 weight-500 color-1">LLP Registration</Link></li>
-                                        <li><Link href="/services/corporate-compliance/roc-compliances" className="font-ks font-16 weight-500 color-1">ROC Compliances</Link></li>
-                                        <li><Link href="/services/corporate-compliance/business-restructuring" className="font-ks font-16 weight-500 color-1">Business Restructuring</Link></li>
-                                        <li><Link href="/services/corporate-compliance/corporate-governance" className="font-ks font-16 weight-500 color-1">Corporate Governance</Link></li>
-                                    </ul>
-                                </li>
-                                <li className="has-sub hash-has-sub">
-                                    <span className={isActive.key == 15 ? "submenu-button submenu-opened" : "submenu-button"} onClick={() => handleToggle(15)}><em /></span>
-                                    <Link href="/services/nri-services" className="font-ks font-16 weight-500 color-1">NRI Services</Link>
-                                    <ul className="sub-menu" style={{ display: `${isActive.key == 15 ? "block" : "none"}` }}>
-                                        <li><Link href="/services/nri-services/nri-tax-filing" className="font-ks font-16 weight-500 color-1">NRI Tax Filing</Link></li>
-                                        <li><Link href="/services/nri-services/foreign-remittance-compliance" className="font-ks font-16 weight-500 color-1">Foreign Remittance Compliance</Link></li>
-                                        <li><Link href="/services/nri-services/property-taxation-nri" className="font-ks font-16 weight-500 color-1">Property Taxation for NRIs</Link></li>
-                                    </ul>
-                                </li>
-                                <li className="has-sub hash-has-sub">
-                                    <span className={isActive.key == 16 ? "submenu-button submenu-opened" : "submenu-button"} onClick={() => handleToggle(16)}><em /></span>
-                                    <Link href="/services/accounting-finance" className="font-ks font-16 weight-500 color-1">Accounting & Finance</Link>
-                                    <ul className="sub-menu" style={{ display: `${isActive.key == 16 ? "block" : "none"}` }}>
-                                        <li><Link href="/services/accounting-finance/bookkeeping" className="font-ks font-16 weight-500 color-1">Bookkeeping Services</Link></li>
-                                        <li><Link href="/services/accounting-finance/payroll-processing" className="font-ks font-16 weight-500 color-1">Payroll Processing</Link></li>
-                                        <li><Link href="/services/accounting-finance/virtual-cfo" className="font-ks font-16 weight-500 color-1">Virtual CFO Services</Link></li>
-                                    </ul>
-                                </li>
-                                <li><Link href="/services/gst-compliance" className="font-ks font-16 weight-500 color-1">GST Compliance</Link></li>
-                                <li className="has-sub hash-has-sub">
-                                    <span className={isActive.key == 17 ? "submenu-button submenu-opened" : "submenu-button"} onClick={() => handleToggle(17)}><em /></span>
-                                    <Link href="/services/business-infrastructure" className="font-ks font-16 weight-500 color-1">Business Infrastructure</Link>
-                                    <ul className="sub-menu" style={{ display: `${isActive.key == 17 ? "block" : "none"}` }}>
-                                        <li><Link href="/services/business-infrastructure/virtual-office" className="font-ks font-16 weight-500 color-1">Virtual Office Services</Link></li>
-                                        <li><Link href="/services/business-infrastructure/resident-director" className="font-ks font-16 weight-500 color-1">Resident Director Services</Link></li>
-                                    </ul>
-                                </li>
-                            </ul>
-                        </li>
-                        <li>
-                            <Link href="/industries" className="font-ks font-18 weight-600 color">Industries</Link>
-                        </li>
-                        <li>
-                            <Link href="/insights" className="font-ks font-18 weight-600 color">Insights</Link>
-                        </li>
-                        <li>
-                            <Link href="/blog3" className="font-ks font-18 weight-600 color">Blogs</Link>
-                        </li>
+                        {navigationItems.map((item, index) => {
+                            const hasDropdown = item.hasDropdown && item.dropdownItems
+                            if (hasDropdown) {
+                                return (
+                                    <li key={index} className="has-sub hash-has-sub">
+                                        <span className={isActive.key == index ? "submenu-button submenu-opened" : "submenu-button"} onClick={() => handleToggle(index)}><em /></span>
+                                        <Link href="#" className="font-ks font-16 weight-500 color">{item.label}</Link>
+                                        <ul className="sub-menu" style={{ display: `${isActive.key == index ? "block" : "none"}` }}>
+                                            {renderSubMenu(item.dropdownItems, index)}
+                                        </ul>
+                                    </li>
+                                )
+                            } else {
+                                return (
+                                    <li key={index}>
+                                        <Link href={item.href} className="font-ks font-18 weight-600 color">{item.label}</Link>
+                                    </li>
+                                )
+                            }
+                        })}
                     </ul>
                     <div className="allmobilesection">
                         <Link href="/contact" className="font-ks font-18 lineh-18 weight-700 color mobilemenubtn">Contact Us</Link>
@@ -147,7 +103,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                                         <img src="/assets/images/icons/phone5.svg" alt="" />
                                     </div>
                                     <div className="contact-info-text">
-                                        <Link href="tel:+919953856288" className="font-ks font-16 lineh-26 weight-500 color-21">+91 99538 56288</Link>
+                                        <Link href={mobileMenuContactInfo.phoneHref} className="font-ks font-16 lineh-26 weight-500 color-21">{mobileMenuContactInfo.phone}</Link>
                                     </div>
                                 </div>
                                 <div className="contact-info-single">
@@ -155,7 +111,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                                         <img src="/assets/images/icons/email4.svg" alt="" />
                                     </div>
                                     <div className="contact-info-text">
-                                        <Link href="mailto:info@ssgacas.com" className="font-ks font-16 lineh-26 weight-500 color-21">info@ssgacas.com</Link>
+                                        <Link href={mobileMenuContactInfo.emailHref} className="font-ks font-16 lineh-26 weight-500 color-21">{mobileMenuContactInfo.email}</Link>
                                     </div>
                                 </div>
                                 <div className="single-footer single-footer-menu single-footer4">
@@ -165,7 +121,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                                             <img src="/assets/images/icons/location2.png" alt="" />
                                         </div>
                                         <div className="contact-info-text">
-                                            <Link href="mailto:info@ssgacas.com" className="font-ks font-16 lineh-26 weight-500 color-21">[SSGA TO PROVIDE ADDRESS]</Link>
+                                            <Link href={mobileMenuContactInfo.emailHref} className="font-ks font-16 lineh-26 weight-500 color-21">{mobileMenuContactInfo.address}</Link>
                                         </div>
                                     </div>
                                 </div>
