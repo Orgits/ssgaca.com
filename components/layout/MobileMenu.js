@@ -134,11 +134,11 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                             <Link href="/insights" className="font-ks font-18 weight-600 color">Insights</Link>
                         </li>
                         <li>
-                            <Link href="/contact" className="font-ks font-18 weight-600 color">Contact Us</Link>
+                            <Link href="/blog3" className="font-ks font-18 weight-600 color">Blogs</Link>
                         </li>
                     </ul>
                     <div className="allmobilesection">
-                        <Link href="/contact" className="font-ks font-18 lineh-18 weight-700 color mobilemenubtn">Get Started</Link>
+                        <Link href="/contact" className="font-ks font-18 lineh-18 weight-700 color mobilemenubtn">Contact Us</Link>
                         <div className="single-footer single-footer-menu single-footer4">
                             <h3 className="font-ks font-24 lineh-24 weight-600 color margin-b margin-t24">Contact Info</h3>
                             <div className="footer4-contact-info">

@@ -79,18 +79,18 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
                                             </li>
                                             <li><Link href="/industries" className="font-outfit font-18 weight-500 color-1">Industries</Link></li>
                                             <li><Link href="/insights" className="font-outfit font-18 weight-500 color-1">Insights</Link></li>
-                                            <li><Link href="/contact" className="font-outfit font-18 weight-500 color-1">Contact Us</Link></li>
-                                        </ul>
-                                    </div>
-                                    <div className="contact-3 d-lg-block d-none">
-                                        <div className="all-3-btn theme-btn1">
-                                            <div className="theme-btn-2">
-                                                <img src="/assets/images/icons/phone2.svg" alt="" className="imgicon" />
-                                                <Link href="tel:+919953856288" className="font-outfit font-18 lineh-18 weight-600 color-17">+91 99538 56288</Link>
-                                            </div>
-                                            <div className="theme-btn4">
-                                                <Link href="/contact" className="theme-btn5 font-outfit font-16  weight-700 ">GET STARTED <span><i className="fa-solid fa-arrow-right-long" /></span></Link>
-                                            </div>
+<li><Link href="/blog3" className="font-outfit font-18 weight-500 color-1">Blogs</Link></li>
+</ul>
+</div>
+<div className="contact-3 d-lg-block d-none">
+    <div className="all-3-btn theme-btn1">
+        <div className="theme-btn-2">
+            <img src="/assets/images/icons/phone2.svg" alt="" className="imgicon" />
+            <Link href="tel:+919953856288" className="font-outfit font-18 lineh-18 weight-600 color-17">+91 99538 56288</Link>
+        </div>
+        <div className="theme-btn4">
+            <Link href="/contact" className="theme-btn5 font-outfit font-16  weight-700 ">Contact Us <span><i className="fa-solid fa-arrow-right-long" /></span></Link>
+        </div>
                                         </div>
                                     </div>
                                 </div>
