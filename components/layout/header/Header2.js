@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { navigationItems, headerContactInfo } from "@/components/layout/NavigationData"
+import ServicesMegaMenu from "@/components/layout/ServicesMegaMenu"
 
 export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
     return (
@@ -17,7 +18,9 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
                                         <ul>
                                             {navigationItems.map((item, index) => (
                                                 <li key={index}>
-                                                    {item.hasDropdown ? (
+                                                    {item.label === "Services" ? (
+                                                        <ServicesMegaMenu />
+                                                    ) : item.hasDropdown ? (
                                                         <>
                                                             <Link href="#" className="font-outfit font-18 weight-500 color-1">
                                                                 {item.label} <span><i className="fa-solid fa-angle-down" /></span>
