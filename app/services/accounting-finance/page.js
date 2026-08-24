@@ -107,7 +107,7 @@ export default function AccountingFinancePage() {
                                             <ul>
                                                 {service.whyChoose.map((reason, rIndex) => (
                                                     <li key={rIndex} className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12">
-                                                        <span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> {reason}
+                                                        {/* <span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> {reason} */}
                                                     </li>
                                                 ))}
                                             </ul>
