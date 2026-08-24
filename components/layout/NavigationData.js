@@ -83,7 +83,11 @@ export const navigationItems = [
                 subItems: [
                     { label: "Virtual Office Services", href: "/services/business-infrastructure/virtual-office" },
                     { label: "Resident Director Services", href: "/services/business-infrastructure/resident-director" },
-                ],
+                ],                
+            },
+            {
+                label: "All Services",
+                href: "/services",
             },
         ],
     },
