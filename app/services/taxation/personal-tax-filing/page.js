@@ -1,5 +1,6 @@
+
 import Layout from "@/components/layout/Layout"
-import Link from "next/link"
+import ServiceDetailsRightSidebar from "@/components/sections/ServiceDetailsRightSidebar"
 
 export const metadata = {
     title: "Personal Tax Filing Services | SSGA CAs",
@@ -10,6 +11,32 @@ export const metadata = {
     openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/taxation/personal-tax-filing", siteName: "SSGA CAs", title: "Personal Tax Filing Services | SSGA CAs", description: "Personal income tax filing for salaried, self-employed, and investors.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Personal Tax Filing Services | SSGA CAs", description: "Personal income tax filing for salaried, self-employed, and investors.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
+
+const siblingServices = [
+    { name: "Corporate Tax Filing", href: "/services/taxation/corporate-tax-filing" },
+    { name: "Income Tax Litigation", href: "/services/taxation/income-tax-litigation" },
+    { name: "Corporate Law Disputes", href: "/services/taxation/corporate-law-disputes" },
+]
+
+const relatedCategories = [
+    { name: "Audit & Assurance", href: "/services/audit-assurance", image: "/assets/images/sectionimg/servicev1img1.png" },
+    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img2.png" },
+    { name: "International Taxation", href: "/services/international-taxation", image: "/assets/images/sectionimg/servicev1img3.png" },
+    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img4.png" },
+    { name: "Accounting & Finance", href: "/services/accounting-finance", image: "/assets/images/sectionimg/servicev1img1.png" },
+    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.png" },
+]
+
+const faqs = [
+    { id: 1, question: "Who needs to file personal income tax returns?", answer: "Individuals with total income exceeding the basic exemption limit (₹2.5 lakh for below 60 years, ₹3 lakh for 60-80 years, ₹5 lakh for above 80 years) must file ITR. Certain conditions also mandate filing regardless of income level." },
+    { id: 2, question: "Which ITR form should I use?", answer: "ITR-1 (Sahaj) for salaried with income up to ₹50 lakh; ITR-2 for individuals/HUFs without business income; ITR-3 for business/professional income; ITR-4 (Sugam) for presumptive taxation. We help determine the correct form." },
+    { id: 3, question: "What deductions can I claim?", answer: "Common deductions: Section 80C (up to ₹1.5 lakh - PPF, ELSS, LIC, tuition), 80D (health insurance), 80E (education loan interest), 80G (donations), HRA, LTA, standard deduction (₹50,000), and more based on eligibility." },
+    { id: 4, question: "How are capital gains taxed?", answer: "Short-term capital gains (STCG) on equity (held <12 months) at 15%; long-term (LTCG) above ₹1 lakh at 10%. For property: STCG (<24 months) at slab rates; LTCG (≥24 months) at 20% with indexation." },
+    { id: 5, question: "Can you help with TDS mismatches in Form 26AS?", answer: "Yes, we perform TDS reconciliation with Form 16/26AS/AIS, identify mismatches, and assist in rectification through employer/deductor or tax authority channels." },
+    { id: 6, question: "What about foreign income for residents?", answer: "Resident Indians are taxed on global income. We assist with foreign income reporting, DTAA relief claims, foreign tax credits, and compliance with FEMA/RBI for foreign assets (Schedule FA, Form 67)." },
+    { id: 7, question: "Do you handle tax notices and scrutiny?", answer: "Yes, we provide assistance in responding to tax notices, scrutiny assessments, survey proceedings, and represent clients before tax authorities for personal tax matters." },
+    { id: 8, question: "When is the filing deadline?", answer: "Due date is July 31 of assessment year for non-audit cases (October 31 for audit cases). Belated returns can be filed until December 31 with late fee. We ensure timely compliance." },
+]
 
 export default function PersonalTaxFilingPage() {
     return (
@@ -28,59 +55,38 @@ export default function PersonalTaxFilingPage() {
                             </div>
                         </div>
                     </div>
-                    <div className="serviceleft-section-area section-padding5">
-                        <div className="container">
-                            <div className="row">
-                                <div className="col-lg-12">
-                                    <div className="serviceauthior-area p-0">
-                                        <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">Personal Tax Filing</h1>
-                                        <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">Filing income tax returns can be confusing with ever-changing rules, deductions, and compliance requirements. We make personal tax filing simple, accurate, and stress-free. Whether you are a salaried individual, self-employed professional, or investor, our experts ensure maximum tax savings while keeping you fully compliant.</p>
-                                        <div className="border30" />
-                                        <h1 className="font-lora font-32 lineh-40 weight-600 color-29 margin-b20 margin-t28">Our Services Include</h1>
-                                        <div className="row">
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Filing of ITR for Salaried, Self-Employed, and Investors</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Computation of Income from salary, house property, capital gains, business/profession, and other sources</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Tax Planning & Optimization — Claim deductions under 80C, 80D, HRA, LTA, etc.</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Capital Gains Advisory — Guidance on sale of shares, mutual funds, and property</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Foreign Income & DTAA Relief — Tax compliance for NRIs and residents with overseas income</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> TDS Reconciliation — Verification of Form 16/26AS and rectification of mismatches</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Advance Tax & Refunds — Assistance with tax liability computation and refund claims</p></div></div>
-                                        </div>
-                                        <div className="border30 margin-t32" />
-                                        <h1 className="font-lora font-32 lineh-40 weight-600 color-29 margin-b20 margin-t28">Why Choose Us?</h1>
-                                        <ul>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> Experienced Chartered Accountants with deep tax expertise</li>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> Personalized guidance for each taxpayer's unique situation</li>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> Hassle-free filing with quick turnaround</li>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> Assistance in handling tax notices, scrutiny, and assessments</li>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> Reliable advisory for NRIs, senior citizens, and high-net-worth individuals</li>
-                                        </ul>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div className="cta5-section-area section-padding4">
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
-                        <div className="container">
-                            <div className="row align-items-center">
-                                <div className="col-lg-6">
-                                    <div className="cta5-auhtor6-area">
-                                        <h1 className="font-lora font-48 lineh-52 color weight-600 margin-b text-capitalize">Simplify Your Personal Tax Filing</h1>
-                                        <p className="font-ks font-16 lineh-26 weight-500 color-21">Claim eligible deductions, get faster refunds, and maintain a clean tax record. Our experts handle everything from computation to filing.</p>
-                                    </div>
-                                </div>
-                                <div className="col-lg-2" />
-                                <div className="col-lg-4">
-                                    <div className="cta5-btn5-sexction">
-                                        <Link href="/contact" className="theme6-btn6 bakgrnd5 font-ks lineh-16 weight-700 color font-16">Schedule Consultation <span><i className="fa-solid fa-arrow-right" /></span></Link>
-                                        <Link href="/contact" className="theme6-btn6 backgrnd6 font-ks lineh-16 weight-700 color-29 font-16">Get a Quote <span><i className="fa-solid fa-arrow-right" /></span></Link>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
-                    </div>
+                    <ServiceDetailsRightSidebar
+                        breadcrumbTitle="Personal Tax Filing"
+                        mainTitle="Personal Tax Filing"
+                        mainDescription="Filing income tax returns can be confusing with ever-changing rules, deductions, and compliance requirements. We make personal tax filing simple, accurate, and stress-free. Whether you are a salaried individual, self-employed professional, or investor, our experts ensure maximum tax savings while keeping you fully compliant."
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        services={[
+                            "Filing of ITR for Salaried, Self-Employed, and Investors",
+                            "Computation of Income from salary, house property, capital gains, business/profession, and other sources",
+                            "Tax Planning & Optimization — Claim deductions under 80C, 80D, HRA, LTA, etc.",
+                            "Capital Gains Advisory — Guidance on sale of shares, mutual funds, and property",
+                            "Foreign Income & DTAA Relief — Tax compliance for NRIs and residents with overseas income",
+                            "TDS Reconciliation — Verification of Form 16/26AS and rectification of mismatches",
+                            "Advance Tax & Refunds — Assistance with tax liability computation and refund claims",
+                        ]}
+                        whyChoose={[
+                            "Experienced Chartered Accountants with deep tax expertise",
+                            "Personalized guidance for each taxpayer's unique situation",
+                            "Hassle-free filing with quick turnaround",
+                            "Assistance in handling tax notices, scrutiny, and assessments",
+                            "Reliable advisory for NRIs, senior citizens, and high-net-worth individuals",
+                        ]}
+                        siblingServices={siblingServices}
+                        relatedCategories={relatedCategories}
+                        faqs={faqs}
+                        ctaTitle="Simplify Your Personal Tax Filing"
+                        ctaSubtitle="Claim eligible deductions, get faster refunds, and maintain a clean tax record. Our experts handle everything from computation to filing."
+                        ctaButtons={[
+                            { text: "Schedule Consultation", href: "/contact", variant: "primary" },
+                            { text: "Get a Quote", href: "/contact", variant: "secondary" },
+                        ]}
+                        categoryTitle="Taxation & Litigation Services"
+                    />
                 </div>
             </Layout>
         </>

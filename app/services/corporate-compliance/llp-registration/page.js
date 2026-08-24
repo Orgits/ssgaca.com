@@ -1,5 +1,6 @@
+
 import Layout from "@/components/layout/Layout"
-import Link from "next/link"
+import ServiceDetailsRightSidebar from "@/components/sections/ServiceDetailsRightSidebar"
 
 export const metadata = {
     title: "LLP Registration Services | SSGA CAs",
@@ -10,6 +11,33 @@ export const metadata = {
     openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/corporate-compliance/llp-registration", siteName: "SSGA CAs", title: "LLP Registration Services | SSGA CAs", description: "Complete LLP registration with the flexibility of partnership and limited liability.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "LLP Registration Services | SSGA CAs", description: "Complete LLP registration with the flexibility of partnership and limited liability.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
+
+const siblingServices = [
+    { name: "Company Formation", href: "/services/corporate-compliance/company-formation" },
+    { name: "Corporate Governance", href: "/services/corporate-compliance/corporate-governance" },
+    { name: "ROC Compliances", href: "/services/corporate-compliance/roc-compliances" },
+    { name: "Business Restructuring", href: "/services/corporate-compliance/business-restructuring" },
+]
+
+const relatedCategories = [
+    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img1.png" },
+    { name: "Audit & Assurance", href: "/services/audit-assurance", image: "/assets/images/sectionimg/servicev1img2.png" },
+    { name: "International Taxation", href: "/services/international-taxation", image: "/assets/images/sectionimg/servicev1img3.png" },
+    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img4.png" },
+    { name: "Accounting & Finance", href: "/services/accounting-finance", image: "/assets/images/sectionimg/servicev1img1.png" },
+    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.png" },
+]
+
+const faqs = [
+    { id: 1, question: "What is an LLP?", answer: "A Limited Liability Partnership (LLP) is a hybrid business structure that combines the flexibility of a partnership with the benefit of limited liability for partners. It's governed by the LLP Act, 2008." },
+    { id: 2, question: "Who should choose LLP over Private Limited Company?", answer: "LLPs are ideal for professionals (CAs, lawyers, consultants), small businesses, and startups seeking operational flexibility, lower compliance burden, and limited liability without complex corporate formalities." },
+    { id: 3, question: "What is the minimum number of partners for an LLP?", answer: "An LLP requires a minimum of 2 designated partners, with at least one being a resident of India. There is no maximum limit on partners." },
+    { id: 4, question: "What is an LLP Agreement?", answer: "The LLP Agreement is the charter document governing partners' rights, duties, profit sharing, management, and operational rules. It must be filed with ROC within 30 days of incorporation." },
+    { id: 5, question: "What are the annual compliance requirements for LLP?", answer: "LLPs must file Form 11 (Annual Return) and Form 8 (Statement of Accounts & Solvency) annually, maintain statutory registers, and comply with tax filings (ITR, GST)." },
+    { id: 6, question: "Can an LLP be converted to a Private Limited Company?", answer: "Yes, an LLP can be converted to a Private Limited Company under Section 366 of the Companies Act, 2013, subject to compliance with specified conditions and ROC approval." },
+    { id: 7, question: "What are the tax implications for LLP?", answer: "LLPs are taxed as partnership firms - profits taxed at 30% + surcharge/cess at entity level, with no dividend distribution tax. Partners' share of profit is exempt in their hands." },
+    { id: 8, question: "How long does LLP registration take?", answer: "Typically 7-15 business days for name approval and MCA incorporation, depending on document readiness and processing times." },
+]
 
 export default function LLPRegistrationPage() {
     return (
@@ -28,56 +56,35 @@ export default function LLPRegistrationPage() {
                             </div>
                         </div>
                     </div>
-                    <div className="serviceleft-section-area section-padding5">
-                        <div className="container">
-                            <div className="row">
-                                <div className="col-lg-12">
-                                    <div className="serviceauthior-area p-0">
-                                        <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">LLP Registration</h1>
-                                        <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">We provide complete assistance in LLP (Limited Liability Partnership) Registration, offering businesses the flexibility of a partnership with the benefit of limited liability. LLPs are ideal for professionals, startups, and small businesses looking for a cost-effective and compliance-friendly business structure.</p>
-                                        <div className="border30" />
-                                        <h1 className="font-lora font-32 lineh-40 weight-600 color-29 margin-b20 margin-t28">Our Services Include</h1>
-                                        <div className="row">
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Advisory on LLP structure and partner arrangements</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Name approval and incorporation with the Ministry of Corporate Affairs (MCA)</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Drafting and filing of LLP Agreement</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Obtaining Digital Signature Certificates (DSC) and Designated Partner Identification Numbers (DPIN)</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> PAN, TAN, and GST registration support</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Advisory on annual filings and LLP compliance requirements</p></div></div>
-                                        </div>
-                                        <div className="border30 margin-t32" />
-                                        <h1 className="font-lora font-32 lineh-40 weight-600 color-29 margin-b20 margin-t28">Why Choose Us?</h1>
-                                        <ul>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> In-depth expertise in LLP laws and compliance</li>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> Seamless and hassle-free registration process</li>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> Customized solutions to meet partner and business needs</li>
-                                        </ul>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div className="cta5-section-area section-padding4">
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
-                        <div className="container">
-                            <div className="row align-items-center">
-                                <div className="col-lg-6">
-                                    <div className="cta5-auhtor6-area">
-                                        <h1 className="font-lora font-48 lineh-52 color weight-600 margin-b text-capitalize">Enjoy Partnership Flexibility with Limited Liability</h1>
-                                        <p className="font-ks font-16 lineh-26 weight-500 color-21">With our LLP Registration services, businesses can enjoy operational flexibility, reduced compliance burden, and the security of limited liability.</p>
-                                    </div>
-                                </div>
-                                <div className="col-lg-2" />
-                                <div className="col-lg-4">
-                                    <div className="cta5-btn5-sexction">
-                                        <Link href="/contact" className="theme6-btn6 bakgrnd5 font-ks lineh-16 weight-700 color font-16">Schedule Consultation <span><i className="fa-solid fa-arrow-right" /></span></Link>
-                                        <Link href="/contact" className="theme6-btn6 backgrnd6 font-ks lineh-16 weight-700 color-29 font-16">Get a Quote <span><i className="fa-solid fa-arrow-right" /></span></Link>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
-                    </div>
+                    <ServiceDetailsRightSidebar
+                        breadcrumbTitle="LLP Registration"
+                        mainTitle="LLP Registration"
+                        mainDescription="We provide complete assistance in LLP (Limited Liability Partnership) Registration, offering businesses the flexibility of a partnership with the benefit of limited liability. LLPs are ideal for professionals, startups, and small businesses looking for a cost-effective and compliance-friendly business structure."
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        services={[
+                            "Advisory on LLP structure and partner arrangements",
+                            "Name approval and incorporation with the Ministry of Corporate Affairs (MCA)",
+                            "Drafting and filing of LLP Agreement",
+                            "Obtaining Digital Signature Certificates (DSC) and Designated Partner Identification Numbers (DPIN)",
+                            "PAN, TAN, and GST registration support",
+                            "Advisory on annual filings and LLP compliance requirements",
+                        ]}
+                        whyChoose={[
+                            "In-depth expertise in LLP laws and compliance",
+                            "Seamless and hassle-free registration process",
+                            "Customized solutions to meet partner and business needs",
+                        ]}
+                        siblingServices={siblingServices}
+                        relatedCategories={relatedCategories}
+                        faqs={faqs}
+                        ctaTitle="Enjoy Partnership Flexibility with Limited Liability"
+                        ctaSubtitle="With our LLP Registration services, businesses can enjoy operational flexibility, reduced compliance burden, and the security of limited liability."
+                        ctaButtons={[
+                            { text: "Schedule Consultation", href: "/contact", variant: "primary" },
+                            { text: "Get a Quote", href: "/contact", variant: "secondary" },
+                        ]}
+                        categoryTitle="Corporate Compliance Services"
+                    />
                 </div>
             </Layout>
         </>

@@ -1,5 +1,6 @@
+
 import Layout from "@/components/layout/Layout"
-import Link from "next/link"
+import ServiceDetailsRightSidebar from "@/components/sections/ServiceDetailsRightSidebar"
 
 export const metadata = {
     title: "Transfer Pricing Services | SSGA CAs",
@@ -10,6 +11,33 @@ export const metadata = {
     openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/international-taxation/transfer-pricing", siteName: "SSGA CAs", title: "Transfer Pricing Services | SSGA CAs", description: "End-to-end transfer pricing services for compliance with Indian and international tax regulations.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Transfer Pricing Services | SSGA CAs", description: "End-to-end transfer pricing services for compliance with Indian and international tax regulations.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
+
+const siblingServices = [
+    { name: "Cross-Border Taxation", href: "/services/international-taxation/cross-border-taxation" },
+    { name: "DTAA Advisory", href: "/services/international-taxation/dtaa" },
+    { name: "Expat Taxation", href: "/services/international-taxation/expat-taxation" },
+    { name: "Foreign Investment Compliance", href: "/services/international-taxation/foreign-investment-compliance" },
+]
+
+const relatedCategories = [
+    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img1.png" },
+    { name: "Audit & Assurance", href: "/services/audit-assurance", image: "/assets/images/sectionimg/servicev1img2.png" },
+    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img3.png" },
+    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img4.png" },
+    { name: "Accounting & Finance", href: "/services/accounting-finance", image: "/assets/images/sectionimg/servicev1img1.png" },
+    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.png" },
+]
+
+const faqs = [
+    { id: 1, question: "What is transfer pricing?", answer: "Transfer pricing refers to the pricing of transactions between related parties (associated enterprises) across borders. It must comply with the arm's length principle - prices should be as if the parties were independent." },
+    { id: 2, question: "Who needs transfer pricing compliance?", answer: "Any enterprise (Indian or foreign) with international transactions or specified domestic transactions with associated enterprises exceeding prescribed thresholds must comply with transfer pricing regulations." },
+    { id: 3, question: "What documentation is required?", answer: "Transfer pricing documentation includes: Master File (global info), Local File (local entity info), Country-by-Country Report (for large MNEs), and supporting benchmarking studies and comparability analysis." },
+    { id: 4, question: "What is arm's length pricing?", answer: "Arm's length pricing means the price that would be charged between independent parties in comparable circumstances. Methods include CUP, RPM, Cost Plus, TNMM, and Profit Split as per OECD and Indian rules." },
+    { id: 5, question: "What is benchmarking analysis?", answer: "Benchmarking involves identifying comparable independent companies/transactions and analyzing their financial ratios to determine an arm's length range for the tested party's results." },
+    { id: 6, question: "What are Safe Harbor Rules?", answer: "Safe Harbor Rules provide predefined arm's length margins for eligible international transactions, simplifying compliance and reducing litigation risk for qualifying taxpayers." },
+    { id: 7, question: "Do you handle transfer pricing audits?", answer: "Yes, we provide representation before Transfer Pricing Officers (TPO), Dispute Resolution Panel (DRP), ITAT, and higher appellate forums for transfer pricing adjustments and litigation." },
+    { id: 8, question: "What is the penalty for non-compliance?", answer: "Penalties include 2% of transaction value for documentation failure, 100-300% of tax on adjustment for understatement, and potential prosecution. Timely compliance is essential." },
+]
 
 export default function TransferPricingPage() {
     return (
@@ -28,55 +56,34 @@ export default function TransferPricingPage() {
                             </div>
                         </div>
                     </div>
-                    <div className="serviceleft-section-area section-padding5">
-                        <div className="container">
-                            <div className="row">
-                                <div className="col-lg-12">
-                                    <div className="serviceauthior-area p-0">
-                                        <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">Transfer Pricing</h1>
-                                        <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">We provide end-to-end Transfer Pricing services to help businesses comply with Indian and international tax regulations while optimizing their global operations. Our services are designed to ensure that all cross-border and related-party transactions meet the arm's length standard and are fully documented to withstand regulatory scrutiny.</p>
-                                        <div className="border30" />
-                                        <h1 className="font-lora font-32 lineh-40 weight-600 color-29 margin-b20 margin-t28">Our Services Include</h1>
-                                        <div className="row">
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Arm's Length Pricing: Determination of fair pricing for international and domestic related-party transactions in line with OECD and Indian regulations</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Documentation Compliance: Preparation and maintenance of transfer pricing documentation, master file, and country-by-country reporting</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Benchmarking Analysis: Conducting industry-specific and transaction-based benchmarking studies to substantiate pricing policies</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Dispute Resolution: Representation before tax authorities and appellate bodies for transfer pricing audits, adjustments, and litigation</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Safe Harbor Rules: Advisory on applicability of safe harbor provisions to simplify compliance and reduce litigation risk</p></div></div>
-                                        </div>
-                                        <div className="border30 margin-t32" />
-                                        <h1 className="font-lora font-32 lineh-40 weight-600 color-29 margin-b20 margin-t28">Why Choose Us?</h1>
-                                        <ul>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> Deep expertise in both domestic and international transfer pricing frameworks</li>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> Research-driven approach with sector-specific insights</li>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> Customized solutions aligned with your global business structure</li>
-                                        </ul>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div className="cta5-section-area section-padding4">
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
-                        <div className="container">
-                            <div className="row align-items-center">
-                                <div className="col-lg-6">
-                                    <div className="cta5-auhtor6-area">
-                                        <h1 className="font-lora font-48 lineh-52 color weight-600 margin-b text-capitalize">Achieve Transfer Pricing Compliance & Tax Efficiency</h1>
-                                        <p className="font-ks font-16 lineh-26 weight-500 color-21">With our Transfer Pricing services, businesses can achieve compliance, minimize disputes, and maintain tax efficiency in their cross-border operations.</p>
-                                    </div>
-                                </div>
-                                <div className="col-lg-2" />
-                                <div className="col-lg-4">
-                                    <div className="cta5-btn5-sexction">
-                                        <Link href="/contact" className="theme6-btn6 bakgrnd5 font-ks lineh-16 weight-700 color font-16">Schedule Consultation <span><i className="fa-solid fa-arrow-right" /></span></Link>
-                                        <Link href="/contact" className="theme6-btn6 backgrnd6 font-ks lineh-16 weight-700 color-29 font-16">Get a Quote <span><i className="fa-solid fa-arrow-right" /></span></Link>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
-                    </div>
+                    <ServiceDetailsRightSidebar
+                        breadcrumbTitle="Transfer Pricing"
+                        mainTitle="Transfer Pricing"
+                        mainDescription="We provide end-to-end Transfer Pricing services to help businesses comply with Indian and international tax regulations while optimizing their global operations. Our services are designed to ensure that all cross-border and related-party transactions meet the arm's length standard and are fully documented to withstand regulatory scrutiny."
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        services={[
+                            "Arm's Length Pricing: Determination of fair pricing for international and domestic related-party transactions in line with OECD and Indian regulations",
+                            "Documentation Compliance: Preparation and maintenance of transfer pricing documentation, master file, and country-by-country reporting",
+                            "Benchmarking Analysis: Conducting industry-specific and transaction-based benchmarking studies to substantiate pricing policies",
+                            "Dispute Resolution: Representation before tax authorities and appellate bodies for transfer pricing audits, adjustments, and litigation",
+                            "Safe Harbor Rules: Advisory on applicability of safe harbor provisions to simplify compliance and reduce litigation risk",
+                        ]}
+                        whyChoose={[
+                            "Deep expertise in both domestic and international transfer pricing frameworks",
+                            "Research-driven approach with sector-specific insights",
+                            "Customized solutions aligned with your global business structure",
+                        ]}
+                        siblingServices={siblingServices}
+                        relatedCategories={relatedCategories}
+                        faqs={faqs}
+                        ctaTitle="Achieve Transfer Pricing Compliance & Tax Efficiency"
+                        ctaSubtitle="With our Transfer Pricing services, businesses can achieve compliance, minimize disputes, and maintain tax efficiency in their cross-border operations."
+                        ctaButtons={[
+                            { text: "Schedule Consultation", href: "/contact", variant: "primary" },
+                            { text: "Get a Quote", href: "/contact", variant: "secondary" },
+                        ]}
+                        categoryTitle="International Taxation Services"
+                    />
                 </div>
             </Layout>
         </>

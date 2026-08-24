@@ -1,5 +1,6 @@
+
 import Layout from "@/components/layout/Layout"
-import Link from "next/link"
+import ServiceDetailsRightSidebar from "@/components/sections/ServiceDetailsRightSidebar"
 
 export const metadata = {
     title: "Forensic Audit Services | SSGA CAs",
@@ -24,6 +25,33 @@ export const metadata = {
     },
 }
 
+const siblingServices = [
+    { name: "Statutory Audit", href: "/services/audit-assurance/statutory-audit" },
+    { name: "Internal Audit", href: "/services/audit-assurance/internal-audit" },
+    { name: "Due Diligence", href: "/services/audit-assurance/due-diligence" },
+    { name: "Risk Assessment", href: "/services/audit-assurance/risk-assessment" },
+]
+
+const relatedCategories = [
+    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img1.png" },
+    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img2.png" },
+    { name: "International Taxation", href: "/services/international-taxation", image: "/assets/images/sectionimg/servicev1img3.png" },
+    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img4.png" },
+    { name: "Accounting & Finance", href: "/services/accounting-finance", image: "/assets/images/sectionimg/servicev1img1.png" },
+    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.png" },
+]
+
+const faqs = [
+    { id: 1, question: "What is forensic audit?", answer: "Forensic audit is a specialized examination of financial records to detect fraud, investigate financial irregularities, and gather evidence suitable for use in legal proceedings." },
+    { id: 2, question: "When do you need a forensic audit?", answer: "When there is suspected fraud, misappropriation of funds, financial misconduct, disputes between partners/shareholders, or regulatory investigations requiring detailed financial analysis." },
+    { id: 3, question: "What does a forensic audit involve?", answer: "Investigation of suspected fraud, analysis of accounting records and electronic data, tracing of funds and identification of irregular transactions, assistance in litigation support, and recommendations for strengthening anti-fraud controls." },
+    { id: 4, question: "Can findings be used in court?", answer: "Yes, our forensic audit reports are prepared to meet evidentiary standards and can be used in legal proceedings, arbitration, and regulatory hearings." },
+    { id: 5, question: "Do you use data analytics tools?", answer: "Yes, we use modern tools and data analytics for accurate results, including transaction testing, pattern analysis, and anomaly detection in large datasets." },
+    { id: 6, question: "Is the investigation confidential?", answer: "Absolutely. We maintain strict confidentiality and objectivity throughout sensitive investigations, with secure handling of all data and findings." },
+    { id: 7, question: "How long does a forensic audit take?", answer: "Timeline varies based on scope and complexity. Typically 4-12 weeks for investigation and reporting. We provide a detailed timeline after initial assessment." },
+    { id: 8, question: "Do you provide post-investigation support?", answer: "Yes, we provide recommendations for strengthening anti-fraud controls and compliance systems, and can assist with implementation and follow-up reviews." },
+]
+
 export default function ForensicAuditPage() {
     return (
         <>
@@ -41,55 +69,34 @@ export default function ForensicAuditPage() {
                             </div>
                         </div>
                     </div>
-                    <div className="serviceleft-section-area section-padding5">
-                        <div className="container">
-                            <div className="row">
-                                <div className="col-lg-12">
-                                    <div className="serviceauthior-area p-0">
-                                        <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">Forensic Audit</h1>
-                                        <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">We provide specialized Forensic Audit services to help organizations detect fraud, investigate financial irregularities, and prevent future risks. Our forensic experts combine accounting, auditing, and investigative skills to uncover the truth behind complex financial transactions.</p>
-                                        <div className="border30" />
-                                        <h1 className="font-lora font-32 lineh-40 weight-600 color-29 margin-b20 margin-t28">Our Services Include</h1>
-                                        <div className="row">
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Investigation of suspected fraud, misappropriation, or financial misconduct</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Analysis of accounting records, electronic data, and supporting documents</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Tracing of funds and identification of irregular transactions</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Assistance in litigation support and dispute resolution</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Recommendations for strengthening anti-fraud controls and compliance systems</p></div></div>
-                                        </div>
-                                        <div className="border30 margin-t32" />
-                                        <h1 className="font-lora font-32 lineh-40 weight-600 color-29 margin-b20 margin-t28">Why Choose Us?</h1>
-                                        <ul>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> Team of highly skilled CAs, CS, and forensic experts</li>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> Use of modern tools and data analytics for accurate results</li>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> Confidential and objective approach to sensitive investigations</li>
-                                        </ul>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div className="cta5-section-area section-padding4">
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
-                        <div className="container">
-                            <div className="row align-items-center">
-                                <div className="col-lg-6">
-                                    <div className="cta5-auhtor6-area">
-                                        <h1 className="font-lora font-48 lineh-52 color weight-600 margin-b text-capitalize">Uncover Financial Truth with Forensic Expertise</h1>
-                                        <p className="font-ks font-16 lineh-26 weight-500 color-21">Our forensic audits not only uncover issues but also provide actionable insights to minimize risks, improve governance, and restore stakeholder confidence.</p>
-                                    </div>
-                                </div>
-                                <div className="col-lg-2" />
-                                <div className="col-lg-4">
-                                    <div className="cta5-btn5-sexction">
-                                        <Link href="/contact" className="theme6-btn6 bakgrnd5 font-ks lineh-16 weight-700 color font-16">Schedule Consultation <span><i className="fa-solid fa-arrow-right" /></span></Link>
-                                        <Link href="/contact" className="theme6-btn6 backgrnd6 font-ks lineh-16 weight-700 color-29 font-16">Get a Quote <span><i className="fa-solid fa-arrow-right" /></span></Link>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
-                    </div>
+                    <ServiceDetailsRightSidebar
+                        breadcrumbTitle="Forensic Audit"
+                        mainTitle="Forensic Audit"
+                        mainDescription="We provide specialized Forensic Audit services to help organizations detect fraud, investigate financial irregularities, and prevent future risks. Our forensic experts combine accounting, auditing, and investigative skills to uncover the truth behind complex financial transactions."
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        services={[
+                            "Investigation of suspected fraud, misappropriation, or financial misconduct",
+                            "Analysis of accounting records, electronic data, and supporting documents",
+                            "Tracing of funds and identification of irregular transactions",
+                            "Assistance in litigation support and dispute resolution",
+                            "Recommendations for strengthening anti-fraud controls and compliance systems",
+                        ]}
+                        whyChoose={[
+                            "Team of highly skilled CAs, CS, and forensic experts",
+                            "Use of modern tools and data analytics for accurate results",
+                            "Confidential and objective approach to sensitive investigations",
+                        ]}
+                        siblingServices={siblingServices}
+                        relatedCategories={relatedCategories}
+                        faqs={faqs}
+                        ctaTitle="Uncover Financial Truth with Forensic Expertise"
+                        ctaSubtitle="Our forensic audits not only uncover issues but also provide actionable insights to minimize risks, improve governance, and restore stakeholder confidence."
+                        ctaButtons={[
+                            { text: "Schedule Consultation", href: "/contact", variant: "primary" },
+                            { text: "Get a Quote", href: "/contact", variant: "secondary" },
+                        ]}
+                        categoryTitle="Audit & Assurance Services"
+                    />
                 </div>
             </Layout>
         </>

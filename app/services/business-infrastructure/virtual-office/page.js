@@ -1,5 +1,6 @@
+
 import Layout from "@/components/layout/Layout"
-import Link from "next/link"
+import ServiceDetailsRightSidebar from "@/components/sections/ServiceDetailsRightSidebar"
 
 export const metadata = {
     title: "Virtual Office Services | SSGA CAs",
@@ -10,6 +11,30 @@ export const metadata = {
     openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/business-infrastructure/virtual-office", siteName: "SSGA CAs", title: "Virtual Office Services | SSGA CAs", description: "Professional business address and office services without physical space costs.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Virtual Office Services | SSGA CAs", description: "Professional business address and office services without physical space costs.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
+
+const siblingServices = [
+    { name: "Resident Director Services", href: "/services/business-infrastructure/resident-director" },
+]
+
+const relatedCategories = [
+    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img1.png" },
+    { name: "Accounting & Finance", href: "/services/accounting-finance", image: "/assets/images/sectionimg/servicev1img2.png" },
+    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img3.png" },
+    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img4.png" },
+    { name: "Audit & Assurance", href: "/services/audit-assurance", image: "/assets/images/sectionimg/servicev1img1.png" },
+    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.png" },
+]
+
+const faqs = [
+    { id: 1, question: "What is a virtual office?", answer: "A virtual office provides a professional business address and office services without the need for physical office space. You can use the address for company registration, GST, ROC, and mail handling." },
+    { id: 2, question: "Can I use a virtual office address for company registration?", answer: "Yes, our premium business addresses are fully compliant for company registration, GST registration, ROC filings, and other statutory requirements." },
+    { id: 3, question: "What mail handling services do you provide?", answer: "We receive, manage, and forward your business correspondence. You can choose from mail collection, scanning, forwarding, or notification services based on your needs." },
+    { id: 4, question: "Do you offer meeting rooms?", answer: "Yes, meeting room access is available as an optional add-on. You can book professional spaces for client meetings when required." },
+    { id: 5, question: "Is this suitable for GST registration?", answer: "Absolutely. Our addresses are accepted for GST registration and compliance across all states where we have locations." },
+    { id: 6, question: "Can I upgrade to a physical office later?", answer: "Yes, we offer flexibility to upgrade to shared or dedicated office space as your business grows, often at the same location." },
+    { id: 7, question: "What are the costs involved?", answer: "We offer affordable pricing with no hidden costs. Packages vary based on services selected - address only, address + mail handling, or full virtual office package." },
+    { id: 8, question: "How quickly can I get set up?", answer: "Typically 1-2 business days after documentation is complete. We provide a quick onboarding process for immediate business presence." },
+]
 
 export default function VirtualOfficePage() {
     return (
@@ -28,58 +53,37 @@ export default function VirtualOfficePage() {
                             </div>
                         </div>
                     </div>
-                    <div className="serviceleft-section-area section-padding5">
-                        <div className="container">
-                            <div className="row">
-                                <div className="col-lg-12">
-                                    <div className="serviceauthior-area p-0">
-                                        <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">Virtual Office Services</h1>
-                                        <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">In today's digital world, businesses no longer need a physical office to establish their presence. A Virtual Office allows you to register your company at a premium business address, access essential office facilities, and stay compliant — without the high costs of renting or maintaining physical space.</p>
-                                        <div className="border30" />
-                                        <h1 className="font-lora font-32 lineh-40 weight-600 color-29 margin-b20 margin-t28">Our Services Include</h1>
-                                        <div className="row">
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Premium Business Address – Use our address for company registration, GST, ROC, and mailing purposes</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Mail Handling & Forwarding – Receive, manage, and forward important business correspondence</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Dedicated Phone & Reception Services – Enhance your corporate image with professional call handling</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> GST & Company Registration Support – Ensure your business stays compliant with local regulations</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Meeting Room Access (Optional) – Book professional spaces for client meetings when required</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Flexibility & Scalability – Upgrade to shared or dedicated office space as your business grows</p></div></div>
-                                        </div>
-                                        <div className="border30 margin-t32" />
-                                        <h1 className="font-lora font-32 lineh-40 weight-600 color-29 margin-b20 margin-t28">Why Choose Us?</h1>
-                                        <ul>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> Trusted by entrepreneurs, startups, and corporates</li>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> Central and compliant office locations for official registrations</li>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> Affordable pricing with no hidden costs</li>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> Backed by a team of professionals for legal and tax compliance support</li>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> One-stop solution combining virtual office + accounting + compliance services</li>
-                                        </ul>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div className="cta5-section-area section-padding4">
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
-                        <div className="container">
-                            <div className="row align-items-center">
-                                <div className="col-lg-6">
-                                    <div className="cta5-auhtor6-area">
-                                        <h1 className="font-lora font-48 lineh-52 color weight-600 margin-b text-capitalize">Establish Your Business Presence Cost-Effectively</h1>
-                                        <p className="font-ks font-16 lineh-26 weight-500 color-21">Legal compliance for GST registration, company incorporation, and ROC filings without the high costs of physical office space.</p>
-                                    </div>
-                                </div>
-                                <div className="col-lg-2" />
-                                <div className="col-lg-4">
-                                    <div className="cta5-btn5-sexction">
-                                        <Link href="/contact" className="theme6-btn6 bakgrnd5 font-ks lineh-16 weight-700 color font-16">Schedule Consultation <span><i className="fa-solid fa-arrow-right" /></span></Link>
-                                        <Link href="/contact" className="theme6-btn6 backgrnd6 font-ks lineh-16 weight-700 color-29 font-16">Get a Quote <span><i className="fa-solid fa-arrow-right" /></span></Link>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
-                    </div>
+                    <ServiceDetailsRightSidebar
+                        breadcrumbTitle="Virtual Office Services"
+                        mainTitle="Virtual Office Services"
+                        mainDescription="In today's digital world, businesses no longer need a physical office to establish their presence. A Virtual Office allows you to register your company at a premium business address, access essential office facilities, and stay compliant — without the high costs of renting or maintaining physical space."
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        services={[
+                            "Premium Business Address – Use our address for company registration, GST, ROC, and mailing purposes",
+                            "Mail Handling & Forwarding – Receive, manage, and forward important business correspondence",
+                            "Dedicated Phone & Reception Services – Enhance your corporate image with professional call handling",
+                            "GST & Company Registration Support – Ensure your business stays compliant with local regulations",
+                            "Meeting Room Access (Optional) – Book professional spaces for client meetings when required",
+                            "Flexibility & Scalability – Upgrade to shared or dedicated office space as your business grows",
+                        ]}
+                        whyChoose={[
+                            "Trusted by entrepreneurs, startups, and corporates",
+                            "Central and compliant office locations for official registrations",
+                            "Affordable pricing with no hidden costs",
+                            "Backed by a team of professionals for legal and tax compliance support",
+                            "One-stop solution combining virtual office + accounting + compliance services",
+                        ]}
+                        siblingServices={siblingServices}
+                        relatedCategories={relatedCategories}
+                        faqs={faqs}
+                        ctaTitle="Establish Your Business Presence Cost-Effectively"
+                        ctaSubtitle="Legal compliance for GST registration, company incorporation, and ROC filings without the high costs of physical office space."
+                        ctaButtons={[
+                            { text: "Schedule Consultation", href: "/contact", variant: "primary" },
+                            { text: "Get a Quote", href: "/contact", variant: "secondary" },
+                        ]}
+                        categoryTitle="Business Infrastructure Services"
+                    />
                 </div>
             </Layout>
         </>

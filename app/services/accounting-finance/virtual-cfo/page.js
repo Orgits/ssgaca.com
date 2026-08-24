@@ -1,5 +1,6 @@
+
 import Layout from "@/components/layout/Layout"
-import Link from "next/link"
+import ServiceDetailsRightSidebar from "@/components/sections/ServiceDetailsRightSidebar"
 
 export const metadata = {
     title: "Virtual CFO Services | SSGA CAs",
@@ -10,6 +11,31 @@ export const metadata = {
     openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/accounting-finance/virtual-cfo", siteName: "SSGA CAs", title: "Virtual CFO Services | SSGA CAs", description: "Strategic financial leadership without the cost of a full-time CFO.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Virtual CFO Services | SSGA CAs", description: "Strategic financial leadership without the cost of a full-time CFO.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
+
+const siblingServices = [
+    { name: "Bookkeeping Services", href: "/services/accounting-finance/bookkeeping" },
+    { name: "Payroll Processing", href: "/services/accounting-finance/payroll-processing" },
+]
+
+const relatedCategories = [
+    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img1.png" },
+    { name: "Audit & Assurance", href: "/services/audit-assurance", image: "/assets/images/sectionimg/servicev1img2.png" },
+    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img3.png" },
+    { name: "International Taxation", href: "/services/international-taxation", image: "/assets/images/sectionimg/servicev1img4.png" },
+    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img1.png" },
+    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.png" },
+]
+
+const faqs = [
+    { id: 1, question: "What is a Virtual CFO?", answer: "A Virtual CFO provides strategic financial leadership and expertise on a part-time or fractional basis, giving you access to high-level financial guidance without the cost of a full-time CFO." },
+    { id: 2, question: "Who should consider Virtual CFO services?", answer: "Startups, SMEs, family businesses, and growing companies that need strategic financial expertise but cannot justify or afford a full-time CFO." },
+    { id: 3, question: "What services does a Virtual CFO provide?", answer: "Financial planning & budgeting, cash flow management, accounting oversight, investor relations & fundraising support, management reporting, risk management, and tax & regulatory advisory." },
+    { id: 4, question: "How does the engagement model work?", answer: "We offer customizable engagement models based on your business needs - from a few days per month to ongoing strategic partnership, with flexible pricing." },
+    { id: 5, question: "Can you help with fundraising?", answer: "Yes, we assist with pitch decks, financial modeling, due diligence preparation, and investor negotiations for fundraising rounds." },
+    { id: 6, question: "Do you provide management reporting?", answer: "Yes, we provide monthly/quarterly MIS, dashboards, and performance reviews to give you real-time visibility into your financial performance." },
+    { id: 7, question: "What industries do you serve?", answer: "We have proven expertise across multi-sector industries including technology, manufacturing, services, healthcare, real estate, and more." },
+    { id: 8, question: "How do I get started?", answer: "Schedule a consultation to discuss your needs. We'll assess your requirements and propose a tailored Virtual CFO engagement plan." },
+]
 
 export default function VirtualCFOPage() {
     return (
@@ -28,59 +54,38 @@ export default function VirtualCFOPage() {
                             </div>
                         </div>
                     </div>
-                    <div className="serviceleft-section-area section-padding5">
-                        <div className="container">
-                            <div className="row">
-                                <div className="col-lg-12">
-                                    <div className="serviceauthior-area p-0">
-                                        <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">Virtual CFO Services</h1>
-                                        <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">In today's competitive business environment, financial expertise is crucial for growth — but not every organization can afford a full-time CFO. We offer Virtual CFO Services that bring you the strategic insights of an experienced CFO without the cost of hiring in-house. We act as your trusted financial partner, helping you manage, monitor, and grow your business with confidence.</p>
-                                        <div className="border30" />
-                                        <h1 className="font-lora font-32 lineh-40 weight-600 color-29 margin-b20 margin-t28">Our Services Include</h1>
-                                        <div className="row">
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Financial Planning & Budgeting – Strategic planning to optimize resources and achieve growth targets</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Cash Flow & Working Capital Management – Ensuring liquidity and efficiency</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Accounting & Compliance Oversight – Review of accounts, compliance monitoring, and internal controls</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Investor Relations & Fundraising Support – Assistance with pitch decks, financial modeling, and due diligence</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Management Reporting – Monthly/quarterly MIS, dashboards, and performance reviews</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Risk Management & Governance – Identifying financial risks and implementing safeguards</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Tax & Regulatory Advisory – Ensuring compliance with Income Tax, GST, and FEMA regulations</p></div></div>
-                                        </div>
-                                        <div className="border30 margin-t32" />
-                                        <h1 className="font-lora font-32 lineh-40 weight-600 color-29 margin-b20 margin-t28">Why Choose Us?</h1>
-                                        <ul>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> Experienced team of CAs, CS, and financial strategists</li>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> Customizable engagement models based on your business needs</li>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> Hands-on support for startups, SMEs, and family businesses</li>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> Focus on both compliance and long-term strategy</li>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> Proven expertise in multi-sector industries</li>
-                                        </ul>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div className="cta5-section-area section-padding4">
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
-                        <div className="container">
-                            <div className="row align-items-center">
-                                <div className="col-lg-6">
-                                    <div className="cta5-auhtor6-area">
-                                        <h1 className="font-lora font-48 lineh-52 color weight-600 margin-b text-capitalize">Strategic Financial Leadership Without the Overhead</h1>
-                                        <p className="font-ks font-16 lineh-26 weight-500 color-21">Access high-level financial expertise at a fraction of the cost. Hands-on support for startups, SMEs, and family businesses.</p>
-                                    </div>
-                                </div>
-                                <div className="col-lg-2" />
-                                <div className="col-lg-4">
-                                    <div className="cta5-btn5-sexction">
-                                        <Link href="/contact" className="theme6-btn6 bakgrnd5 font-ks lineh-16 weight-700 color font-16">Schedule Consultation <span><i className="fa-solid fa-arrow-right" /></span></Link>
-                                        <Link href="/contact" className="theme6-btn6 backgrnd6 font-ks lineh-16 weight-700 color-29 font-16">Get a Quote <span><i className="fa-solid fa-arrow-right" /></span></Link>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
-                    </div>
+                    <ServiceDetailsRightSidebar
+                        breadcrumbTitle="Virtual CFO Services"
+                        mainTitle="Virtual CFO Services"
+                        mainDescription="In today's competitive business environment, financial expertise is crucial for growth — but not every organization can afford a full-time CFO. We offer Virtual CFO Services that bring you the strategic insights of an experienced CFO without the cost of hiring in-house. We act as your trusted financial partner, helping you manage, monitor, and grow your business with confidence."
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        services={[
+                            "Financial Planning & Budgeting – Strategic planning to optimize resources and achieve growth targets",
+                            "Cash Flow & Working Capital Management – Ensuring liquidity and efficiency",
+                            "Accounting & Compliance Oversight – Review of accounts, compliance monitoring, and internal controls",
+                            "Investor Relations & Fundraising Support – Assistance with pitch decks, financial modeling, and due diligence",
+                            "Management Reporting – Monthly/quarterly MIS, dashboards, and performance reviews",
+                            "Risk Management & Governance – Identifying financial risks and implementing safeguards",
+                            "Tax & Regulatory Advisory – Ensuring compliance with Income Tax, GST, and FEMA regulations",
+                        ]}
+                        whyChoose={[
+                            "Experienced team of CAs, CS, and financial strategists",
+                            "Customizable engagement models based on your business needs",
+                            "Hands-on support for startups, SMEs, and family businesses",
+                            "Focus on both compliance and long-term strategy",
+                            "Proven expertise in multi-sector industries",
+                        ]}
+                        siblingServices={siblingServices}
+                        relatedCategories={relatedCategories}
+                        faqs={faqs}
+                        ctaTitle="Strategic Financial Leadership Without the Overhead"
+                        ctaSubtitle="Access high-level financial expertise at a fraction of the cost. Hands-on support for startups, SMEs, and family businesses."
+                        ctaButtons={[
+                            { text: "Schedule Consultation", href: "/contact", variant: "primary" },
+                            { text: "Get a Quote", href: "/contact", variant: "secondary" },
+                        ]}
+                        categoryTitle="Accounting & Finance Services"
+                    />
                 </div>
             </Layout>
         </>

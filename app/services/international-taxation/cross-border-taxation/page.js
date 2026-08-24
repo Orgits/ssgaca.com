@@ -1,5 +1,6 @@
+
 import Layout from "@/components/layout/Layout"
-import Link from "next/link"
+import ServiceDetailsRightSidebar from "@/components/sections/ServiceDetailsRightSidebar"
 
 export const metadata = {
     title: "Cross-Border Taxation Services | SSGA CAs",
@@ -10,6 +11,33 @@ export const metadata = {
     openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/international-taxation/cross-border-taxation", siteName: "SSGA CAs", title: "Cross-Border Taxation Services | SSGA CAs", description: "Expert advisory on cross-border taxation for global transactions and operations.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Cross-Border Taxation Services | SSGA CAs", description: "Expert advisory on cross-border taxation for global transactions and operations.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
+
+const siblingServices = [
+    { name: "Transfer Pricing", href: "/services/international-taxation/transfer-pricing" },
+    { name: "DTAA Advisory", href: "/services/international-taxation/dtaa" },
+    { name: "Expat Taxation", href: "/services/international-taxation/expat-taxation" },
+    { name: "Foreign Investment Compliance", href: "/services/international-taxation/foreign-investment-compliance" },
+]
+
+const relatedCategories = [
+    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img1.png" },
+    { name: "Audit & Assurance", href: "/services/audit-assurance", image: "/assets/images/sectionimg/servicev1img2.png" },
+    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img3.png" },
+    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img4.png" },
+    { name: "Accounting & Finance", href: "/services/accounting-finance", image: "/assets/images/sectionimg/servicev1img1.png" },
+    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.png" },
+]
+
+const faqs = [
+    { id: 1, question: "What is cross-border taxation?", answer: "Cross-border taxation deals with tax implications of international transactions, foreign income, investments, and operations. It involves Indian tax laws, foreign tax laws, tax treaties (DTAAs), and international regulations." },
+    { id: 2, question: "What services do you provide for cross-border transactions?", answer: "We provide advisory on taxation of foreign income/investments, FEMA/RBI compliance, tax-efficient structuring, foreign tax credits, treaty benefits, and representation in cross-border tax disputes." },
+    { id: 3, question: "How do DTAAs help in cross-border taxation?", answer: "Double Taxation Avoidance Agreements (DTAAs) prevent income from being taxed twice in two countries. They provide reduced withholding tax rates, tax credits, and exemption mechanisms for cross-border income." },
+    { id: 4, question: "What is FEMA compliance?", answer: "FEMA (Foreign Exchange Management Act) regulates cross-border transactions, foreign investments, and remittances. Compliance includes approvals, reporting, and adherence to sectoral caps and conditions." },
+    { id: 5, question: "Can you help with foreign tax credit claims?", answer: "Yes, we assist in claiming foreign tax credits under Indian tax laws and relevant DTAAs to avoid double taxation on the same income." },
+    { id: 6, question: "Do you advise on inbound and outbound investments?", answer: "Yes, we provide tax and regulatory advisory for both inbound (foreign investment into India) and outbound (Indian investment abroad) transactions." },
+    { id: 7, question: "What is the role of transfer pricing in cross-border taxation?", answer: "Transfer pricing ensures that cross-border related-party transactions are priced at arm's length. It's a critical compliance area for multinational enterprises with international transactions." },
+    { id: 8, question: "How do you handle cross-border tax disputes?", answer: "We provide representation before Indian tax authorities, assistance with advance rulings, mutual agreement procedures (MAP) under DTAAs, and appellate representation." },
+]
 
 export default function CrossBorderTaxationPage() {
     return (
@@ -28,55 +56,34 @@ export default function CrossBorderTaxationPage() {
                             </div>
                         </div>
                     </div>
-                    <div className="serviceleft-section-area section-padding5">
-                        <div className="container">
-                            <div className="row">
-                                <div className="col-lg-12">
-                                    <div className="serviceauthior-area p-0">
-                                        <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">Cross-Border Taxation</h1>
-                                        <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">We provide expert advisory on Cross-Border Taxation to help businesses and individuals navigate complex international tax rules. Our services ensure compliance while optimizing tax efficiency for global transactions and operations.</p>
-                                        <div className="border30" />
-                                        <h1 className="font-lora font-32 lineh-40 weight-600 color-29 margin-b20 margin-t28">Our Services Include</h1>
-                                        <div className="row">
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Advisory on taxation of foreign income, investments, and remittances</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Guidance on compliance with FEMA, RBI, and Indian tax regulations</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Structuring cross-border transactions to minimize tax exposure</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Assistance with foreign tax credits and treaty benefits</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Representation before tax authorities in cross-border disputes</p></div></div>
-                                        </div>
-                                        <div className="border30 margin-t32" />
-                                        <h1 className="font-lora font-32 lineh-40 weight-600 color-29 margin-b20 margin-t28">Why Choose Us?</h1>
-                                        <ul>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> Experienced professionals with expertise in international taxation and compliance</li>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> Practical, tailored solutions to optimize tax outcomes</li>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> End-to-end support for global business operations</li>
-                                        </ul>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div className="cta5-section-area section-padding4">
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
-                        <div className="container">
-                            <div className="row align-items-center">
-                                <div className="col-lg-6">
-                                    <div className="cta5-auhtor6-area">
-                                        <h1 className="font-lora font-48 lineh-52 color weight-600 margin-b text-capitalize">Manage Global Tax Obligations with Confidence</h1>
-                                        <p className="font-ks font-16 lineh-26 weight-500 color-21">With our Cross-Border Taxation services, clients can confidently manage international tax obligations, mitigate risks, and achieve strategic business goals.</p>
-                                    </div>
-                                </div>
-                                <div className="col-lg-2" />
-                                <div className="col-lg-4">
-                                    <div className="cta5-btn5-sexction">
-                                        <Link href="/contact" className="theme6-btn6 bakgrnd5 font-ks lineh-16 weight-700 color font-16">Schedule Consultation <span><i className="fa-solid fa-arrow-right" /></span></Link>
-                                        <Link href="/contact" className="theme6-btn6 backgrnd6 font-ks lineh-16 weight-700 color-29 font-16">Get a Quote <span><i className="fa-solid fa-arrow-right" /></span></Link>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
-                    </div>
+                    <ServiceDetailsRightSidebar
+                        breadcrumbTitle="Cross-Border Taxation"
+                        mainTitle="Cross-Border Taxation"
+                        mainDescription="We provide expert advisory on Cross-Border Taxation to help businesses and individuals navigate complex international tax rules. Our services ensure compliance while optimizing tax efficiency for global transactions and operations."
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        services={[
+                            "Advisory on taxation of foreign income, investments, and remittances",
+                            "Guidance on compliance with FEMA, RBI, and Indian tax regulations",
+                            "Structuring cross-border transactions to minimize tax exposure",
+                            "Assistance with foreign tax credits and treaty benefits",
+                            "Representation before tax authorities in cross-border disputes",
+                        ]}
+                        whyChoose={[
+                            "Experienced professionals with expertise in international taxation and compliance",
+                            "Practical, tailored solutions to optimize tax outcomes",
+                            "End-to-end support for global business operations",
+                        ]}
+                        siblingServices={siblingServices}
+                        relatedCategories={relatedCategories}
+                        faqs={faqs}
+                        ctaTitle="Manage Global Tax Obligations with Confidence"
+                        ctaSubtitle="With our Cross-Border Taxation services, clients can confidently manage international tax obligations, mitigate risks, and achieve strategic business goals."
+                        ctaButtons={[
+                            { text: "Schedule Consultation", href: "/contact", variant: "primary" },
+                            { text: "Get a Quote", href: "/contact", variant: "secondary" },
+                        ]}
+                        categoryTitle="International Taxation Services"
+                    />
                 </div>
             </Layout>
         </>

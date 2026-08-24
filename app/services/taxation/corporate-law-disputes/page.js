@@ -1,5 +1,6 @@
+
 import Layout from "@/components/layout/Layout"
-import Link from "next/link"
+import ServiceDetailsRightSidebar from "@/components/sections/ServiceDetailsRightSidebar"
 
 export const metadata = {
     title: "Corporate Law Disputes | SSGA CAs",
@@ -10,6 +11,32 @@ export const metadata = {
     openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/taxation/corporate-law-disputes", siteName: "SSGA CAs", title: "Corporate Law Disputes | SSGA CAs", description: "Expert advisory and representation in corporate law disputes.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Corporate Law Disputes | SSGA CAs", description: "Expert advisory and representation in corporate law disputes.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
+
+const siblingServices = [
+    { name: "Corporate Tax Filing", href: "/services/taxation/corporate-tax-filing" },
+    { name: "Income Tax Litigation", href: "/services/taxation/income-tax-litigation" },
+    { name: "Personal Tax Filing", href: "/services/taxation/personal-tax-filing" },
+]
+
+const relatedCategories = [
+    { name: "Audit & Assurance", href: "/services/audit-assurance", image: "/assets/images/sectionimg/servicev1img1.png" },
+    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img2.png" },
+    { name: "International Taxation", href: "/services/international-taxation", image: "/assets/images/sectionimg/servicev1img3.png" },
+    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img4.png" },
+    { name: "Accounting & Finance", href: "/services/accounting-finance", image: "/assets/images/sectionimg/servicev1img1.png" },
+    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.png" },
+]
+
+const faqs = [
+    { id: 1, question: "What types of corporate disputes do you handle?", answer: "We handle shareholder disputes, director disputes, governance conflicts, oppression & mismanagement cases, class action suits, and disputes arising from mergers, acquisitions, and restructuring." },
+    { id: 2, question: "What is the role of NCLT/NCLAT in corporate disputes?", answer: "NCLT (National Company Law Tribunal) is the primary adjudicating authority for corporate disputes under the Companies Act. NCLAT is the appellate tribunal. We represent clients at both levels." },
+    { id: 3, question: "Can you help with shareholder agreements?", answer: "Yes, we assist in drafting, reviewing, and enforcing shareholder agreements, including drag-along/tag-along rights, pre-emption rights, dispute resolution mechanisms, and exit provisions." },
+    { id: 4, question: "What is oppression and mismanagement?", answer: "Under Section 241-242 of the Companies Act, members can petition NCLT if company affairs are conducted in a manner prejudicial to public interest or oppressive to members. We represent petitioners and respondents." },
+    { id: 5, question: "Do you handle director disqualification matters?", answer: "Yes, we advise on director disqualification under Section 164, represent directors in disqualification proceedings, and assist with compounding and rectification." },
+    { id: 6, question: "Can disputes be resolved without litigation?", answer: "Absolutely. We prioritize mediation, negotiation, and settlement to resolve disputes efficiently. Many corporate disputes are resolved through structured negotiation or arbitration." },
+    { id: 7, question: "What about related party transaction disputes?", answer: "We handle disputes arising from related party transactions, including valuation challenges, approval process compliance, and arm's length pricing issues." },
+    { id: 8, question: "How do you approach corporate dispute resolution?", answer: "We follow a strategic approach: legal assessment, risk evaluation, strategy formulation, negotiation/mediation, and if necessary, aggressive representation in tribunals and courts." },
+]
 
 export default function CorporateLawDisputesPage() {
     return (
@@ -28,55 +55,34 @@ export default function CorporateLawDisputesPage() {
                             </div>
                         </div>
                     </div>
-                    <div className="serviceleft-section-area section-padding5">
-                        <div className="container">
-                            <div className="row">
-                                <div className="col-lg-12">
-                                    <div className="serviceauthior-area p-0">
-                                        <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">Corporate Law Disputes</h1>
-                                        <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">We provide expert advisory and representation in Corporate Law Disputes, helping businesses resolve conflicts related to governance, shareholders, directors, and compliance matters. Our team ensures that disputes are managed efficiently while minimizing disruption to operations.</p>
-                                        <div className="border30" />
-                                        <h1 className="font-lora font-32 lineh-40 weight-600 color-29 margin-b20 margin-t28">Our Services Include</h1>
-                                        <div className="row">
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Handling shareholder and director disputes</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Resolution of conflicts arising from corporate governance issues</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Advisory on compliance and regulatory matters under the Companies Act</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Representation before NCLT, NCLAT, and other tribunals</p></div></div>
-                                            <div className="col-lg-6 margin-b16"><div className="checkservice-area"><p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> Support in mediation, negotiation, and settlement processes</p></div></div>
-                                        </div>
-                                        <div className="border30 margin-t32" />
-                                        <h1 className="font-lora font-32 lineh-40 weight-600 color-29 margin-b20 margin-t28">Why Choose Us?</h1>
-                                        <ul>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> Experienced professionals well-versed in corporate laws and regulations</li>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> Practical solutions tailored to business objectives</li>
-                                            <li className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12"><span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> Strong representation and proactive dispute management</li>
-                                        </ul>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div className="cta5-section-area section-padding4">
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
-                        <div className="container">
-                            <div className="row align-items-center">
-                                <div className="col-lg-6">
-                                    <div className="cta5-auhtor6-area">
-                                        <h1 className="font-lora font-48 lineh-52 color weight-600 margin-b text-capitalize">Resolve Corporate Disputes Effectively</h1>
-                                        <p className="font-ks font-16 lineh-26 weight-500 color-21">By leveraging our expertise, companies can resolve disputes effectively, ensure compliance, and maintain smooth corporate operations.</p>
-                                    </div>
-                                </div>
-                                <div className="col-lg-2" />
-                                <div className="col-lg-4">
-                                    <div className="cta5-btn5-sexction">
-                                        <Link href="/contact" className="theme6-btn6 bakgrnd5 font-ks lineh-16 weight-700 color font-16">Schedule Consultation <span><i className="fa-solid fa-arrow-right" /></span></Link>
-                                        <Link href="/contact" className="theme6-btn6 backgrnd6 font-ks lineh-16 weight-700 color-29 font-16">Get a Quote <span><i className="fa-solid fa-arrow-right" /></span></Link>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
-                    </div>
+                    <ServiceDetailsRightSidebar
+                        breadcrumbTitle="Corporate Law Disputes"
+                        mainTitle="Corporate Law Disputes"
+                        mainDescription="We provide expert advisory and representation in Corporate Law Disputes, helping businesses resolve conflicts related to governance, shareholders, directors, and compliance matters. Our team ensures that disputes are managed efficiently while minimizing disruption to operations."
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        services={[
+                            "Handling shareholder and director disputes",
+                            "Resolution of conflicts arising from corporate governance issues",
+                            "Advisory on compliance and regulatory matters under the Companies Act",
+                            "Representation before NCLT, NCLAT, and other tribunals",
+                            "Support in mediation, negotiation, and settlement processes",
+                        ]}
+                        whyChoose={[
+                            "Experienced professionals well-versed in corporate laws and regulations",
+                            "Practical solutions tailored to business objectives",
+                            "Strong representation and proactive dispute management",
+                        ]}
+                        siblingServices={siblingServices}
+                        relatedCategories={relatedCategories}
+                        faqs={faqs}
+                        ctaTitle="Resolve Corporate Disputes Effectively"
+                        ctaSubtitle="By leveraging our expertise, companies can resolve disputes effectively, ensure compliance, and maintain smooth corporate operations."
+                        ctaButtons={[
+                            { text: "Schedule Consultation", href: "/contact", variant: "primary" },
+                            { text: "Get a Quote", href: "/contact", variant: "secondary" },
+                        ]}
+                        categoryTitle="Taxation & Litigation Services"
+                    />
                 </div>
             </Layout>
         </>
