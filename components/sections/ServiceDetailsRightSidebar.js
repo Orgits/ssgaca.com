@@ -1,5 +1,6 @@
 import Link from "next/link"
 import FAQAccordion from "./FAQAccordion"
+import { getRelatedServices } from "@/lib/services"
 
 export default function ServiceDetailsRightSidebar({
     breadcrumbTitle,
@@ -24,8 +25,15 @@ export default function ServiceDetailsRightSidebar({
     categoryTitle = "Our Services",
     showRelatedServices = true,
     showFAQ = true,
-    showCTA = true
+    showCTA = true,
+    currentSlug = "",
+    currentCategoryHref = ""
 }) {
+    // Get related services from the same category, excluding current service
+    const relatedServices = (currentSlug && currentCategoryHref) 
+        ? getRelatedServices(currentSlug, currentCategoryHref, 6)
+        : [];
+
     return (
         <>
             <div className="serviceleft-section-area section-padding5">
@@ -169,7 +177,7 @@ export default function ServiceDetailsRightSidebar({
                     </div>
                 </div>
             </div>
-            {showRelatedServices && relatedCategories.length > 0 && (
+            {showRelatedServices && relatedServices.length > 0 && (
                 <div className="serviceleftblog-section-area section-padding8">
                     <div className="container">
                         <div className="row">
@@ -179,26 +187,22 @@ export default function ServiceDetailsRightSidebar({
                                 </div>
                             </div>
                         </div>
-                        <div className="row">
-                            {relatedCategories.map((service, index) => (
+                        <div className="row g-4">
+                            {relatedServices.map((service, index) => (
                                 <div key={index} className="col-lg-4 col-md-6">
-                                    <div className="service3-boxarea margin-b30 bgservice2">
-                                        <div className="row">
-                                            <div className="col-lg-6">
-                                                <div className="service3-text2">
-                                                    <Link href={service.href}>
-                                                        <h1 className="font-lora font-22 lineh-24 color-29 weight-600 margin-b">{service.name}</h1>
-                                                    </Link>
-                                                    <p className="font-ks font-16 lineh-26 weight-500 color-30">Explore our specialized services under {service.name.toLowerCase()}.</p>
-                                                    <Link href={service.href} className="font-ks font-16 lineh-16 color-29 weight-700 margin-t d-inline-block laearnmore2">View Services <span><i className="fa-solid fa-arrow-right" /></span></Link>
-                                                </div>
+                                    <div className="related-service-card h-100">
+                                        <Link href={service.href} className="d-block h-100 text-decoration-none">
+                                            <div className="related-service-image">
+                                                <img src={service.image} alt={service.name} className="img-fluid w-100" />
                                             </div>
-                                            <div className="col-lg-6">
-                                                <div className="service3-imag1">
-                                                    <img src={service.image || "/assets/images/sectionimg/servicev1img1.png"} alt={service.name} />
-                                                </div>
+                                            <div className="related-service-content p-4">
+                                                <h3 className="font-lora font-20 lineh-28 weight-600 color-29 mb-3">{service.name}</h3>
+                                                <p className="font-ks font-15 lineh-24 weight-500 color-30 mb-3" style={{display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical', overflow: 'hidden'}}>{service.description}</p>
+                                                <span className="font-ks font-14 lineh-16 weight-600 color-29 d-inline-flex align-items-center">
+                                                    View Details <i className="fa-solid fa-arrow-right ms-2"></i>
+                                                </span>
                                             </div>
-                                        </div>
+                                        </Link>
                                     </div>
                                 </div>
                             ))}

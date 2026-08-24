@@ -67,7 +67,9 @@ export default function CompanyFormationPage() {
                             { text: "Get a Quote", href: "/contact", variant: "secondary" },
                         ]}
                         categoryTitle="Corporate Compliance Services"
-                    />
+                    
+                        currentSlug="company-formation"
+                        currentCategoryHref="/services/corporate-compliance"/>
                 </div>
             </Layout>
         </>

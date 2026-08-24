@@ -66,7 +66,9 @@ export default function ForeignInvestmentCompliancePage() {
                             { text: "Get a Quote", href: "/contact", variant: "secondary" },
                         ]}
                         categoryTitle="International Taxation Services"
-                    />
+                    
+                        currentSlug="foreign-investment-compliance"
+                        currentCategoryHref="/services/international-taxation"/>
                 </div>
             </Layout>
         </>

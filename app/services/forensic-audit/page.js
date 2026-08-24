@@ -70,7 +70,9 @@ export default function ForensicAuditPage() {
                             { text: "Get a Quote", href: "/contact", variant: "secondary" },
                         ]}
                         categoryTitle="Audit & Assurance Services"
-                    />
+                    
+                        currentSlug="forensic-audit"
+                        currentCategoryHref="/services/audit-assurance"/>
                 </div>
             </Layout>
         </>

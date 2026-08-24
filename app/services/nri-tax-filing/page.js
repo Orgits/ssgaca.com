@@ -67,7 +67,9 @@ export default function NRITaxFilingPage() {
                             { text: "Get a Quote", href: "/contact", variant: "secondary" },
                         ]}
                         categoryTitle="NRI Services"
-                    />
+                    
+                        currentSlug="nri-tax-filing"
+                        currentCategoryHref="/services/nri-services"/>
                 </div>
             </Layout>
         </>

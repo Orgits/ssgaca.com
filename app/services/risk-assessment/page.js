@@ -70,7 +70,9 @@ export default function RiskAssessmentPage() {
                             { text: "Get a Quote", href: "/contact", variant: "secondary" },
                         ]}
                         categoryTitle="Audit & Assurance Services"
-                    />
+                    
+                        currentSlug="risk-assessment"
+                        currentCategoryHref="/services/audit-assurance"/>
                 </div>
             </Layout>
         </>

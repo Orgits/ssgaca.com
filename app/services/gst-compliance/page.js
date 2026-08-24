@@ -70,7 +70,9 @@ export default function GSTCompliancePage() {
                             { text: "Get a Quote", href: "/contact", variant: "secondary" },
                         ]}
                         categoryTitle="GST Compliance Services"
-                    />
+                    
+                        currentSlug="gst-compliance"
+                        currentCategoryHref="/services/gst-compliance"/>
                 </div>
             </Layout>
         </>

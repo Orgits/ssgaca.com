@@ -66,7 +66,9 @@ export default function DTAAPage() {
                             { text: "Get a Quote", href: "/contact", variant: "secondary" },
                         ]}
                         categoryTitle="International Taxation Services"
-                    />
+                    
+                        currentSlug="dtaa"
+                        currentCategoryHref="/services/international-taxation"/>
                 </div>
             </Layout>
         </>

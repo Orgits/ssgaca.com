@@ -67,7 +67,9 @@ export default function LLPRegistrationPage() {
                             { text: "Get a Quote", href: "/contact", variant: "secondary" },
                         ]}
                         categoryTitle="Corporate Compliance Services"
-                    />
+                    
+                        currentSlug="llp-registration"
+                        currentCategoryHref="/services/corporate-compliance"/>
                 </div>
             </Layout>
         </>

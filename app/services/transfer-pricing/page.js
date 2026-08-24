@@ -67,7 +67,9 @@ export default function TransferPricingPage() {
                             { text: "Get a Quote", href: "/contact", variant: "secondary" },
                         ]}
                         categoryTitle="International Taxation Services"
-                    />
+                    
+                        currentSlug="transfer-pricing"
+                        currentCategoryHref="/services/international-taxation"/>
                 </div>
             </Layout>
         </>

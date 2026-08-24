@@ -70,7 +70,9 @@ export default function IncomeTaxLitigationPage() {
                             { text: "Get a Quote", href: "/contact", variant: "secondary" },
                         ]}
                         categoryTitle="Taxation & Litigation Services"
-                    />
+                    
+                        currentSlug="income-tax-litigation"
+                        currentCategoryHref="/services/taxation"/>
                 </div>
             </Layout>
         </>

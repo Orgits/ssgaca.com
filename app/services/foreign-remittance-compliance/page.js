@@ -68,7 +68,9 @@ export default function ForeignRemittanceCompliancePage() {
                             { text: "Get a Quote", href: "/contact", variant: "secondary" },
                         ]}
                         categoryTitle="NRI Services"
-                    />
+                    
+                        currentSlug="foreign-remittance-compliance"
+                        currentCategoryHref="/services/nri-services"/>
                 </div>
             </Layout>
         </>

@@ -66,7 +66,9 @@ export default function ROCCompliancesPage() {
                             { text: "Get a Quote", href: "/contact", variant: "secondary" },
                         ]}
                         categoryTitle="Corporate Compliance Services"
-                    />
+                    
+                        currentSlug="roc-compliances"
+                        currentCategoryHref="/services/corporate-compliance"/>
                 </div>
             </Layout>
         </>

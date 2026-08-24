@@ -68,7 +68,9 @@ export default function PropertyTaxationForNRIsPage() {
                             { text: "Get a Quote", href: "/contact", variant: "secondary" },
                         ]}
                         categoryTitle="NRI Services"
-                    />
+                    
+                        currentSlug="property-taxation-for-nris"
+                        currentCategoryHref="/services/nri-services"/>
                 </div>
             </Layout>
         </>

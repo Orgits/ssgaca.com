@@ -67,7 +67,9 @@ export default function BusinessRestructuringPage() {
                             { text: "Get a Quote", href: "/contact", variant: "secondary" },
                         ]}
                         categoryTitle="Corporate Compliance Services"
-                    />
+                    
+                        currentSlug="business-restructuring"
+                        currentCategoryHref="/services/corporate-compliance"/>
                 </div>
             </Layout>
         </>
