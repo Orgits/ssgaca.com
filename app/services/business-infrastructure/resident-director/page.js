@@ -39,7 +39,7 @@ const faqs = [
 export default function ResidentDirectorPage() {
     return (
         <>
-            <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Resident Director Services">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Resident Director Services">
                 <div>
                     <div className="servicev1-section-area section-padding5">
                         <div className="container">

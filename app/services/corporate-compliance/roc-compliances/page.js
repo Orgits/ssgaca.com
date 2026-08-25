@@ -42,7 +42,7 @@ const faqs = [
 export default function ROCCompliancesPage() {
     return (
         <>
-            <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="ROC Compliances">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="ROC Compliances">
                 <div>
                     <div className="servicev1-section-area section-padding5">
                         <div className="container">

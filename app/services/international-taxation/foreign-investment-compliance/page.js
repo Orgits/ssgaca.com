@@ -42,7 +42,7 @@ const faqs = [
 export default function ForeignInvestmentCompliancePage() {
     return (
         <>
-            <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Foreign Investment Compliance">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Foreign Investment Compliance">
                 <div>
                     <div className="servicev1-section-area section-padding5">
                         <div className="container">

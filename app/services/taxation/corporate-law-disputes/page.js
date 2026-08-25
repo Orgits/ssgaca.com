@@ -41,7 +41,7 @@ const faqs = [
 export default function CorporateLawDisputesPage() {
     return (
         <>
-            <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Corporate Law Disputes">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Corporate Law Disputes">
                 <div>
                     <div className="servicev1-section-area section-padding5">
                         <div className="container">

@@ -12712,7 +12712,8 @@ a.solutions2 span i {
 }
 
 .mega-menu-wrapper:hover .services-mega-menu,
-.mega-menu-wrapper:focus-within .services-mega-menu {
+.mega-menu-wrapper:focus-within .services-mega-menu,
+.mega-menu-wrapper .services-mega-menu.is-open {
     opacity: 1;
     visibility: visible;
     transform: translateY(0);

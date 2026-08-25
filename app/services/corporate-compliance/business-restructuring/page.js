@@ -42,7 +42,7 @@ const faqs = [
 export default function BusinessRestructuringPage() {
     return (
         <>
-            <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Business Restructuring">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Business Restructuring">
                 <div>
                     <div className="servicev1-section-area section-padding5">
                         <div className="container">

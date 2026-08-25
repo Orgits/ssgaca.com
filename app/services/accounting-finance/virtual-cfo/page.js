@@ -40,7 +40,7 @@ const faqs = [
 export default function VirtualCFOPage() {
     return (
         <>
-            <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Virtual CFO Services">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Virtual CFO Services">
                 <div>
                     <div className="servicev1-section-area section-padding5">
                         <div className="container">

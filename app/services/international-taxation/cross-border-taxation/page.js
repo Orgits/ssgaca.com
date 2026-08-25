@@ -42,7 +42,7 @@ const faqs = [
 export default function CrossBorderTaxationPage() {
     return (
         <>
-            <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Cross-Border Taxation">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Cross-Border Taxation">
                 <div>
                     <div className="servicev1-section-area section-padding5">
                         <div className="container">

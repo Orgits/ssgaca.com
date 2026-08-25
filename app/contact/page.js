@@ -22,7 +22,7 @@ export default function ContactPage() {
     };
     return (
         <>
-            <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Contact Us">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Contact Us">
                 <div>
                     <div className="contcatinner2-scetio-area section-padding5">
                         <div className="container">

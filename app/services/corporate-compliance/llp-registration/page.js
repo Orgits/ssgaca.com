@@ -42,7 +42,7 @@ const faqs = [
 export default function LLPRegistrationPage() {
     return (
         <>
-            <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="LLP Registration">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="LLP Registration">
                 <div>
                     <div className="servicev1-section-area section-padding5">
                         <div className="container">

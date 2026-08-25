@@ -39,7 +39,7 @@ const faqs = [
 export default function VirtualOfficePage() {
     return (
         <>
-            <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Virtual Office Services">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Virtual Office Services">
                 <div>
                     <div className="servicev1-section-area section-padding5">
                         <div className="container">

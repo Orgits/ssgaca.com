@@ -11,9 +11,9 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
                         <div className="row">
                             <div className="col-12">
                                 <div className="header-elements">
-                                    <div className="site-logo">
-                                        <Link href="/"><img src="/assets/images/logo/ssgaca-logo.svg" alt="SSGA CAs" style={{ width: '180px', height: 'auto' }} /></Link>
-                                    </div>
+<div className="site-logo">
+    <Link href="/"><img src="/assets/images/logo/ssgaca-logo.svg" alt="SSGA CAs" style={{ maxWidth: '180px', width: '100%', height: 'auto' }} /></Link>
+</div>
                                     <div className="main-menu-ex homepage5 mainmenuex">
                                         <ul>
                                             {navigationItems.map((item, index) => (

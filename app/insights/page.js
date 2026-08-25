@@ -85,7 +85,7 @@ const insights = [
 export default function InsightsPage() {
     return (
         <>
-            <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Insights">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Insights">
                 <div>
                     <div className="servicev1-section-area section-padding5">
                         <div className="container">

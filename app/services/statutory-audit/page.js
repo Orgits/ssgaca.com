@@ -1,17 +1,9 @@
 import Layout from "@/components/layout/Layout"
 import ServiceDetailsRightSidebar from "@/components/sections/ServiceDetailsRightSidebar"
-import { getSiblingServices, getRelatedCategories } from "@/lib/services"
+import { getSiblingServices, getRelatedCategories, getServiceBySlug } from "@/lib/services"
+import { BreadcrumbSchema, ServiceSchema, FAQSchema, WebPageSchema } from "@/components/seo/StructuredData"
 
-export const metadata = {
-    title: "Statutory Audit Services | SSGA CAs",
-    description: "Independent Statutory Audit services per Companies Act 2013 - financial statement verification, internal controls evaluation, compliance certification, and governance enhancement for companies and LLPs.",
-    keywords: ["Statutory Audit", "Companies Act Audit", "Financial Statement Audit", "Internal Controls", "ROC Compliance", "LLP Audit"],
-    authors: [{ name: "SSGA CAs" }],
-    robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/statutory-audit", siteName: "SSGA CAs", title: "Statutory Audit Services | SSGA CAs", description: "Independent and reliable Statutory Audit services in compliance with Companies Act.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
-    twitter: { card: "summary_large_image", title: "Statutory Audit Services | SSGA CAs", description: "Independent and reliable Statutory Audit services in compliance with Companies Act.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
-}
-
+const service = getServiceBySlug("statutory-audit")
 const siblingServices = getSiblingServices("statutory-audit")
 const relatedCategories = getRelatedCategories("/services/audit-assurance")
 
@@ -26,17 +18,57 @@ const faqs = [
     { id: 8, question: "How do I engage SSGA CAs for statutory audit?", answer: "Contact us through our website, call +91 99538 56288, or email info@ssgaca.com. We'll schedule a discovery meeting to understand your requirements, propose a tailored audit plan with timeline and fees, and upon agreement, commence the engagement." },
 ]
 
+const breadcrumbs = [
+    { name: 'Home', url: 'https://ssgacas.com' },
+    { name: 'Services', url: 'https://ssgacas.com/services' },
+    { name: 'Audit & Assurance Services', url: 'https://ssgacas.com/services/audit-assurance' },
+    { name: service?.name || 'Statutory Audit', url: `https://ssgacas.com/services/audit-assurance/${service?.slug || 'statutory-audit'}` },
+]
+
+const serviceUrl = `https://ssgacas.com/services/audit-assurance/${service?.slug || 'statutory-audit'}`
+
+export const metadata = {
+    title: service?.metaTitle || "Statutory Audit Services | SSGA CAs",
+    description: service?.metaDescription || "Independent Statutory Audit services per Companies Act 2013 - financial statement verification, internal controls evaluation, compliance certification, and governance enhancement for companies and LLPs.",
+    keywords: ["Statutory Audit", "Companies Act Audit", "Financial Statement Audit", "Internal Controls", "ROC Compliance", "LLP Audit"],
+    authors: [{ name: "SSGA CAs" }],
+    robots: "index, follow",
+    openGraph: { 
+        type: "website", 
+        locale: "en_IN", 
+        url: serviceUrl, 
+        siteName: "SSGA CAs", 
+        title: service?.metaTitle || "Statutory Audit Services | SSGA CAs", 
+        description: service?.metaDescription || "Independent and reliable Statutory Audit services in compliance with Companies Act.", 
+        images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] 
+    },
+    twitter: { card: "summary_large_image", title: service?.metaTitle || "Statutory Audit Services | SSGA CAs", description: service?.metaDescription || "Independent and reliable Statutory Audit services in compliance with Companies Act.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
+    alternates: {
+        canonical: serviceUrl,
+    },
+}
+
 export default function StatutoryAuditPage() {
     return (
         <>
-            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Statutory Audit">
+            <BreadcrumbSchema breadcrumbs={breadcrumbs} />
+            {service && <ServiceSchema service={service} category={service.category} categorySlug="audit-assurance" />}
+            <WebPageSchema
+                name={`${service?.name || 'Statutory Audit'} | SSGA CAs`}
+                description={service?.metaDescription || "Independent Statutory Audit services per Companies Act 2013"}
+                url={serviceUrl}
+                image={service?.image ? `https://ssgacas.com${service.image}` : undefined}
+                author="SSGA CAs"
+            />
+            {faqs.length > 0 && <FAQSchema faqs={faqs} />}
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle={service?.name || "Statutory Audit"}>
                 <div>
                     <div className="servicev1-section-area section-padding5">
                         <div className="container">
                             <div className="row">
                                 <div className="col-lg-7 m-auto">
                                     <div className="servicev1-textarea margin-b60 text-center">
-                                        <h1 className="font-48 font-lora weight-600 color-29 lineh-56">Statutory Audit</h1>
+                                        <h1 className="font-48 font-lora weight-600 color-29 lineh-56">{service?.h1 || "Statutory Audit Services"}</h1>
                                         <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-t20">Independent, reliable audit services ensuring compliance with Companies Act and building stakeholder confidence.</p>
                                     </div>
                                 </div>
@@ -44,11 +76,11 @@ export default function StatutoryAuditPage() {
                         </div>
                     </div>
                     <ServiceDetailsRightSidebar
-                        breadcrumbTitle="Statutory Audit"
-                        mainTitle="Statutory Audit"
-                        mainDescription="At SSGA CAs, we provide independent and reliable Statutory Audit services in compliance with the Companies Act and applicable regulatory requirements. Our audit approach goes beyond ensuring statutory compliance — we focus on enhancing transparency, building stakeholder confidence, and identifying opportunities for better governance."
+                        breadcrumbTitle={service?.name || "Statutory Audit"}
+                        mainTitle={service?.h1 || "Statutory Audit Services"}
+                        mainDescription={service?.description || "At SSGA CAs, we provide independent and reliable Statutory Audit services in compliance with the Companies Act and applicable regulatory requirements. Our audit approach goes beyond ensuring statutory compliance — we focus on enhancing transparency, building stakeholder confidence, and identifying opportunities for better governance."}
                         mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
-                        services={[
+                        services={service?.sections?.[0]?.bullets || [
                             "Examination of financial statements to ensure true and fair presentation",
                             "Compliance check with the provisions of the Companies Act, 2013 and applicable accounting standards",
                             "Evaluation of internal controls and reporting on deficiencies",
@@ -56,8 +88,8 @@ export default function StatutoryAuditPage() {
                             "Certification and reporting as per statutory requirements",
                         ]}
                         approaches={[
-                            { title: "Internal Audit", href: "/services/internal-audit", icon: "/assets/images/icons/stragig1.svg", description: "Strengthen internal controls and improve risk management through systematic process audits." },
-                            { title: "Forensic Audit", href: "/services/forensic-audit", icon: "/assets/images/icons/approach1.svg", description: "Specialized fraud investigation and financial irregularity detection with litigation support." },
+                            { title: "Internal Audit", href: "/services/audit-assurance/internal-audit", icon: "/assets/images/icons/stragig1.svg", description: "Strengthen internal controls and improve risk management through systematic process audits." },
+                            { title: "Forensic Audit", href: "/services/audit-assurance/forensic-audit", icon: "/assets/images/icons/approach1.svg", description: "Specialized fraud investigation and financial irregularity detection with litigation support." },
                         ]}
                         whyChoose={[
                             "Experienced team of CAs, CS, and CPAs with strong technical expertise",

@@ -46,7 +46,7 @@ const services = [
 export default function BusinessInfrastructurePage() {
     return (
         <>
-            <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Business Infrastructure">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Business Infrastructure">
                 <div>
                     <div className="servicev1-section-area section-padding5">
                         <div className="container">

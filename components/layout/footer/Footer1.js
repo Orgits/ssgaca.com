@@ -12,7 +12,7 @@ export default function Footer1() {
                                 <div className="row">
                                     <div className="col-lg-3">
                                         <div className="contact5-logo5-text">
-                                            <img src="/assets/images/logo/ssgaca-logo.svg" alt="SSGA CAs" style={{ width: '180px', height: 'auto' }} />
+                                            <img src="/assets/images/logo/ssgaca-logo.svg" alt="SSGA CAs" style={{ maxWidth: '180px', width: '100%', height: 'auto' }} />
                                             <p className="font-ks font-16 weight-500 lineh-26 color32 margin-t margin-b24">Include
                                                 any additional information that may be relevant or helpful for visitors, such as
                                                 FAQs, pricing options, or service packages. Provide contact details.</p>

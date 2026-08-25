@@ -42,7 +42,7 @@ const faqs = [
 export default function DTAAPage() {
     return (
         <>
-            <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="DTAA Advisory">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="DTAA Advisory">
                 <div>
                     <div className="servicev1-section-area section-padding5">
                         <div className="container">

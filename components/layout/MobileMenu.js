@@ -51,9 +51,9 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                 <div className="container-fluid">
                     <div className="col-12">
                         <div className="mobile-header-elements">
-                            <div className="mobile-logo">
-                                <Link href="/"><img src="/assets/images/logo/ssgaca-logo.svg" alt="SSGA CAs" style={{ width: '140px', height: 'auto' }} /></Link>
-                            </div>
+<div className="mobile-logo">
+    <Link href="/"><img src="/assets/images/logo/ssgaca-logo.svg" alt="SSGA CAs" style={{ maxWidth: '140px', width: '100%', height: 'auto' }} /></Link>
+</div>
                             <div className="mobile-nav-icon dots-menu" onClick={handleMobileMenu}>
                                 <i className="fa-solid fa-bars" />
                             </div>
@@ -63,9 +63,9 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
             </div>
             <div className={`mobile-sidebar ${isMobileMenu ? "mobile-menu-active" : ""}`}>
                 <div className="logoicons-area">
-                    <div className="logos">
-                        <img src="/assets/images/logo/ssgaca-logo.svg" alt="SSGA CAs" style={{ width: '160px', height: 'auto' }} />
-                    </div>
+<div className="logos">
+    <img src="/assets/images/logo/ssgaca-logo.svg" alt="SSGA CAs" style={{ maxWidth: '160px', width: '100%', height: 'auto' }} />
+</div>
                     <div className="menu-close" onClick={handleMobileMenu}>
                         <i className="fa-solid fa-xmark" />
                     </div>

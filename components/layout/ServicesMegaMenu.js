@@ -2,122 +2,104 @@
 
 import Link from "next/link"
 import { useState, useRef, useEffect } from "react"
-import { allServices } from "@/lib/services"
+import { serviceCategories } from "@/lib/services"
 
 export default function ServicesMegaMenu() {
     const [isOpen, setIsOpen] = useState(false)
     const [hoverTimeout, setHoverTimeout] = useState(null)
-    const megaMenuRef = useRef(null)
-    const triggerRef = useRef(null)
+    const wrapperRef = useRef(null)
 
-    // Organize services by category for the mega menu
-    const megaMenuCategories = [
-        {
-            title: "Audit & Assurance",
-            services: allServices
-                .filter(s => ["statutory-audit", "internal-audit", "forensic-audit", "due-diligence", "risk-assessment"].includes(s.slug))
-                .map(s => ({ label: s.name, href: `/services/${s.slug}`, image: s.image }))
-        },
-        {
-            title: "Tax & Litigation",
-            services: allServices
-                .filter(s => ["income-tax-litigation", "corporate-law-disputes", "transfer-pricing", "dtaa", "cross-border-taxation", "expat-taxation"].includes(s.slug))
-                .map(s => ({ label: s.name, href: `/services/${s.slug}`, image: s.image }))
-        },
-        {
-            title: "Corporate & Compliance",
-            services: allServices
-                .filter(s => ["foreign-investment-compliance", "company-formation", "llp-registration", "roc-compliances", "business-restructuring", "corporate-governance"].includes(s.slug))
-                .map(s => ({ label: s.name, href: `/services/${s.slug}`, image: s.image }))
-        },
-        {
-            title: "Business Services",
-            services: allServices
-                .filter(s => ["nri-tax-filing", "foreign-remittance-compliance", "property-taxation-for-nris", "bookkeeping-services", "payroll-processing", "virtual-cfo-services", "personal-tax-filing", "corporate-tax-filing", "gst-compliance", "virtual-office-services", "resident-director-services"].includes(s.slug))
-                .map(s => ({ label: s.name, href: `/services/${s.slug}`, image: s.image }))
-        },
-    ]
+    const categories = serviceCategories
 
-    const handleMouseEnter = () => {
+    const openMenu = () => {
         if (hoverTimeout) clearTimeout(hoverTimeout)
         setIsOpen(true)
     }
 
-    const handleMouseLeave = () => {
-        const timeout = setTimeout(() => setIsOpen(false), 150)
+    const closeMenu = () => {
+        const timeout = setTimeout(() => setIsOpen(false), 200)
         setHoverTimeout(timeout)
     }
 
     const handleKeyDown = (e) => {
         if (e.key === "Escape") {
             setIsOpen(false)
+            wrapperRef.current?.querySelector('button')?.focus()
         }
     }
 
     useEffect(() => {
-        const handleKeyDownGlobal = (e) => {
+        const handleGlobalKeyDown = (e) => {
             if (e.key === "Escape") {
                 setIsOpen(false)
             }
         }
-        document.addEventListener("keydown", handleKeyDownGlobal)
-        return () => document.removeEventListener("keydown", handleKeyDownGlobal)
+        document.addEventListener("keydown", handleGlobalKeyDown)
+        return () => document.removeEventListener("keydown", handleGlobalKeyDown)
     }, [])
 
     return (
-        <>
-            <Link
-                ref={triggerRef}
-                href="/services"
+        <div
+            ref={wrapperRef}
+            className="mega-menu-wrapper"
+            onMouseEnter={openMenu}
+            onMouseLeave={closeMenu}
+        >
+            <button
+                type="button"
                 className="font-outfit font-18 weight-500 color-1 mega-menu-trigger"
                 aria-haspopup="true"
                 aria-expanded={isOpen}
-                onMouseEnter={handleMouseEnter}
-                onMouseLeave={handleMouseLeave}
+                aria-controls="services-mega-menu"
+                onClick={(e) => {
+                    e.preventDefault()
+                    setIsOpen(!isOpen)
+                }}
                 onKeyDown={handleKeyDown}
             >
-                Services <span><i className="fa-solid fa-angle-down" /></span>
-            </Link>
+                Services <span aria-hidden="true"><i className="fa-solid fa-angle-down" /></span>
+            </button>
+
             <div
-                ref={megaMenuRef}
-                className="services-mega-menu"
+                id="services-mega-menu"
+                className={`services-mega-menu ${isOpen ? "is-open" : ""}`}
                 role="menu"
                 aria-label="Services mega menu"
-                onMouseEnter={() => {
-                    if (hoverTimeout) clearTimeout(hoverTimeout)
-                    setIsOpen(true)
-                }}
-                onMouseLeave={handleMouseLeave}
+                onMouseEnter={openMenu}
+                onMouseLeave={closeMenu}
             >
                 <div className="mega-menu-container">
-                    {megaMenuCategories.map((category, catIndex) => (
-                        <div key={category.title} className="mega-menu-column">
-                            <div className="mega-menu-category-title">
-                                {category.title}
-                            </div>
+                    {categories.map((category) => (
+                        <section key={category.slug} className="mega-menu-column">
+                            <h3 className="mega-menu-category-title">
+                                <Link href={category.href} className="color-29 text-decoration-none">
+                                    {category.category}
+                                </Link>
+                            </h3>
                             <ul className="mega-menu-services-list" role="list">
                                 {category.services.map((service) => (
-                                    <li key={service.slug} className="mega-menu-service-item">
+                                    <li key={service.slug} className="mega-menu-service-item" role="none">
                                         <Link
-                                            href={service.href}
+                                            href={`/services/${category.slug}/${service.slug}`}
                                             className="mega-menu-service-link"
-                                            onMouseEnter={() => setIsOpen(true)}
-                                            onMouseLeave={handleMouseLeave}
+                                            role="menuitem"
+                                            onMouseEnter={openMenu}
+                                            onMouseLeave={closeMenu}
                                         >
-                                            {service.label}
+                                            {service.name}
                                         </Link>
                                     </li>
                                 ))}
                             </ul>
-                        </div>
+                        </section>
                     ))}
                     <div className="mega-menu-all-services-link">
-                        <Link href="/services" className="mega-menu-all-services-link-btn">
-                            View All Services <span><i className="fa-solid fa-arrow-right" /></span>
+                        <Link href="/services" className="mega-menu-all-services-link-btn" role="menuitem">
+                            View All Services <span aria-hidden="true"><i className="fa-solid fa-arrow-right" /></span>
                         </Link>
                     </div>
                 </div>
             </div>
-        </>
+        </div>
     )
 }

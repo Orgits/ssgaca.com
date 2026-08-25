@@ -40,7 +40,7 @@ const faqs = [
 export default function PropertyTaxationNRIPage() {
     return (
         <>
-            <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Property Taxation for NRIs">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Property Taxation for NRIs">
                 <div>
                     <div className="servicev1-section-area section-padding5">
                         <div className="container">

@@ -63,7 +63,7 @@ export default function FAQContent() {
 
     return (
         <>
-            <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Frequently Asked Questions">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Frequently Asked Questions">
                 <div>
                     {/*===== FAQ SECTION STARTS=======*/}
                     <div className="faq-section-area section-padding5">

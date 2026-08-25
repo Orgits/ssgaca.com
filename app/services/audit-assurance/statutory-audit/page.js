@@ -1,32 +1,10 @@
-
 import Layout from "@/components/layout/Layout"
 import ServiceDetailsRightSidebar from "@/components/sections/ServiceDetailsRightSidebar"
+import { getSiblingServices, getRelatedCategories } from "@/lib/services"
+import { BreadcrumbSchema, ServiceSchema, FAQSchema, WebPageSchema } from "@/components/seo/StructuredData"
 
-export const metadata = {
-    title: "Statutory Audit Services | SSGA CAs",
-    description: "Independent Statutory Audit services per Companies Act 2013 - financial statement verification, internal controls evaluation, compliance certification, and governance enhancement for companies and LLPs.",
-    keywords: ["Statutory Audit", "Companies Act Audit", "Financial Statement Audit", "Internal Controls", "ROC Compliance", "LLP Audit"],
-    authors: [{ name: "SSGA CAs" }],
-    robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/audit-assurance/statutory-audit", siteName: "SSGA CAs", title: "Statutory Audit Services | SSGA CAs", description: "Independent and reliable Statutory Audit services in compliance with Companies Act.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
-    twitter: { card: "summary_large_image", title: "Statutory Audit Services | SSGA CAs", description: "Independent and reliable Statutory Audit services in compliance with Companies Act.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
-}
-
-const siblingServices = [
-    { name: "Internal Audit", href: "/services/audit-assurance/internal-audit" },
-    { name: "Forensic Audit", href: "/services/audit-assurance/forensic-audit" },
-    { name: "Due Diligence", href: "/services/audit-assurance/due-diligence" },
-    { name: "Risk Assessment", href: "/services/audit-assurance/risk-assessment" },
-]
-
-const relatedCategories = [
-    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img1.png" },
-    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img2.png" },
-    { name: "International Taxation", href: "/services/international-taxation", image: "/assets/images/sectionimg/servicev1img3.png" },
-    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img4.png" },
-    { name: "Accounting & Finance", href: "/services/accounting-finance", image: "/assets/images/sectionimg/servicev1img1.png" },
-    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.png" },
-]
+const siblingServices = getSiblingServices("statutory-audit")
+const relatedCategories = getRelatedCategories("/services/audit-assurance")
 
 const faqs = [
     { id: 1, question: "What is a statutory audit?", answer: "A statutory audit is a legally required examination of a company's financial statements to ensure they present a true and fair view, in compliance with the Companies Act, 2013 and applicable accounting standards." },
@@ -39,9 +17,69 @@ const faqs = [
     { id: 8, question: "How do I engage SSGA CAs for statutory audit?", answer: "Contact us through our website, call +91 99538 56288, or email info@ssgaca.com. We'll schedule a discovery meeting to understand your requirements, propose a tailored audit plan with timeline and fees, and upon agreement, commence the engagement." },
 ]
 
+const serviceData = {
+    name: "Statutory Audit",
+    slug: "statutory-audit",
+    category: "Audit & Assurance Services",
+    categorySlug: "audit-assurance",
+    image: "/assets/images/services/Statutory Audit.jpg",
+    metaTitle: "Statutory Audit Services | SSGA CAs",
+    metaDescription: "Independent Statutory Audit services per Companies Act 2013 - financial statement verification, internal controls evaluation, compliance certification, and governance enhancement for companies and LLPs.",
+    h1: "Statutory Audit Services",
+    description: "At SSGA CAs, we provide independent and reliable Statutory Audit services in compliance with the Companies Act and applicable regulatory requirements. Our audit approach goes beyond ensuring statutory compliance — we focus on enhancing transparency, building stakeholder confidence, and identifying opportunities for better governance.",
+    sections: [
+        {
+            heading: "What our statutory audit covers:",
+            bullets: [
+                "Verification that financial statements present a true and fair view of the company's affairs",
+                "Testing of transactions, balances, and disclosures against the Companies Act and applicable accounting standards",
+                "Review of internal financial controls (IFC) and flagging of control gaps before they become qualifications",
+                "CARO and other statutory reporting formats, prepared audit-ready and on schedule",
+                "Practical recommendations for tightening financial reporting and closing processes"
+            ]
+        }
+    ],
+    whyChoose: [
+        "Experienced team of CAs, CS, and CPAs with strong technical expertise",
+        "Transparent and systematic audit methodology",
+        "Industry-specific insights to add value beyond compliance",
+    ],
+    ctaText: "Talk to a statutory auditor →",
+    ctaTitle: "Ensure Statutory Compliance with Confidence",
+    ctaSubtitle: "Our statutory audit services help businesses meet legal obligations while gaining actionable insights to improve efficiency and governance.",
+    ctaHref: "/contact",
+}
+
+const breadcrumbs = [
+    { name: 'Home', url: 'https://ssgacas.com' },
+    { name: 'Services', url: 'https://ssgacas.com/services' },
+    { name: 'Audit & Assurance Services', url: 'https://ssgacas.com/services/audit-assurance' },
+    { name: 'Statutory Audit', url: 'https://ssgacas.com/services/audit-assurance/statutory-audit' },
+]
+
+export const metadata = {
+    title: serviceData.metaTitle,
+    description: serviceData.metaDescription,
+    keywords: ["Statutory Audit", "Companies Act Audit", "Financial Statement Audit", "Internal Controls", "ROC Compliance", "LLP Audit"],
+    authors: [{ name: "SSGA CAs" }],
+    robots: "index, follow",
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/audit-assurance/statutory-audit", siteName: "SSGA CAs", title: serviceData.metaTitle, description: serviceData.metaDescription, images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    twitter: { card: "summary_large_image", title: serviceData.metaTitle, description: serviceData.metaDescription, images: ["/assets/images/logo/ssgaca-logo.svg"] },
+}
+
 export default function StatutoryAuditPage() {
     return (
         <>
+            <BreadcrumbSchema breadcrumbs={breadcrumbs} />
+            <ServiceSchema service={serviceData} category={serviceData.category} />
+            <WebPageSchema
+                name={`${serviceData.name} | SSGA CAs`}
+                description={serviceData.metaDescription}
+                url="https://ssgacas.com/services/audit-assurance/statutory-audit"
+                image="https://ssgacas.com/assets/images/services/Statutory Audit.jpg"
+                author="SSGA CAs"
+            />
+            <FAQSchema faqs={faqs} />
             <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Statutory Audit">
                 <div>
                     <div className="servicev1-section-area section-padding5">
@@ -49,7 +87,7 @@ export default function StatutoryAuditPage() {
                             <div className="row">
                                 <div className="col-lg-7 m-auto">
                                     <div className="servicev1-textarea margin-b60 text-center">
-                                        <h1 className="font-48 font-lora weight-600 color-29 lineh-56">Statutory Audit</h1>
+                                        <h1 className="font-48 font-lora weight-600 color-29 lineh-56">{serviceData.h1}</h1>
                                         <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-t20">Independent, reliable audit services ensuring compliance with Companies Act and building stakeholder confidence.</p>
                                     </div>
                                 </div>
@@ -87,6 +125,8 @@ export default function StatutoryAuditPage() {
                             { text: "Get a Quote", href: "/contact", variant: "secondary" },
                         ]}
                         categoryTitle="Audit & Assurance Services"
+                        currentSlug="statutory-audit"
+                        currentCategoryHref="/services/audit-assurance"
                     />
                 </div>
             </Layout>

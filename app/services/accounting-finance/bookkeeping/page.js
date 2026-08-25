@@ -40,7 +40,7 @@ const faqs = [
 export default function BookkeepingPage() {
     return (
         <>
-            <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Bookkeeping Services">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Bookkeeping Services">
                 <div>
                     <div className="servicev1-section-area section-padding5">
                         <div className="container">

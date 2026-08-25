@@ -95,7 +95,7 @@ const services = [
 export default function CorporateCompliancePage() {
     return (
         <>
-            <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Corporate Compliance">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Corporate Compliance">
                 <div>
                     <div className="servicev1-section-area section-padding5">
                         <div className="container">

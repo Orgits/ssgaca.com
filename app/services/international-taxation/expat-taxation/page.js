@@ -42,7 +42,7 @@ const faqs = [
 export default function ExpatTaxationPage() {
     return (
         <>
-            <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Expat Taxation">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Expat Taxation">
                 <div>
                     <div className="servicev1-section-area section-padding5">
                         <div className="container">

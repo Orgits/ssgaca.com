@@ -108,7 +108,7 @@ const differentiators = [
 export default function AboutPage() {
     return (
         <>
-            <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="About SSGA CAs">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="About SSGA CAs">
                 <div>
                     {/*===== HERO / INTRO SECTION =====*/}
                     <div className="about3-section-area section-padding5">

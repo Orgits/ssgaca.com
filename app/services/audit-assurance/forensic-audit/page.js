@@ -55,7 +55,7 @@ const faqs = [
 export default function ForensicAuditPage() {
     return (
         <>
-            <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Forensic Audit">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Forensic Audit">
                 <div>
                     <div className="servicev1-section-area section-padding5">
                         <div className="container">

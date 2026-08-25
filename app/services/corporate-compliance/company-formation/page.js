@@ -1,32 +1,10 @@
-
 import Layout from "@/components/layout/Layout"
 import ServiceDetailsRightSidebar from "@/components/sections/ServiceDetailsRightSidebar"
+import { getSiblingServices, getRelatedCategories } from "@/lib/services"
+import { BreadcrumbSchema, ServiceSchema, FAQSchema, WebPageSchema } from "@/components/seo/StructuredData"
 
-export const metadata = {
-    title: "Company Formation Services | SSGA CAs",
-    description: "End-to-end company formation - Private Limited, Public Limited, Section 8, OPC. Name approval, MCA incorporation, MOA/AOA drafting, DSC/DIN, PAN/TAN/GST registration, post-incorporation compliance.",
-    keywords: ["Company Formation", "Company Incorporation", "Private Limited Company", "OPC", "Section 8 Company", "MCA Registration"],
-    authors: [{ name: "SSGA CAs" }],
-    robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/corporate-compliance/company-formation", siteName: "SSGA CAs", title: "Company Formation Services | SSGA CAs", description: "End-to-end company formation services with full regulatory compliance.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
-    twitter: { card: "summary_large_image", title: "Company Formation Services | SSGA CAs", description: "End-to-end company formation services with full regulatory compliance.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
-}
-
-const siblingServices = [
-    { name: "LLP Registration", href: "/services/corporate-compliance/llp-registration" },
-    { name: "Corporate Governance", href: "/services/corporate-compliance/corporate-governance" },
-    { name: "ROC Compliances", href: "/services/corporate-compliance/roc-compliances" },
-    { name: "Business Restructuring", href: "/services/corporate-compliance/business-restructuring" },
-]
-
-const relatedCategories = [
-    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img1.png" },
-    { name: "Audit & Assurance", href: "/services/audit-assurance", image: "/assets/images/sectionimg/servicev1img2.png" },
-    { name: "International Taxation", href: "/services/international-taxation", image: "/assets/images/sectionimg/servicev1img3.png" },
-    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img4.png" },
-    { name: "Accounting & Finance", href: "/services/accounting-finance", image: "/assets/images/sectionimg/servicev1img1.png" },
-    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.png" },
-]
+const siblingServices = getSiblingServices("company-formation")
+const relatedCategories = getRelatedCategories("/services/corporate-compliance")
 
 const faqs = [
     { id: 1, question: "What types of companies can you help form?", answer: "We assist with Private Limited Company, Public Limited Company, One Person Company (OPC), and Section 8 Company (non-profit) formation." },
@@ -39,17 +17,78 @@ const faqs = [
     { id: 8, question: "What are the ongoing compliance requirements?", answer: "Annual ROC filings (AOC-4, MGT-7), statutory register maintenance, board meetings, AGM, tax filings, and event-based compliances. We offer complete ongoing compliance management." },
 ]
 
+const serviceData = {
+    name: "Company Formation",
+    slug: "company-formation",
+    category: "Corporate & Secretarial Services",
+    categorySlug: "corporate-compliance",
+    image: "/assets/images/services/Company Formation.png",
+    metaTitle: "Company Incorporation Services India | Pvt Ltd, OPC, Section 8 — SSGA CAs",
+    metaDescription: "End-to-end company formation — structure advisory, MCA incorporation, MOA/AOA drafting, and PAN/TAN/GST registration from SSGA CAs.",
+    h1: "Company Formation Services",
+    description: "Choosing the wrong business structure at incorporation is one of the more expensive mistakes to fix later. SSGA CAs guides founders through structure selection first, then handles the entire incorporation process so the paperwork doesn't hold up launch.",
+    sections: [
+        {
+            heading: "Our company formation services include:",
+            bullets: [
+                "Advisory on the right structure — Private Limited, Public Limited, Section 8 (non-profit), or One Person Company",
+                "Name approval and incorporation filing with the Ministry of Corporate Affairs (MCA)",
+                "Drafting of the Memorandum of Association (MOA) and Articles of Association (AOA)",
+                "Digital Signature Certificate (DSC) and Director Identification Number (DIN) applications",
+                "PAN, TAN, and GST registration support",
+                "Post-incorporation compliance advisory so year one starts clean"
+            ]
+        }
+    ],
+    whyChoose: [
+        "Experienced professionals with in-depth knowledge of Indian corporate laws",
+        "Hassle-free and time-bound incorporation process",
+        "One-stop support from company setup to ongoing compliance",
+    ],
+    ctaText: "Start your company incorporation →",
+    ctaTitle: "Start Your Business Journey with Confidence",
+    ctaSubtitle: "With our Company Formation services, businesses can start their journey with confidence, backed by strong legal and regulatory support.",
+    ctaHref: "/contact",
+}
+
+const breadcrumbs = [
+    { name: 'Home', url: 'https://ssgacas.com' },
+    { name: 'Services', url: 'https://ssgacas.com/services' },
+    { name: 'Corporate & Secretarial Services', url: 'https://ssgacas.com/services/corporate-compliance' },
+    { name: 'Company Formation', url: 'https://ssgacas.com/services/corporate-compliance/company-formation' },
+]
+
+export const metadata = {
+    title: serviceData.metaTitle,
+    description: serviceData.metaDescription,
+    keywords: ["Company Formation", "Company Incorporation", "Private Limited Company", "OPC", "Section 8 Company", "MCA Registration"],
+    authors: [{ name: "SSGA CAs" }],
+    robots: "index, follow",
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/corporate-compliance/company-formation", siteName: "SSGA CAs", title: serviceData.metaTitle, description: serviceData.metaDescription, images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    twitter: { card: "summary_large_image", title: serviceData.metaTitle, description: serviceData.metaDescription, images: ["/assets/images/logo/ssgaca-logo.svg"] },
+}
+
 export default function CompanyFormationPage() {
     return (
         <>
-            <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Company Formation">
+            <BreadcrumbSchema breadcrumbs={breadcrumbs} />
+            <ServiceSchema service={serviceData} category={serviceData.category} />
+            <WebPageSchema
+                name={`${serviceData.name} | SSGA CAs`}
+                description={serviceData.metaDescription}
+                url="https://ssgacas.com/services/corporate-compliance/company-formation"
+                image="https://ssgacas.com/assets/images/services/Company Formation.png"
+                author="SSGA CAs"
+            />
+            <FAQSchema faqs={faqs} />
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Company Formation">
                 <div>
                     <div className="servicev1-section-area section-padding5">
                         <div className="container">
                             <div className="row">
                                 <div className="col-lg-7 m-auto">
                                     <div className="servicev1-textarea margin-b60 text-center">
-                                        <h1 className="font-48 font-lora weight-600 color-29 lineh-56">Company Formation</h1>
+                                        <h1 className="font-48 font-lora weight-600 color-29 lineh-56">{serviceData.h1}</h1>
                                         <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-t20">Establish a strong legal foundation with end-to-end incorporation services.</p>
                                     </div>
                                 </div>
@@ -83,7 +122,9 @@ export default function CompanyFormationPage() {
                             { text: "Schedule Consultation", href: "/contact", variant: "primary" },
                             { text: "Get a Quote", href: "/contact", variant: "secondary" },
                         ]}
-                        categoryTitle="Corporate Compliance Services"
+                        categoryTitle="Corporate & Secretarial Services"
+                        currentSlug="company-formation"
+                        currentCategoryHref="/services/corporate-compliance"
                     />
                 </div>
             </Layout>

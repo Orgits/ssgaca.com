@@ -69,7 +69,7 @@ const services = [
 export default function AccountingFinancePage() {
     return (
         <>
-            <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Accounting & Finance">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Accounting & Finance">
                 <div>
                     <div className="servicev1-section-area section-padding5">
                         <div className="container">

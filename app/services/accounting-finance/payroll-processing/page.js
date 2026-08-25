@@ -40,7 +40,7 @@ const faqs = [
 export default function PayrollProcessingPage() {
     return (
         <>
-            <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Payroll Processing">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Payroll Processing">
                 <div>
                     <div className="servicev1-section-area section-padding5">
                         <div className="container">

@@ -133,7 +133,7 @@ const industries = [
 export default function IndustriesPage() {
     return (
         <>
-            <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Industries We Serve">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Industries We Serve">
                 <div>
                     <div className="servicev1-section-area section-padding5">
                         <div className="container">

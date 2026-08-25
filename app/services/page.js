@@ -1,11 +1,17 @@
 import Layout from "@/components/layout/Layout"
 import Link from "next/link"
-import { allServices } from "@/lib/services"
+import { serviceCategories } from "@/lib/services"
+import { BreadcrumbSchema, WebPageSchema } from "@/components/seo/StructuredData"
+
+const breadcrumbs = [
+    { name: 'Home', url: 'https://ssgacas.com' },
+    { name: 'Services', url: 'https://ssgacas.com/services' },
+]
 
 export const metadata = {
     title: "Services | SSGA CAs - Audit, Tax, Compliance & Advisory",
-    description: "Explore SSGA CAs' comprehensive professional services: Statutory Audit, Internal Audit, Forensic Audit, Due Diligence, Risk Assessment, Income Tax Litigation, Corporate Law Disputes, Transfer Pricing, DTAA, Cross-Border Taxation, Expat Taxation, Foreign Investment Compliance, Company Formation, LLP Registration, ROC Compliances, Business Restructuring, Corporate Governance, NRI Tax Filing, Foreign Remittance Compliance, Property Taxation for NRIs, Bookkeeping Services, Payroll Processing, Virtual CFO Services, Personal Tax Filing, Corporate Tax Filing, GST Compliance, Virtual Office Services, Resident Director Services.",
-    keywords: ["Statutory Audit", "Internal Audit", "Forensic Audit", "Due Diligence", "Risk Assessment", "Income Tax Litigation", "Corporate Law Disputes", "Transfer Pricing", "DTAA", "Cross-Border Taxation", "Expat Taxation", "Foreign Investment Compliance", "Company Formation", "LLP Registration", "ROC Compliances", "Business Restructuring", "Corporate Governance", "NRI Tax Filing", "Foreign Remittance Compliance", "Property Taxation for NRIs", "Bookkeeping Services", "Payroll Processing", "Virtual CFO Services", "Personal Tax Filing", "Corporate Tax Filing", "GST Compliance", "Virtual Office Services", "Resident Director Services", "SSGA CAs"],
+    description: "Explore SSGA CAs' comprehensive professional services across 5 practice areas: Audit & Assurance, Tax & GST Litigation, International Tax & NRI Advisory, Corporate & Secretarial, Accounting & Tax Filing.",
+    keywords: ["Chartered Accountants", "Audit Services", "Tax Advisory", "Corporate Compliance", "International Taxation", "NRI Tax Services", "GST Compliance", "Virtual CFO", "Company Formation", "SSGA CAs"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
     openGraph: {
@@ -14,7 +20,7 @@ export const metadata = {
         url: "https://ssgacas.com/services",
         siteName: "SSGA CAs",
         title: "Services | SSGA CAs - Audit, Tax, Compliance & Advisory",
-        description: "Explore SSGA CAs' comprehensive professional services across audit, tax, compliance, and advisory domains.",
+        description: "Explore SSGA CAs' comprehensive professional services across 5 practice areas.",
         images: [
             {
                 url: "/assets/images/logo/ssgaca-logo.svg",
@@ -27,15 +33,22 @@ export const metadata = {
     twitter: {
         card: "summary_large_image",
         title: "Services | SSGA CAs - Audit, Tax, Compliance & Advisory",
-        description: "Explore SSGA CAs' comprehensive professional services across audit, tax, compliance, and advisory domains.",
-        images: ["/assets/images/logo/logo3.png"],
+        description: "Explore SSGA CAs' comprehensive professional services across 5 practice areas.",
+        images: ["/assets/images/logo/ssgaca-logo.svg"],
     },
 }
 
 export default function ServicesPage() {
     return (
         <>
-            <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Our Services">
+            <BreadcrumbSchema breadcrumbs={breadcrumbs} />
+            <WebPageSchema
+                name="Services | SSGA CAs"
+                description="Explore SSGA CAs' comprehensive professional services across 5 practice areas."
+                url="https://ssgacas.com/services"
+                image="/assets/images/logo/ssgaca-logo.svg"
+            />
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Our Services">
                 <div>
                     <div className="case5-section-area section-padding5">
                         <img src="/assets/images/elementor/elementor29.png" alt="" className="elemen29" />
@@ -49,24 +62,36 @@ export default function ServicesPage() {
                                     </div>
                                 </div>
                             </div>
-                            <div className="row">
-                                {allServices.map((service, index) => (
-                                    <div className="col-lg-4 col-md-6" key={index} data-aos="zoom-in" data-aos-duration={600 + index * 100} data-aos-easing="linear">
-                                        <div className="case5-worksarea margin-b30">
-                                            <div className="workservice5">
-                                                <img src={service.image} alt={service.name} className="img-fluid w-100" style={{ height: '220px', objectFit: 'cover' }} />
-                                            </div>
-                                            <div className="servicetextimg p-0 margint20">
-                                                <Link href={`/services/${service.slug}`} className="font-lora font-22 lineh-30 weight-600 color-29 d-inline-block margin-b hovertext">{service.name}</Link>
-                                                <p className="font-ks font-15 lineh-24 weight-500 color-30 margin-b20" style={{display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical', overflow: 'hidden'}}>{service.description}</p>
-                                                <div className="learnmore51">
-                                                    <Link href={`/services/${service.slug}`} className="font-ks font-16 lineh-16 weight-700 color-29">View Details <span className="ms-2"><i className="fa-solid fa-arrow-right-long" /></span></Link>
-                                                </div>
-                                            </div>
+                            {serviceCategories.map((category, catIndex) => (
+                                <div key={category.slug} className="margin-t60 margin-b30">
+                                    <div className="row">
+                                        <div className="col-lg-12">
+                                            <h2 className="font-lora font-36 lineh-44 color-29 weight-600 margin-b30">{category.category}</h2>
+                                            <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b40">{category.description}</p>
                                         </div>
                                     </div>
-                                ))}
-                            </div>
+                                    <div className="row">
+                                        {category.services.map((service, index) => (
+                                            <div key={service.slug} className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-duration={600 + index * 100} data-aos-easing="linear">
+                                                <div className="case5-worksarea margin-b30">
+                                                    <div className="workservice5">
+                                                        <Link href={`/services/${service.slug}`}>
+                                                            <img src={service.image} alt={service.name} className="img-fluid w-100" style={{ height: '220px', objectFit: 'cover' }} />
+                                                        </Link>
+                                                    </div>
+                                                    <div className="servicetextimg p-0 margint20">
+                                                        <Link href={`/services/${service.slug}`} className="font-lora font-22 lineh-30 weight-600 color-29 d-inline-block margin-b hovertext">{service.name}</Link>
+                                                        <p className="font-ks font-15 lineh-24 weight-500 color-30 margin-b20" style={{display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical', overflow: 'hidden'}}>{service.description}</p>
+                                                        <div className="learnmore51">
+                                                            <Link href={`/services/${service.slug}`} className="font-ks font-16 lineh-16 weight-700 color-29">View Details <span className="ms-2"><i className="fa-solid fa-arrow-right-long" /></span></Link>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        ))}
+                                    </div>
+                                </div>
+                            ))}
                             <div className="row">
                                 <div className="col-lg-12 text-center">
                                     <div className="service5button margin-t32">

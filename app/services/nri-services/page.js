@@ -67,7 +67,7 @@ const services = [
 export default function NRIServicesPage() {
     return (
         <>
-            <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="NRI Services">
+            <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="NRI Services">
                 <div>
                     <div className="servicev1-section-area section-padding5">
                         <div className="container">
