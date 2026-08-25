@@ -253,7 +253,7 @@ FOOTER AREA CSS
   justify-content: space-between;
 }
 .header.header-sticky.sticky{
-  background: #0B111F;
+  background: #ffffff;
 }
 .quick_contact {
   position: relative;
@@ -711,6 +711,41 @@ header {
   background-color: #ffffff;
   transition: all 0.3s ease-in-out;
   z-index: 99;
+}
+
+.header.sticky .color,
+.header.sticky .colorpera,
+.header.sticky .main-menu-ex li a,
+.header.sticky .main-menu-ex li li a,
+.header.sticky .main-menu-ex li a span i,
+.header.sticky .color-29 {
+  color: #000 !important;
+}
+
+.header.sticky .fa-solid,
+.header.sticky .fa-brands {
+  color: #000 !important;
+}
+
+.header.sticky .fa-solid,
+.header.sticky .fa-brands {
+  color: #000 !important;
+}
+
+/* Homepage header - white background with black text */
+.homepage-header {
+  background-color: #ffffff !important;
+}
+
+.homepage-header .color,
+.homepage-header .colorpera,
+.homepage-header .color-29,
+.homepage-header .main-menu-ex li a,
+.homepage-header .main-menu-ex li li a,
+.homepage-header .main-menu-ex li a span i,
+.homepage-header .fa-solid,
+.homepage-header .fa-brands {
+  color: #000 !important;
 }
 
 @-webkit-keyframes fade-in-down {

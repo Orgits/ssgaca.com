@@ -1,10 +1,10 @@
 import Link from "next/link"
 import { navigationItems, headerContactInfo } from "@/components/layout/NavigationData"
 
-export default function Header1({ scroll, isMobileMenu, handleMobileMenu }) {
+export default function Header1({ scroll, isMobileMenu, handleMobileMenu, isHome }) {
     return (
         <>
-            <header className="header about-bg d-none d-lg-block">
+            <header className={`header about-bg d-none d-lg-block ${isHome ? 'homepage-header' : ''}`}>
                 <div className={`header-area header header-sticky ${scroll ? "sticky" : ""}`} id="header">
                     <div className="container">
                         <div className="row">

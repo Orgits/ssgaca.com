@@ -2,6 +2,7 @@
 'use client'
 import AOS from 'aos'
 import { useEffect, useState } from "react"
+import { usePathname } from "next/navigation"
 import BackToTop from '../elements/BackToTop'
 import Breadcrumb from './Breadcrumb'
 import MobileMenu from './MobileMenu'
@@ -46,16 +47,12 @@ import Header9 from './header/Header9'
 
 export default function Layout({ headerStyle, footerStyle, headTitle, breadcrumbTitle, children }) {
     const [scroll, setScroll] = useState(0)
-    // Moblile Menu
     const [isMobileMenu, setMobileMenu] = useState(false)
     const handleMobileMenu = () => setMobileMenu(!isMobileMenu)
+    const pathname = usePathname()
+    const isHome = pathname === '/'
 
     useEffect(() => {
-        // const WOW = require('wowjs')
-        // window.wow = new WOW.WOW({
-        //     live: false
-        // })
-        // window.wow.init()
         AOS.init()
 
         document.addEventListener("scroll", () => {
@@ -67,8 +64,8 @@ export default function Layout({ headerStyle, footerStyle, headTitle, breadcrumb
     }, [])
     return (
         <>
-            {!headerStyle && <Header1 scroll={scroll} isMobileMenu={isMobileMenu} handleMobileMenu={handleMobileMenu} />}
-            {headerStyle == 1 ? <Header1 scroll={scroll} isMobileMenu={isMobileMenu} handleMobileMenu={handleMobileMenu} /> : null}
+            {!headerStyle && <Header1 scroll={scroll} isMobileMenu={isMobileMenu} handleMobileMenu={handleMobileMenu} isHome={isHome} />}
+            {headerStyle == 1 ? <Header1 scroll={scroll} isMobileMenu={isMobileMenu} handleMobileMenu={handleMobileMenu} isHome={isHome} /> : null}
             {headerStyle == 2 ? <Header2 scroll={scroll} isMobileMenu={isMobileMenu} handleMobileMenu={handleMobileMenu} /> : null}
             {headerStyle == 3 ? <Header3 scroll={scroll} isMobileMenu={isMobileMenu} handleMobileMenu={handleMobileMenu} /> : null}
             {headerStyle == 4 ? <Header4 scroll={scroll} isMobileMenu={isMobileMenu} handleMobileMenu={handleMobileMenu} /> : null}
