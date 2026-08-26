@@ -90,7 +90,7 @@ export default function InternationalTaxationPage() {
                             <div className="row">
                                 <div className="col-lg-8">
                                     <div className="serviceauthior-area p-0">
-                                        <img src="/assets/images/sectionimg/servicedeailsimg1.png" alt="International Taxation Services" />
+                                        <img src="/assets/images/sectionimg/servicedeailsimg1.webp" alt="International Taxation Services" />
                                         <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">International Taxation Services</h1>
                                         <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">SSGA CAs provides specialized international taxation advisory for businesses operating across borders. Our team combines deep technical knowledge of Indian and international tax laws with practical experience in cross-border transactions, transfer pricing, and expatriate taxation to deliver compliant and optimized solutions.</p>
                                         <p className="font-ks font-16 lineh-26 weight-500 color-30">In an increasingly interconnected global economy, managing cross-border tax risks requires proactive planning and expert execution. We help you navigate complex treaty networks, transfer pricing regulations, and anti-avoidance rules while maximizing legitimate tax efficiencies.</p>
@@ -237,7 +237,7 @@ export default function InternationalTaxationPage() {
                                                 </div>
                                                 <div className="col-lg-6">
                                                     <div className="service3-imag1">
-                                                        <img src="/assets/images/sectionimg/servicev1img1.png" alt={service.name} />
+                                                        <img src="/assets/images/sectionimg/servicev1img1.webp" alt={service.name} />
                                                     </div>
                                                 </div>
                                             </div>
@@ -249,7 +249,7 @@ export default function InternationalTaxationPage() {
                     </div>
                     {/*===== FAQ STARTS=======*/}
                     <div className="faq-section-area section-padding5 otherbg">
-                        <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor24" />
+                        <img src="/assets/images/elementor/elementor23.webp" alt="" className="elementor24" />
                         <div className="container">
                             <div className="row">
                                 <div className="col-lg-7 m-auto">
@@ -373,12 +373,12 @@ export default function InternationalTaxationPage() {
                                 </div>
                             </div>
                         </div>
-                        <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor25" />
+                        <img src="/assets/images/elementor/elementor23.webp" alt="" className="elementor25" />
                     </div>
                     {/*===== FAQ END=======*/}
                     {/*===== CTA STARST=======*/}
                     <div className="cta5-section-area section-padding4">
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
+                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors72" />
                         <div className="container">
                             <div className="row align-items-center">
                                 <div className="col-lg-6">
@@ -402,7 +402,7 @@ export default function InternationalTaxationPage() {
                                 </div>
                             </div>
                         </div>
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
+                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors73" />
                     </div>
                 </div>
             </Layout>

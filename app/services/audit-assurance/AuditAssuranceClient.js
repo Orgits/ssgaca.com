@@ -24,7 +24,7 @@ export default function AuditAssuranceClient({ subServices, relatedServices, faq
                     <div className="row">
                         <div className="col-lg-8">
                             <div className="serviceauthior-area p-0">
-                                <img src="/assets/images/sectionimg/servicedeailsimg1.png" alt="Audit & Assurance Services" />
+                                <img src="/assets/images/sectionimg/servicedeailsimg1.webp" alt="Audit & Assurance Services" />
                                 <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">Audit & Assurance Services</h1>
                                 <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">At SSGA CAs, we provide independent, reliable, and value-adding audit services that go beyond ensuring statutory compliance. Our approach focuses on enhancing transparency, building stakeholder confidence, and identifying opportunities for better governance across all audit engagements.</p>
                                 <p className="font-ks font-16 lineh-26 weight-500 color-30">Our mission is to be more than just auditors — we aim to be your strategic partners, working collaboratively to transform your vision into reality. By combining industry insights with tailored solutions, we help you navigate the complexities of today's regulatory landscape and achieve sustainable growth.</p>
@@ -168,7 +168,7 @@ export default function AuditAssuranceClient({ subServices, relatedServices, faq
                                         </div>
                                         <div className="col-lg-6">
                                             <div className="service3-imag1">
-                                                <img src="/assets/images/sectionimg/servicev1img1.png" alt={service.name} />
+                                                <img src="/assets/images/sectionimg/servicev1img1.webp" alt={service.name} />
                                             </div>
                                         </div>
                                     </div>
@@ -182,7 +182,7 @@ export default function AuditAssuranceClient({ subServices, relatedServices, faq
             <FAQAccordion faqs={faqs} />
             {/*===== CTA STARST=======*/}
             <div className="cta5-section-area section-padding4">
-                <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
+                <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors72" />
                 <div className="container">
                     <div className="row align-items-center">
                         <div className="col-lg-6">
@@ -206,7 +206,7 @@ export default function AuditAssuranceClient({ subServices, relatedServices, faq
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
+                <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors73" />
             </div>
         </div>
     )
@@ -228,7 +228,7 @@ function FAQAccordion({ faqs }) {
 
     return (
         <div className="faq-section-area section-padding5 otherbg">
-            <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor24" />
+            <img src="/assets/images/elementor/elementor23.webp" alt="" className="elementor24" />
             <div className="container">
                 <div className="row">
                     <div className="col-lg-7 m-auto">
@@ -284,7 +284,7 @@ function FAQAccordion({ faqs }) {
                     </div>
                 </div>
             </div>
-            <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor25" />
+            <img src="/assets/images/elementor/elementor23.webp" alt="" className="elementor25" />
         </div>
     )
 }

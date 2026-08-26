@@ -10,8 +10,8 @@ export default function About5() {
                     <div className="row align-items-center">
                         <div className="col-lg-6" data-aos="zoom-out" data-aos-duration={1200}>
                             <div className="about5-images">
-                                <img src="/assets/images/sectionimg/about5images.png" alt="" className="about5ims" />
-                                <img src="/assets/images/elementor/elementor17.png" alt="" className="elementor-9 keyframe3" />
+                                <img src="/assets/images/sectionimg/about5images.webp" alt="" className="about5ims" />
+                                <img src="/assets/images/elementor/elementor17.webp" alt="" className="elementor-9 keyframe3" />
                             </div>
                         </div>
                         <div className="col-lg-6" data-aos="fade-right" data-aos-duration={800}>
@@ -25,7 +25,7 @@ export default function About5() {
                                 <div className="animationcss" data-aos="fade-right" data-aos-easing="linear" data-aos-duration={600}>
                                     <div className="about5-authorarea margin-t32">
                                         <div className="author0mages">
-                                            <img src="/assets/images/icons/check1.png" alt="" className="ts" />
+                                            <img src="/assets/images/icons/check1.webp" alt="" className="ts" />
                                         </div>
                                         <div className="about5-authortext">
                                             <Link href="#" className="font-20 weight-600 color37 lineh-20 margin-b d-inline-block font-outfit ts">Strategic
@@ -39,7 +39,7 @@ export default function About5() {
                                 </div>
                                 <div className="animationcss" data-aos="fade-right" data-aos-easing="linear" data-aos-duration={800}>
                                     <div className="about5-authorarea margin-t32">
-                                        <div className="author0mages"><img src="/assets/images/icons/check1.png" alt="" className="ts" />
+                                        <div className="author0mages"><img src="/assets/images/icons/check1.webp" alt="" className="ts" />
                                         </div>
                                         <div className="about5-authortext">
                                             <Link href="#" className="font-outfit font-20 lineh-20 color37 weight-600 margin-b d-inline-block team-section-textarea ts">Market

@@ -10,7 +10,7 @@ export const metadata = {
     openGraph: {
         type: "website",
         locale: "en_IN",
-        url: "https://ssgacas.com/industries",
+        url: "https://ssgaca.com/industries",
         siteName: "SSGA CAs",
         title: "Industries We Serve | SSGA CAs - Sector-Specific Expertise",
         description: "SSGA CAs provides specialized audit, tax, and advisory services across diverse industries with deep sector expertise.",
@@ -27,7 +27,7 @@ export const metadata = {
         card: "summary_large_image",
         title: "Industries We Serve | SSGA CAs - Sector-Specific Expertise",
         description: "SSGA CAs provides specialized audit, tax, and advisory services across diverse industries with deep sector expertise.",
-        images: ["/assets/images/logo/logo3.png"],
+        images: ["/assets/images/logo/logo3.webp"],
     },
 }
 
@@ -171,7 +171,7 @@ export default function IndustriesPage() {
                                                 </div>
                                                 <div className="col-lg-6">
                                                     <div className="service3-imag1">
-                                                        <img src="/assets/images/sectionimg/servicev1img1.png" alt={industry.name} />
+                                                        <img src="/assets/images/sectionimg/servicev1img1.webp" alt={industry.name} />
                                                     </div>
                                                 </div>
                                             </div>
@@ -191,7 +191,7 @@ export default function IndustriesPage() {
                     </div>
                     {/*===== CTA STARST=======*/}
                     <div className="cta5-section-area section-padding4">
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
+                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors72" />
                         <div className="container">
                             <div className="row align-items-center">
                                 <div className="col-lg-6">
@@ -211,7 +211,7 @@ export default function IndustriesPage() {
                                 </div>
                             </div>
                         </div>
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
+                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors73" />
                     </div>
                 </div>
             </Layout>

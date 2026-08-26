@@ -11,7 +11,7 @@ export default function About10() {
                     <div className="row align-items-center">
                         <div className="col-lg-6">
                             <div className="about10-images" data-aos="zoom-out" data-aos-duration={1200}>
-                                <img src="/assets/images/sectionimg/aboutauthor1.png" alt="" />
+                                <img src="/assets/images/sectionimg/aboutauthor1.webp" alt="" />
                                 <div className="experiance-area" data-aos="fade-left" data-aos-duration={1200}>
                                     <h1 className="font-44 font-lora weight-600 color margin-b10"><CounterUp count={9} />
                                     </h1>

@@ -26,9 +26,9 @@ const faqs = [
 ]
 
 const breadcrumbs = [
-    { name: 'Home', url: 'https://ssgacas.com' },
-    { name: 'Services', url: 'https://ssgacas.com/services' },
-    { name: 'Audit & Assurance Services', url: 'https://ssgacas.com/services/audit-assurance' },
+    { name: 'Home', url: 'https://ssgaca.com' },
+    { name: 'Services', url: 'https://ssgaca.com/services' },
+    { name: 'Audit & Assurance Services', url: 'https://ssgaca.com/services/audit-assurance' },
 ]
 
 export default function AuditAssurancePage() {
@@ -38,7 +38,7 @@ export default function AuditAssurancePage() {
             <WebPageSchema
                 name="Audit & Assurance Services | SSGA CAs"
                 description={category?.description || "Independent, reliable, and value-adding audit services that go beyond compliance to enhance governance and stakeholder confidence."}
-                url="https://ssgacas.com/services/audit-assurance"
+                url="https://ssgaca.com/services/audit-assurance"
                 author="SSGA CAs"
             />
             {faqs.length > 0 && (
@@ -65,7 +65,7 @@ export default function AuditAssurancePage() {
                             <div className="row">
                                 <div className="col-lg-8">
                                     <div className="serviceauthior-area p-0">
-                                        <img src="/assets/images/sectionimg/servicedeailsimg1.png" alt="Audit & Assurance Services" />
+                                        <img src="/assets/images/sectionimg/servicedeailsimg1.webp" alt="Audit & Assurance Services" />
                                         <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">Audit & Assurance Services</h1>
                                         <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">At SSGA CAs, we provide independent, reliable, and value-adding audit services that go beyond ensuring statutory compliance. Our approach focuses on enhancing transparency, building stakeholder confidence, and identifying opportunities for better governance across all audit engagements.</p>
                                         <p className="font-ks font-16 lineh-26 weight-500 color-30">Our mission is to be more than just auditors — we aim to be your strategic partners, working collaboratively to transform your vision into reality. By combining industry insights with tailored solutions, we help you navigate the complexities of today's regulatory landscape and achieve sustainable growth.</p>
@@ -209,7 +209,7 @@ export default function AuditAssurancePage() {
                                                 </div>
                                                 <div className="col-lg-6">
                                                     <div className="service3-imag1">
-                                                        <img src="/assets/images/sectionimg/servicev1img1.png" alt={service.name} />
+                                                        <img src="/assets/images/sectionimg/servicev1img1.webp" alt={service.name} />
                                                     </div>
                                                 </div>
                                             </div>
@@ -223,7 +223,7 @@ export default function AuditAssurancePage() {
                     <FAQAccordionClient faqs={faqs} />
                     {/*===== CTA STARST=======*/}
                     <div className="cta5-section-area section-padding4">
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
+                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors72" />
                         <div className="container">
                             <div className="row align-items-center">
                                 <div className="col-lg-6">
@@ -247,7 +247,7 @@ export default function AuditAssurancePage() {
                                 </div>
                             </div>
                         </div>
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
+                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors73" />
                     </div>
                 </div>
             </Layout>

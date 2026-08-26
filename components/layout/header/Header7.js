@@ -11,7 +11,7 @@ export default function Header7({ scroll, isMobileMenu, handleMobileMenu }) {
                             <div className="col-12">
                                 <div className="header-elements">
                                     <div className="site-logo">
-                                        <Link href="/index1"><img src="/assets/images/logo/logo10.png" alt="" /></Link>
+                                        <Link href="/index1"><img src="/assets/images/logo/logo10.webp" alt="" /></Link>
                                     </div>
                                     <div className="main-menu-ex  homepage7 ">
                                         <ul>
@@ -22,7 +22,7 @@ export default function Header7({ scroll, isMobileMenu, handleMobileMenu }) {
                                                             <div className="col-lg-3">
                                                                 <div className="mega-menu-item-box">
                                                                     <div className="mega-menu-box-img img100">
-                                                                        <img src="/assets/images/alldemo/demo4.png" alt="" />
+                                                                        <img src="/assets/images/alldemo/demo4.webp" alt="" />
                                                                     </div>
                                                                     <div className="mega-menu-items-button mega-menu-items-button6">
                                                                         <Link href="/index1" className="theme-btn11 font-f-3 consulting7btn font-ks font-16 lineh-16 weight-700 color">Multipage</Link>
@@ -36,7 +36,7 @@ export default function Header7({ scroll, isMobileMenu, handleMobileMenu }) {
                                                             <div className="col-lg-3">
                                                                 <div className="mega-menu-item-box">
                                                                     <div className="mega-menu-box-img img100">
-                                                                        <img src="/assets/images/alldemo/demo7.png" alt="" />
+                                                                        <img src="/assets/images/alldemo/demo7.webp" alt="" />
                                                                     </div>
                                                                     <div className="mega-menu-items-button mega-menu-items-button6">
                                                                         <Link href="/index7" className="theme-btn11 font-f-3 consulting7btn font-ks font-16 lineh-16 weight-700 color">Multipage
@@ -51,7 +51,7 @@ export default function Header7({ scroll, isMobileMenu, handleMobileMenu }) {
                                                             <div className="col-lg-3">
                                                                 <div className="mega-menu-item-box">
                                                                     <div className="mega-menu-box-img img100">
-                                                                        <img src="/assets/images/alldemo/demo2.png" alt="" />
+                                                                        <img src="/assets/images/alldemo/demo2.webp" alt="" />
                                                                     </div>
                                                                     <div className="mega-menu-items-button mega-menu-items-button6">
                                                                         <Link href="/index3" className="theme-btn11 font-f-3 consulting7btn font-ks font-16 lineh-16 weight-700 color">Multipage</Link>
@@ -65,7 +65,7 @@ export default function Header7({ scroll, isMobileMenu, handleMobileMenu }) {
                                                             <div className="col-lg-3">
                                                                 <div className="mega-menu-item-box">
                                                                     <div className="mega-menu-box-img img100">
-                                                                        <img src="/assets/images/alldemo/demo8.png" alt="" />
+                                                                        <img src="/assets/images/alldemo/demo8.webp" alt="" />
                                                                     </div>
                                                                     <div className="mega-menu-items-button mega-menu-items-button6 ">
                                                                         <Link href="/index8" className="theme-btn11 font-f-3 consulting7btn font-ks font-16 lineh-16 weight-700 color">Multipage</Link>
@@ -80,7 +80,7 @@ export default function Header7({ scroll, isMobileMenu, handleMobileMenu }) {
                                                                 <div className="space40" />
                                                                 <div className="mega-menu-item-box">
                                                                     <div className="mega-menu-box-img img100">
-                                                                        <img src="/assets/images/alldemo/demo1.png" alt="" />
+                                                                        <img src="/assets/images/alldemo/demo1.webp" alt="" />
                                                                     </div>
                                                                     <div className="mega-menu-items-button mega-menu-items-button6">
                                                                         <Link href="/index2" className="theme-btn11 font-f-3 consulting7btn font-ks font-16 lineh-16 weight-700 color">Multipage</Link>
@@ -95,7 +95,7 @@ export default function Header7({ scroll, isMobileMenu, handleMobileMenu }) {
                                                                 <div className="space40" />
                                                                 <div className="mega-menu-item-box">
                                                                     <div className="mega-menu-box-img img100">
-                                                                        <img src="/assets/images/alldemo/demo5.png" alt="" />
+                                                                        <img src="/assets/images/alldemo/demo5.webp" alt="" />
                                                                     </div>
                                                                     <div className="mega-menu-items-button mega-menu-items-button6">
                                                                         <Link href="/index5" className="theme-btn11 font-f-3 consulting7btn font-ks font-16 lineh-16 weight-700 color">Multipage
@@ -111,7 +111,7 @@ export default function Header7({ scroll, isMobileMenu, handleMobileMenu }) {
                                                                 <div className="space40" />
                                                                 <div className="mega-menu-item-box">
                                                                     <div className="mega-menu-box-img img100">
-                                                                        <img src="/assets/images/alldemo/demo3.png" alt="" />
+                                                                        <img src="/assets/images/alldemo/demo3.webp" alt="" />
                                                                     </div>
                                                                     <div className="mega-menu-items-button mega-menu-items-button6">
                                                                         <Link href="/index4" className="theme-btn11 font-f-3 consulting7btn font-ks font-16 lineh-16 weight-700 color">Multipage</Link>
@@ -126,7 +126,7 @@ export default function Header7({ scroll, isMobileMenu, handleMobileMenu }) {
                                                                 <div className="space40" />
                                                                 <div className="mega-menu-item-box">
                                                                     <div className="mega-menu-box-img img100">
-                                                                        <img src="/assets/images/alldemo/demo6.png" alt="" />
+                                                                        <img src="/assets/images/alldemo/demo6.webp" alt="" />
                                                                     </div>
                                                                     <div className="mega-menu-items-button mega-menu-items-button6">
                                                                         <Link href="/index6" className="theme-btn11 font-f-3 consulting7btn font-ks font-16 lineh-16 weight-700 color">Multipage</Link>
@@ -141,7 +141,7 @@ export default function Header7({ scroll, isMobileMenu, handleMobileMenu }) {
                                                                 <div className="space40" />
                                                                 <div className="mega-menu-item-box">
                                                                     <div className="mega-menu-box-img img100">
-                                                                        <img src="/assets/images/alldemo/demo9.png" alt="" />
+                                                                        <img src="/assets/images/alldemo/demo9.webp" alt="" />
                                                                     </div>
                                                                     <div className="mega-menu-items-button mega-menu-items-button6">
                                                                         <Link href="/index9" className="theme-btn11 font-f-3 consulting7btn font-ks font-16 lineh-16 weight-700 color">Multipage
@@ -157,7 +157,7 @@ export default function Header7({ scroll, isMobileMenu, handleMobileMenu }) {
                                                                 <div className="space40" />
                                                                 <div className="mega-menu-item-box">
                                                                     <div className="mega-menu-box-img img100">
-                                                                        <img src="/assets/images/alldemo/demo10.png" alt="" />
+                                                                        <img src="/assets/images/alldemo/demo10.webp" alt="" />
                                                                     </div>
                                                                     <div className="mega-menu-items-button mega-menu-items-button6">
                                                                         <Link href="/index10" className="theme-btn11 font-f-3 consulting7btn font-ks font-16 lineh-16 weight-700 color">Multipage
@@ -173,7 +173,7 @@ export default function Header7({ scroll, isMobileMenu, handleMobileMenu }) {
                                                                 <div className="space40" />
                                                                 <div className="mega-menu-item-box">
                                                                     <div className="mega-menu-box-img img100">
-                                                                        <img src="/assets/images/alldemo/demo11.png" alt="" />
+                                                                        <img src="/assets/images/alldemo/demo11.webp" alt="" />
                                                                     </div>
                                                                     <div className="mega-menu-items-button mega-menu-items-button6">
                                                                         <Link href="/index11" className="theme-btn11 font-f-3 consulting7btn font-ks font-16 lineh-16 weight-700 color">Multipage
@@ -189,7 +189,7 @@ export default function Header7({ scroll, isMobileMenu, handleMobileMenu }) {
                                                                 <div className="space40" />
                                                                 <div className="mega-menu-item-box">
                                                                     <div className="mega-menu-box-img img100">
-                                                                        <img src="/assets/images/alldemo/demo12.png" alt="" />
+                                                                        <img src="/assets/images/alldemo/demo12.webp" alt="" />
                                                                     </div>
                                                                     <div className="mega-menu-items-button mega-menu-items-button6">
                                                                         <Link href="/index12" className="theme-btn11 font-f-3 consulting7btn font-ks font-16 lineh-16 weight-700 color">Multipage

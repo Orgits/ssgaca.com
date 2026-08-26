@@ -6,7 +6,7 @@ export default function Contact1() {
         <>
 
             <div className="contcat5-section-area section-padding5">
-                <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor24" />
+                <img src="/assets/images/elementor/elementor23.webp" alt="" className="elementor24" />
                 <div className="container">
                     <div className="row align-items-center">
                         <div className="col-lg-6" data-aos="fade-right" data-aos-duration={800}>
@@ -20,7 +20,7 @@ export default function Contact1() {
                                     courses.</p>
                                 <div className="phone7-textarea margin-t32" data-aos="fade-right" data-aos-duration={1000}>
                                     <div className="phone7-icon">
-                                        <img src="/assets/images/icons/phone8.png" alt="" />
+                                        <img src="/assets/images/icons/phone8.webp" alt="" />
                                     </div>
                                     <div className="phone7-text">
                                         <p className="font-16 lineh-16 weight-500 font-ks color-30 margin-b">Gives us a Call</p>
@@ -29,7 +29,7 @@ export default function Contact1() {
                                 </div>
                                 <div className="phone7-textarea margin-t" data-aos="fade-right" data-aos-duration={1200}>
                                     <div className="phone7-icon">
-                                        <img src="/assets/images/icons/email7.png" alt="" />
+                                        <img src="/assets/images/icons/email7.webp" alt="" />
                                     </div>
                                     <div className="phone7-text">
                                         <p className="font-16 lineh-16 weight-500 font-ks color-30 margin-b">Send me Mail</p>
@@ -87,7 +87,7 @@ export default function Contact1() {
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor25" />
+                <img src="/assets/images/elementor/elementor23.webp" alt="" className="elementor25" />
             </div>
         </>
     )

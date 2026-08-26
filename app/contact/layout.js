@@ -7,7 +7,7 @@ export const metadata = {
     openGraph: {
         type: "website",
         locale: "en_IN",
-        url: "https://ssgacas.com/contact",
+        url: "https://ssgaca.com/contact",
         siteName: "SSGA CAs",
         title: "Contact SSGA CAs | Get Expert Audit, Tax & Advisory Consultation",
         description: "Contact SSGA CAs for professional audit, taxation, corporate compliance, and advisory services. Schedule a consultation today.",
@@ -24,7 +24,7 @@ export const metadata = {
         card: "summary_large_image",
         title: "Contact SSGA CAs | Get Expert Audit, Tax & Advisory Consultation",
         description: "Contact SSGA CAs for professional audit, taxation, corporate compliance, and advisory services.",
-        images: ["/assets/images/logo/logo3.png"],
+        images: ["/assets/images/logo/logo3.webp"],
     },
 }
 

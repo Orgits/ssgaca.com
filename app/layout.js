@@ -38,7 +38,7 @@ const lora = Lora({
     display: 'swap',
 })
 
-const siteUrl = 'https://ssgacas.com'
+const siteUrl = 'https://ssgaca.com'
 const siteName = 'SSGA CAs'
 
 const organizationSchema = {
@@ -48,9 +48,9 @@ const organizationSchema = {
     url: siteUrl,
     logo: `${siteUrl}/assets/images/logo/ssgaca-logo.svg`,
     sameAs: [
-        'https://www.linkedin.com/company/ssga-cas',
-        'https://twitter.com/ssgacas',
-        'https://www.facebook.com/ssgacas',
+        'https://www.linkedin.com/company/ssgacas',
+        'https://twitter.com/ssgaca',
+        'https://www.facebook.com/ssgaca',
     ],
     telephone: '+91-99538-56288',
     email: 'info@ssgaca.com',
@@ -156,7 +156,7 @@ export const metadata = {
         title: 'SSGA CAs | Chartered Accountants | Audit, Tax & Advisory Services',
         description: 'SSGA CAs - Leading Chartered Accountants firm providing comprehensive audit, taxation, corporate compliance, international taxation, NRI services, and business advisory.',
         images: ['/assets/images/logo/ssgaca-logo.svg'],
-        creator: '@ssgacas',
+        creator: '@ssgaca',
     },
     verification: {
         google: '[SSGA TO PROVIDE GOOGLE VERIFICATION CODE]',

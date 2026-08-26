@@ -55,7 +55,7 @@ export default function Footer1() {
                                                 <Link href="/mailto:info@ssgaca.com" className="font-16 lineh-24 color32 weight-400 font-ks">info@ssgaca.com</Link>
                                             </div>
                                             <span className="location-fooetr ">
-                                                <img src="/assets/images/icons/location2.png" alt="" className="heightwidth" />
+                                                <img src="/assets/images/icons/location2.webp" alt="" className="heightwidth" />
                                                 <Link href="#" className="font-16 font-ks lineh-26 weight-500 color32 margin-t">8708
                                                     Technology Forest <br /> Pl Suite 125 -G, The <br /> Woodlands, TX 77381</Link>
                                             </span>
@@ -89,7 +89,7 @@ export default function Footer1() {
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
+                <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors73" />
             </div>
 
         </>

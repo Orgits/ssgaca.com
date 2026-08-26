@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["Bookkeeping Services", "Accounting Outsourcing", "Bank Reconciliation", "Accounts Payable", "Accounts Receivable", "Financial Reporting"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/accounting-finance/bookkeeping", siteName: "SSGA CAs", title: "Bookkeeping Services | SSGA CAs", description: "Accurate and timely bookkeeping as your extended finance team.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/accounting-finance/bookkeeping", siteName: "SSGA CAs", title: "Bookkeeping Services | SSGA CAs", description: "Accurate and timely bookkeeping as your extended finance team.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Bookkeeping Services | SSGA CAs", description: "Accurate and timely bookkeeping as your extended finance team.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -18,12 +18,12 @@ const siblingServices = [
 ]
 
 const relatedCategories = [
-    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img1.png" },
-    { name: "Audit & Assurance", href: "/services/audit-assurance", image: "/assets/images/sectionimg/servicev1img2.png" },
-    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img3.png" },
-    { name: "International Taxation", href: "/services/international-taxation", image: "/assets/images/sectionimg/servicev1img4.png" },
-    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img1.png" },
-    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.png" },
+    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img1.webp" },
+    { name: "Audit & Assurance", href: "/services/audit-assurance", image: "/assets/images/sectionimg/servicev1img2.webp" },
+    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img3.webp" },
+    { name: "International Taxation", href: "/services/international-taxation", image: "/assets/images/sectionimg/servicev1img4.webp" },
+    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img1.webp" },
+    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.webp" },
 ]
 
 const faqs = [
@@ -58,7 +58,7 @@ export default function BookkeepingPage() {
                         breadcrumbTitle="Bookkeeping Services"
                         mainTitle="Bookkeeping Services"
                         mainDescription="Accurate and timely bookkeeping is the foundation of strong financial management. We provide professional bookkeeping services that help businesses maintain error-free records, ensure compliance, and make informed financial decisions. Whether you are a startup, SME, or growing enterprise, we act as your extended finance team."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Recording & Classification of Transactions – Day-to-day accounting of sales, purchases, expenses, and receipts",
                             "Bank Reconciliation – Regular reconciliation of bank accounts with books of accounts",

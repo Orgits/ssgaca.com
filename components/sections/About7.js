@@ -10,8 +10,8 @@ export default function About7() {
                     <div className="row align-items-center">
                         <div className="col-lg-6" data-aos="zoom-out" data-aos-duration={1000}>
                             <div className="about7-images">
-                                <img src="/assets/images/sectionimg/about7-img1.png" alt="" className="about7images" />
-                                <img src="/assets/images/elementor/elementor44.png" alt="" className="elementors10 keyframe3" />
+                                <img src="/assets/images/sectionimg/about7-img1.webp" alt="" className="about7images" />
+                                <img src="/assets/images/elementor/elementor44.webp" alt="" className="elementors10 keyframe3" />
                             </div>
                         </div>
                         <div className="col-lg-6" data-aos="fade-left" data-aos-duration={1400}>

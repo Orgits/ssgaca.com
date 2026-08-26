@@ -29,7 +29,7 @@ export default function Welcome7() {
                                         <div className="shap1area text-center ts  margin-b10 shapemargin">
                                             <div className="shapewapper ts">
                                                 <div className="briefimages ts">
-                                                    <img src="/assets/images/icons/briefcase2.png" alt="" />
+                                                    <img src="/assets/images/icons/briefcase2.webp" alt="" />
                                                 </div>
                                                 <h2 className="font-lora font-30 lineh-20 weight-600 color-h9 ts">Personal Injury
                                                 </h2>
@@ -40,7 +40,7 @@ export default function Welcome7() {
                                         <div className="shap1area text-center ts">
                                             <div className="shapewapper ts">
                                                 <div className="briefimages ts">
-                                                    <img src="/assets/images/icons/brief3.png" alt="" />
+                                                    <img src="/assets/images/icons/brief3.webp" alt="" />
                                                 </div>
                                                 <h2 className="font-lora font-30 lineh-20 weight-600 color-h9 ts">Family Law</h2>
                                             </div>
@@ -50,7 +50,7 @@ export default function Welcome7() {
                                         <div className="shap1area text-center ts">
                                             <div className="shapewapper ts">
                                                 <div className="briefimages ts">
-                                                    <img src="/assets/images/icons/vector2.png" alt="" />
+                                                    <img src="/assets/images/icons/vector2.webp" alt="" />
                                                 </div>
                                                 <h2 className="font-lora font-30 lineh-20 weight-600 color-h9 ts">Criminal Defense
                                                 </h2>
@@ -61,7 +61,7 @@ export default function Welcome7() {
                                         <div className="shap1area text-center ts m-0">
                                             <div className="shapewapper ts">
                                                 <div className="briefimages ts">
-                                                    <img src="/assets/images/icons/brief4.png" alt="" />
+                                                    <img src="/assets/images/icons/brief4.webp" alt="" />
                                                 </div>
                                                 <h2 className="font-lora font-30 lineh-20 weight-600 color-h9 ts">Financial Law</h2>
                                             </div>
@@ -72,7 +72,7 @@ export default function Welcome7() {
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor43.png" alt="" className="elementors9 aniamtion-key-1" />
+                <img src="/assets/images/elementor/elementor43.webp" alt="" className="elementors9 aniamtion-key-1" />
             </div>
         </>
     )

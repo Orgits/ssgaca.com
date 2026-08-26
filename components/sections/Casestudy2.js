@@ -47,7 +47,7 @@ export default function Casestudy2() {
                                         <div className="col-lg-4 ui ux app margin-b30">
                                             <div className="single-portfolio">
                                                 <div className="portfolio-images">
-                                                    <img src="/assets/images/sectionimg/case-img1.png" alt="" />
+                                                    <img src="/assets/images/sectionimg/case-img1.webp" alt="" />
                                                 </div>
                                                 <div className="portfolio-textarea">
                                                     <Link href="/casemiddle" className="color-ni">
@@ -70,7 +70,7 @@ export default function Casestudy2() {
                                         <div className="col-lg-4 ui ux app margin-b30">
                                             <div className="single-portfolio">
                                                 <div className="portfolio-images">
-                                                    <img src="/assets/images/sectionimg/case-img2.png" alt="" />
+                                                    <img src="/assets/images/sectionimg/case-img2.webp" alt="" />
                                                 </div>
                                                 <div className="portfolio-textarea">
                                                     <Link href="/casemiddle" className="color-ni">
@@ -93,7 +93,7 @@ export default function Casestudy2() {
                                         <div className="col-lg-4 ui ux app margin-b30">
                                             <div className="single-portfolio">
                                                 <div className="portfolio-images">
-                                                    <img src="/assets/images/sectionimg/case-img3.png" alt="" />
+                                                    <img src="/assets/images/sectionimg/case-img3.webp" alt="" />
                                                 </div>
                                                 <div className="portfolio-textarea">
                                                     <Link href="/casemiddle" className="color-ni">
@@ -120,7 +120,7 @@ export default function Casestudy2() {
                                         <div className="col-lg-4 ui ux app margin-b30">
                                             <div className="single-portfolio">
                                                 <div className="portfolio-images">
-                                                    <img src="/assets/images/sectionimg/case-img1.png" alt="" />
+                                                    <img src="/assets/images/sectionimg/case-img1.webp" alt="" />
                                                 </div>
                                                 <div className="portfolio-textarea">
                                                     <Link href="/casemiddle" className="color-ni">
@@ -143,7 +143,7 @@ export default function Casestudy2() {
                                         <div className="col-lg-4 ui ux app margin-b30">
                                             <div className="single-portfolio">
                                                 <div className="portfolio-images">
-                                                    <img src="/assets/images/sectionimg/case-img2.png" alt="" />
+                                                    <img src="/assets/images/sectionimg/case-img2.webp" alt="" />
                                                 </div>
                                                 <div className="portfolio-textarea">
                                                     <Link href="/casemiddle" className="color-ni">
@@ -170,7 +170,7 @@ export default function Casestudy2() {
                                         <div className="col-lg-4 ui ux app margin-b30">
                                             <div className="single-portfolio">
                                                 <div className="portfolio-images">
-                                                    <img src="/assets/images/sectionimg/case-img4.png" alt="" />
+                                                    <img src="/assets/images/sectionimg/case-img4.webp" alt="" />
                                                 </div>
                                                 <div className="portfolio-textarea">
                                                     <Link href="/casemiddle" className="color-ni">
@@ -193,7 +193,7 @@ export default function Casestudy2() {
                                         <div className="col-lg-4 ui ux app margin-b30">
                                             <div className="single-portfolio">
                                                 <div className="portfolio-images">
-                                                    <img src="/assets/images/sectionimg/case-img3.png" alt="" />
+                                                    <img src="/assets/images/sectionimg/case-img3.webp" alt="" />
                                                 </div>
                                                 <div className="portfolio-textarea">
                                                     <Link href="/casemiddle" className="color-ni">
@@ -220,7 +220,7 @@ export default function Casestudy2() {
                                         <div className="col-lg-4 ui ux app margin-b30">
                                             <div className="single-portfolio">
                                                 <div className="portfolio-images">
-                                                    <img src="/assets/images/sectionimg/case-img2.png" alt="" />
+                                                    <img src="/assets/images/sectionimg/case-img2.webp" alt="" />
                                                 </div>
                                                 <div className="portfolio-textarea">
                                                     <Link href="/casemiddle" className="color-ni">
@@ -243,7 +243,7 @@ export default function Casestudy2() {
                                         <div className="col-lg-4 ui ux app margin-b30">
                                             <div className="single-portfolio">
                                                 <div className="portfolio-images">
-                                                    <img src="/assets/images/sectionimg/case-img3.png" alt="" />
+                                                    <img src="/assets/images/sectionimg/case-img3.webp" alt="" />
                                                 </div>
                                                 <div className="portfolio-textarea">
                                                     <Link href="/casemiddle" className="color-ni">
@@ -266,7 +266,7 @@ export default function Casestudy2() {
                                         <div className="col-lg-4 ui ux app margin-b30">
                                             <div className="single-portfolio">
                                                 <div className="portfolio-images">
-                                                    <img src="/assets/images/sectionimg/case-img1.png" alt="" />
+                                                    <img src="/assets/images/sectionimg/case-img1.webp" alt="" />
                                                 </div>
                                                 <div className="portfolio-textarea">
                                                     <Link href="/casemiddle" className="color-ni">
@@ -293,7 +293,7 @@ export default function Casestudy2() {
                                         <div className="col-lg-4 ui ux app margin-b30">
                                             <div className="single-portfolio">
                                                 <div className="portfolio-images">
-                                                    <img src="/assets/images/sectionimg/case-img2.png" alt="" />
+                                                    <img src="/assets/images/sectionimg/case-img2.webp" alt="" />
                                                 </div>
                                                 <div className="portfolio-textarea">
                                                     <Link href="/casemiddle" className="color-ni">

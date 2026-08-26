@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["Resident Director", "Foreign Company India", "Companies Act 2013", "182 Days Stay", "Board Meetings", "ROC Compliance", "India Entry"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/business-infrastructure/resident-director", siteName: "SSGA CAs", title: "Resident Director Services | SSGA CAs", description: "Qualified Resident Director for foreign companies incorporating in India.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/business-infrastructure/resident-director", siteName: "SSGA CAs", title: "Resident Director Services | SSGA CAs", description: "Qualified Resident Director for foreign companies incorporating in India.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Resident Director Services | SSGA CAs", description: "Qualified Resident Director for foreign companies incorporating in India.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -17,12 +17,12 @@ const siblingServices = [
 ]
 
 const relatedCategories = [
-    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img1.png" },
-    { name: "International Taxation", href: "/services/international-taxation", image: "/assets/images/sectionimg/servicev1img2.png" },
-    { name: "Accounting & Finance", href: "/services/accounting-finance", image: "/assets/images/sectionimg/servicev1img3.png" },
-    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img4.png" },
-    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img1.png" },
-    { name: "Audit & Assurance", href: "/services/audit-assurance", image: "/assets/images/sectionimg/servicev1img2.png" },
+    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img1.webp" },
+    { name: "International Taxation", href: "/services/international-taxation", image: "/assets/images/sectionimg/servicev1img2.webp" },
+    { name: "Accounting & Finance", href: "/services/accounting-finance", image: "/assets/images/sectionimg/servicev1img3.webp" },
+    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img4.webp" },
+    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img1.webp" },
+    { name: "Audit & Assurance", href: "/services/audit-assurance", image: "/assets/images/sectionimg/servicev1img2.webp" },
 ]
 
 const faqs = [
@@ -57,7 +57,7 @@ export default function ResidentDirectorPage() {
                         breadcrumbTitle="Resident Director Services"
                         mainTitle="Resident Director Services"
                         mainDescription="According to the Companies Act, 2013, every company incorporated in India must have at least one Resident Director — a person who has stayed in India for a minimum of 182 days during the previous calendar year. For foreign companies and startups entering India, fulfilling this requirement can be challenging. We provide Resident Director Services to ensure smooth company incorporation and ongoing compliance."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Appointing a qualified Resident Director in compliance with Indian laws",
                             "Ensuring statutory compliance with ROC and regulatory authorities",

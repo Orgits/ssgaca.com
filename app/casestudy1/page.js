@@ -14,7 +14,7 @@ export default function Home() {
                                 <div className="col-lg-4">
                                     <div className="single-portfolio singlecase">
                                         <div className="portfolio-images singleportfolio">
-                                            <img src="/assets/images/sectionimg/case-img1.png" alt="" />
+                                            <img src="/assets/images/sectionimg/case-img1.webp" alt="" />
                                         </div>
                                         <div className="portfolio-textarea">
                                             <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14"><Link href="/casemiddle" className="color-17">Problem Statement</Link></h1>
@@ -33,7 +33,7 @@ export default function Home() {
                                 <div className="col-lg-4">
                                     <div className="single-portfolio singlecase">
                                         <div className="portfolio-images singleportfolio">
-                                            <img src="/assets/images/sectionimg/case-img2.png" alt="" />
+                                            <img src="/assets/images/sectionimg/case-img2.webp" alt="" />
                                         </div>
                                         <div className="portfolio-textarea">
                                             <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14"><Link href="/casemiddle" className="color-17">Business Strategy</Link></h1>
@@ -52,7 +52,7 @@ export default function Home() {
                                 <div className="col-lg-4">
                                     <div className="single-portfolio singlecase">
                                         <div className="portfolio-images singleportfolio">
-                                            <img src="/assets/images/sectionimg/case-img3.png" alt="" />
+                                            <img src="/assets/images/sectionimg/case-img3.webp" alt="" />
                                         </div>
                                         <div className="portfolio-textarea">
                                             <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14"><Link href="/casemiddle" className="color-17">Solutions Development</Link></h1>
@@ -71,7 +71,7 @@ export default function Home() {
                                 <div className="col-lg-4">
                                     <div className="single-portfolio singlecase">
                                         <div className="portfolio-images singleportfolio">
-                                            <img src="/assets/images/sectionimg/case-img4.png" alt="" />
+                                            <img src="/assets/images/sectionimg/case-img4.webp" alt="" />
                                         </div>
                                         <div className="portfolio-textarea">
                                             <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14"><Link href="/casemiddle" className="color-17">Problem Statement</Link></h1>
@@ -90,7 +90,7 @@ export default function Home() {
                                 <div className="col-lg-4">
                                     <div className="single-portfolio singlecase">
                                         <div className="portfolio-images singleportfolio">
-                                            <img src="/assets/images/sectionimg/case-img5.png" alt="" />
+                                            <img src="/assets/images/sectionimg/case-img5.webp" alt="" />
                                         </div>
                                         <div className="portfolio-textarea">
                                             <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14"><Link href="/casemiddle" className="color-17">Business Strategy</Link></h1>
@@ -109,7 +109,7 @@ export default function Home() {
                                 <div className="col-lg-4">
                                     <div className="single-portfolio singlecase">
                                         <div className="portfolio-images singleportfolio">
-                                            <img src="/assets/images/sectionimg/case-img9.png" alt="" />
+                                            <img src="/assets/images/sectionimg/case-img9.webp" alt="" />
                                         </div>
                                         <div className="portfolio-textarea">
                                             <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14"><Link href="/casemiddle" className="color-17">Solutions Development</Link></h1>
@@ -128,7 +128,7 @@ export default function Home() {
                                 <div className="col-lg-4">
                                     <div className="single-portfolio singlecase">
                                         <div className="portfolio-images singleportfolio">
-                                            <img src="/assets/images/sectionimg/case-img6.png" alt="" />
+                                            <img src="/assets/images/sectionimg/case-img6.webp" alt="" />
                                         </div>
                                         <div className="portfolio-textarea">
                                             <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14"><Link href="/casemiddle" className="color-17">Problem Statement</Link></h1>
@@ -147,7 +147,7 @@ export default function Home() {
                                 <div className="col-lg-4">
                                     <div className="single-portfolio singlecase">
                                         <div className="portfolio-images singleportfolio">
-                                            <img src="/assets/images/sectionimg/case-img7.png" alt="" />
+                                            <img src="/assets/images/sectionimg/case-img7.webp" alt="" />
                                         </div>
                                         <div className="portfolio-textarea">
                                             <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14"><Link href="/casemiddle" className="color-17">Business Strategy</Link></h1>
@@ -166,7 +166,7 @@ export default function Home() {
                                 <div className="col-lg-4">
                                     <div className="single-portfolio singlecase">
                                         <div className="portfolio-images singleportfolio">
-                                            <img src="/assets/images/sectionimg/case-img8.png" alt="" />
+                                            <img src="/assets/images/sectionimg/case-img8.webp" alt="" />
                                         </div>
                                         <div className="portfolio-textarea">
                                             <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14"><Link href="/casemiddle" className="color-17">Solutions Development</Link></h1>
@@ -211,7 +211,7 @@ export default function Home() {
                     {/*===== CASE STUDY END=======*/}
                     {/*===== CTA STARST=======*/}
                     <div className="cta5-section-area section-padding4">
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
+                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors72" />
                         <div className="container">
                             <div className="row align-items-center">
                                 <div className="col-lg-6">
@@ -234,7 +234,7 @@ export default function Home() {
                                 </div>
                             </div>
                         </div>
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
+                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors73" />
                     </div>
                 </div>
 

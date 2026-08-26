@@ -5,11 +5,11 @@ export default function Welcome5() {
         <>
 
             <div className="welcome5-section-area">
-                <img src="/assets/images/elementor/ball1.png" alt="" className="ball1 aniamtion-key-2" />
-                <img src="/assets/images/elementor/ball2.png" alt="" className="ball2 aniamtion-key-4" />
-                <img src="/assets/images/elementor/ball3.png" alt="" className="ball3 aniamtion-key-3" />
-                <img src="/assets/images/elementor/ball4.png" alt="" className="ball4 aniamtion-key-2" />
-                <img src="/assets/images/elementor/ball5.png" alt="" className="ball5 aniamtion-key-4" />
+                <img src="/assets/images/elementor/ball1.webp" alt="" className="ball1 aniamtion-key-2" />
+                <img src="/assets/images/elementor/ball2.webp" alt="" className="ball2 aniamtion-key-4" />
+                <img src="/assets/images/elementor/ball3.webp" alt="" className="ball3 aniamtion-key-3" />
+                <img src="/assets/images/elementor/ball4.webp" alt="" className="ball4 aniamtion-key-2" />
+                <img src="/assets/images/elementor/ball5.webp" alt="" className="ball5 aniamtion-key-4" />
                 <div className="container">
                     <div className="row align-items-center">
                         <div className="col-lg-6" data-aos="fade-right" data-aos-duration={800}>
@@ -35,14 +35,14 @@ export default function Welcome5() {
                         </div>
                         <div className="col-lg-6" data-aos="zoom-out" data-aos-duration={1200}>
                             <div className="welcome5-imags">
-                                <img src="/assets/images/sectionimg/welcome5-img.png" alt="" className="welcome2-imas5" />
-                                <img src="/assets/images/elementor/elementor25.png" alt="" className=" elementors keyframe3" />
-                                <img src="/assets/images/sectionimg/grouth1.png" alt="" className="growth1 aniamtion-key-1" />
+                                <img src="/assets/images/sectionimg/welcome5-img.webp" alt="" className="welcome2-imas5" />
+                                <img src="/assets/images/elementor/elementor25.webp" alt="" className=" elementors keyframe3" />
+                                <img src="/assets/images/sectionimg/grouth1.webp" alt="" className="growth1 aniamtion-key-1" />
                             </div>
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor24.png" alt="" className="elementors1" />
+                <img src="/assets/images/elementor/elementor24.webp" alt="" className="elementors1" />
             </div>
         </>
     )

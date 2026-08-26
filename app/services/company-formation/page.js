@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["Company Formation", "Company Incorporation", "Private Limited", "OPC", "Section 8", "MCA Registration"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/company-formation", siteName: "SSGA CAs", title: "Company Formation Services | SSGA CAs", description: "End-to-end company formation services with full regulatory compliance.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/company-formation", siteName: "SSGA CAs", title: "Company Formation Services | SSGA CAs", description: "End-to-end company formation services with full regulatory compliance.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Company Formation Services | SSGA CAs", description: "End-to-end company formation services with full regulatory compliance.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -43,7 +43,7 @@ export default function CompanyFormationPage() {
                         breadcrumbTitle="Company Formation"
                         mainTitle="Company Formation"
                         mainDescription="At SSGA CAs, we offer end-to-end assistance in Company Formation to help entrepreneurs and businesses establish a strong legal foundation in India. We simplify the incorporation process, ensuring compliance with the Companies Act, 2013, and all related regulatory requirements."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Advisory on choosing the right business structure (Private Limited, Public Limited, Section 8, or One Person Company)",
                             "Name approval and incorporation with the Ministry of Corporate Affairs (MCA)",

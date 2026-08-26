@@ -28,7 +28,7 @@ export default function Work2() {
                                     <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">1</h1>
                                 </div>
                                 <div className="work-textarea">
-                                    <img src="/assets/images/elementor/polygon2.png" alt="" className="plygon1 ts" />
+                                    <img src="/assets/images/elementor/polygon2.webp" alt="" className="plygon1 ts" />
                                     <Link href="#" className="font-outfit font-24 lineh-30 weight-600 colorhp11 d-inline-block margin-b ts">Complete
                                         Online From</Link>
                                     <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts">Our team of experienced
@@ -47,7 +47,7 @@ export default function Work2() {
                                     <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">2</h1>
                                 </div>
                                 <div className="work-textarea">
-                                    <img src="/assets/images/elementor/polygon2.png" alt="" className="plygon1 ts" />
+                                    <img src="/assets/images/elementor/polygon2.webp" alt="" className="plygon1 ts" />
                                     <Link href="#" className="font-outfit font-24 lineh-30 weight-600 colorhp11 d-inline-block margin-b ts">Documents
                                         Payment</Link>
                                     <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts">Our team of experienced
@@ -66,7 +66,7 @@ export default function Work2() {
                                     <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">3</h1>
                                 </div>
                                 <div className="work-textarea">
-                                    <img src="/assets/images/elementor/polygon2.png" alt="" className="plygon1 ts" />
+                                    <img src="/assets/images/elementor/polygon2.webp" alt="" className="plygon1 ts" />
                                     <Link href="#" className="font-outfit font-24 lineh-30 weight-600 colorhp11 d-inline-block margin-b ts">Receive
                                         Your Visa</Link>
                                     <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts">Our team of experienced
@@ -76,7 +76,7 @@ export default function Work2() {
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor78.png" alt="" className="elementors78" />
+                <img src="/assets/images/elementor/elementor78.webp" alt="" className="elementors78" />
             </div>
         </>
     )

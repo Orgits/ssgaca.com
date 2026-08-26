@@ -4,7 +4,7 @@ export default function Casestudy1() {
     return (
         <>
             <div className="case-study-scetion-area section-padding8">
-                <img src="/assets/images/elementor/elementor8.png" alt="" className="elementor-5 aniamtion-key-1" />
+                <img src="/assets/images/elementor/elementor8.webp" alt="" className="elementor-5 aniamtion-key-1" />
                 <div className="container">
                     <div className="row">
                         <div className="col-lg-12" data-aos="fade-down" data-aos-duration={800}>
@@ -18,7 +18,7 @@ export default function Casestudy1() {
                         <div className="col-lg-4">
                             <div className="single-portfolio singlecase">
                                 <div className="portfolio-images singleportfolio">
-                                    <img src="/assets/images/sectionimg/case-img1.png" alt="Manufacturing & Industrial" />
+                                    <img src="/assets/images/sectionimg/case-img1.webp" alt="Manufacturing & Industrial" />
                                 </div>
                                 <div className="portfolio-textarea">
                                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14"><Link href="/industries/manufacturing" className="color-17">Manufacturing & Industrial</Link></h1>
@@ -32,7 +32,7 @@ export default function Casestudy1() {
                         <div className="col-lg-4">
                             <div className="single-portfolio singlecase">
                                 <div className="portfolio-images singleportfolio">
-                                    <img src="/assets/images/sectionimg/case-img2.png" alt="Technology & IT Services" />
+                                    <img src="/assets/images/sectionimg/case-img2.webp" alt="Technology & IT Services" />
                                 </div>
                                 <div className="portfolio-textarea">
                                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14"><Link href="/industries/technology" className="color-17">Technology & IT Services</Link></h1>
@@ -46,7 +46,7 @@ export default function Casestudy1() {
                         <div className="col-lg-4">
                             <div className="single-portfolio singlecase">
                                 <div className="portfolio-images singleportfolio">
-                                    <img src="/assets/images/sectionimg/case-img3.png" alt="Financial Services" />
+                                    <img src="/assets/images/sectionimg/case-img3.webp" alt="Financial Services" />
                                 </div>
                                 <div className="portfolio-textarea">
                                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14"><Link href="/industries/financial-services" className="color-17">Financial Services</Link></h1>
@@ -60,7 +60,7 @@ export default function Casestudy1() {
                         <div className="col-lg-4">
                             <div className="single-portfolio singlecase">
                                 <div className="portfolio-images singleportfolio">
-                                    <img src="/assets/images/sectionimg/case-img1.png" alt="Real Estate & Construction" />
+                                    <img src="/assets/images/sectionimg/case-img1.webp" alt="Real Estate & Construction" />
                                 </div>
                                 <div className="portfolio-textarea">
                                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14"><Link href="/industries/real-estate" className="color-17">Real Estate & Construction</Link></h1>
@@ -74,7 +74,7 @@ export default function Casestudy1() {
                         <div className="col-lg-4">
                             <div className="single-portfolio singlecase">
                                 <div className="portfolio-images singleportfolio">
-                                    <img src="/assets/images/sectionimg/case-img2.png" alt="Healthcare & Pharmaceuticals" />
+                                    <img src="/assets/images/sectionimg/case-img2.webp" alt="Healthcare & Pharmaceuticals" />
                                 </div>
                                 <div className="portfolio-textarea">
                                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14"><Link href="/industries/healthcare" className="color-17">Healthcare & Pharmaceuticals</Link></h1>
@@ -88,7 +88,7 @@ export default function Casestudy1() {
                         <div className="col-lg-4">
                             <div className="single-portfolio singlecase">
                                 <div className="portfolio-images singleportfolio">
-                                    <img src="/assets/images/sectionimg/case-img3.png" alt="Startups & E-Commerce" />
+                                    <img src="/assets/images/sectionimg/case-img3.webp" alt="Startups & E-Commerce" />
                                 </div>
                                 <div className="portfolio-textarea">
                                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14"><Link href="/industries/startups" className="color-17">Startups & E-Commerce</Link></h1>
@@ -101,7 +101,7 @@ export default function Casestudy1() {
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor11.png" alt="" className="elementor-11" />
+                <img src="/assets/images/elementor/elementor11.webp" alt="" className="elementor-11" />
             </div>
         </>
     )

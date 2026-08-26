@@ -7,7 +7,7 @@ export const metadata = {
     openGraph: {
         type: "website",
         locale: "en_IN",
-        url: "https://ssgacas.com/services/taxation",
+        url: "https://ssgaca.com/services/taxation",
         siteName: "SSGA CAs",
         title: "Taxation & Litigation Services | SSGA CAs",
         description: "Comprehensive tax advisory, compliance, and litigation support for businesses and individuals.",

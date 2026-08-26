@@ -11,7 +11,7 @@ export const metadata = {
     openGraph: {
         type: "website",
         locale: "en_IN",
-        url: "https://ssgacas.com/about",
+        url: "https://ssgaca.com/about",
         siteName: "SSGA CAs",
         title: "About SSGA CAs | Leading Chartered Accountants Firm",
         description: "Learn about SSGA CAs - a premier Chartered Accountants firm delivering excellence in audit, tax, and advisory services.",
@@ -28,7 +28,7 @@ export const metadata = {
         card: "summary_large_image",
         title: "About SSGA CAs | Leading Chartered Accountants Firm",
         description: "Learn about SSGA CAs - a premier Chartered Accountants firm delivering excellence in audit, tax, and advisory services.",
-        images: ["/assets/images/logo/logo3.png"],
+        images: ["/assets/images/logo/logo3.webp"],
     },
 };
 
@@ -59,22 +59,22 @@ const teamMembers = [
 
 const coreValues = [
     {
-        icon: "/assets/images/icons/check1.png",
+        icon: "/assets/images/icons/check1.webp",
         title: "Integrity",
         description: "Uncompromising honesty, transparency, and ethical conduct in every engagement we undertake.",
     },
     {
-        icon: "/assets/images/icons/check1.png",
+        icon: "/assets/images/icons/check1.webp",
         title: "Excellence",
         description: "Commitment to the highest standards of professional competence and service quality delivery.",
     },
     {
-        icon: "/assets/images/icons/check1.png",
+        icon: "/assets/images/icons/check1.webp",
         title: "Client-Centricity",
         description: "Deep understanding of client needs with tailored, practical solutions that drive real outcomes.",
     },
     {
-        icon: "/assets/images/icons/check1.png",
+        icon: "/assets/images/icons/check1.webp",
         title: "Innovation",
         description: "Leveraging technology and modern methodologies to deliver superior, efficient outcomes.",
     },
@@ -110,8 +110,8 @@ export default function AboutPage() {
                             <div className="row align-items-center">
                                 <div className="col-lg-6" data-aos="fade-right" data-aos-duration={1000}>
                                     <div className="about3-images1">
-                                        <img src="/assets/images/sectionimg/about3-img1.png" alt="SSGA CAs Team" className="img-fluid" />
-                                        <img src="/assets/images/elementor/elementor17.png" alt="" className="elementor-9 keyframe3" />
+                                        <img src="/assets/images/sectionimg/about3-img1.webp" alt="SSGA CAs Team" className="img-fluid" />
+                                        <img src="/assets/images/elementor/elementor17.webp" alt="" className="elementor-9 keyframe3" />
                                     </div>
                                 </div>
                                 <div className="col-lg-6" data-aos="fade-left" data-aos-duration={1000}>
@@ -174,8 +174,8 @@ export default function AboutPage() {
                             <div className="row align-items-center">
                                 <div className="col-lg-6 order-lg-2" data-aos="fade-left" data-aos-duration={1000}>
                                     <div className="missionimg">
-                                        <img src="/assets/images/sectionimg/missionimg1.png" alt="SSGA CAs Mission" className="missionimg2 img-fluid" />
-                                        <img src="/assets/images/elementor/elementor17.png" alt="" className="elementor-9 keyframe3" />
+                                        <img src="/assets/images/sectionimg/missionimg1.webp" alt="SSGA CAs Mission" className="missionimg2 img-fluid" />
+                                        <img src="/assets/images/elementor/elementor17.webp" alt="" className="elementor-9 keyframe3" />
                                     </div>
                                 </div>
                                 <div className="col-lg-6 order-lg-1" data-aos="fade-right" data-aos-duration={1000}>
@@ -217,7 +217,7 @@ export default function AboutPage() {
 
                     {/*===== VISION & VALUES SECTION =====*/}
                     <div className="vission-section-area section-padding5">
-                        <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor24" />
+                        <img src="/assets/images/elementor/elementor23.webp" alt="" className="elementor24" />
                         <div className="container">
                             <div className="row">
                                 <div className="col-lg-12 text-center margin-b60" data-aos="fade-up" data-aos-duration={800}>
@@ -257,7 +257,7 @@ export default function AboutPage() {
                                 </Link>
                             </div>
                         </div>
-                        <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor25" />
+                        <img src="/assets/images/elementor/elementor23.webp" alt="" className="elementor25" />
                     </div>
 
                     {/*===== LEADERSHIP TEAM SECTION =====*/}
@@ -471,7 +471,7 @@ export default function AboutPage() {
 
                     {/*===== CTA SECTION =====*/}
                     <div className="cta5-section-area section-padding4">
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
+                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors72" />
                         <div className="container">
                             <div className="row align-items-center">
                                 <div className="col-lg-7" data-aos="fade-right" data-aos-duration={1000}>
@@ -494,7 +494,7 @@ export default function AboutPage() {
                                 </div>
                             </div>
                         </div>
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
+                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors73" />
                     </div>
                 </div>
             </Layout>

@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["Internal Audit", "Risk Management", "Internal Controls", "Process Audit", "Governance"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/internal-audit", siteName: "SSGA CAs", title: "Internal Audit Services | SSGA CAs", description: "Internal audit services to strengthen internal controls and improve risk management.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/internal-audit", siteName: "SSGA CAs", title: "Internal Audit Services | SSGA CAs", description: "Internal audit services to strengthen internal controls and improve risk management.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Internal Audit Services | SSGA CAs", description: "Internal audit services to strengthen internal controls and improve risk management.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -47,7 +47,7 @@ export default function InternalAuditPage() {
                         breadcrumbTitle="Internal Audit"
                         mainTitle="Internal Audit"
                         mainDescription="At SSGA CAs, our Internal Audit services are designed to help organizations strengthen their internal controls, improve risk management, and enhance operational efficiency. We don't just review records — we partner with management to identify gaps, recommend solutions, and support sustainable business growth."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Review and evaluation of internal control systems",
                             "Assessment of risk management framework",

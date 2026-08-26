@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["Due Diligence", "M&A Due Diligence", "Financial Due Diligence", "Tax Due Diligence", "Investment Analysis"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/due-diligence", siteName: "SSGA CAs", title: "Due Diligence Services | SSGA CAs", description: "Comprehensive due diligence services for mergers, acquisitions, and strategic investments.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/due-diligence", siteName: "SSGA CAs", title: "Due Diligence Services | SSGA CAs", description: "Comprehensive due diligence services for mergers, acquisitions, and strategic investments.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Due Diligence Services | SSGA CAs", description: "Comprehensive due diligence services for mergers, acquisitions, and strategic investments.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -47,7 +47,7 @@ export default function DueDiligencePage() {
                         breadcrumbTitle="Due Diligence"
                         mainTitle="Due Diligence"
                         mainDescription="At SSGA CAs, we offer comprehensive Due Diligence services to help investors, acquirers, and business partners make informed decisions with confidence. Whether it's a merger, acquisition, joint venture, or strategic investment, our due diligence process ensures transparency, accuracy, and risk mitigation."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Financial Due Diligence: Review of financial statements, cash flows, and accounting practices",
                             "Tax Due Diligence: Verification of tax compliance, liabilities, and potential exposures",

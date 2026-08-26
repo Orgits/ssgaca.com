@@ -58,7 +58,7 @@ export default function Testimonial10() {
         <>
 
             <div className="testimonial10-section-area section-padding8">
-                <img src="/assets/images/elementor/elementor68.png" alt="" className="elmentors68" />
+                <img src="/assets/images/elementor/elementor68.webp" alt="" className="elmentors68" />
                 <div className="container">
                     <div className="row">
                         <div className="col-lg-6 m-auto">
@@ -84,12 +84,12 @@ export default function Testimonial10() {
                                         </ul>
                                         <p className="font-18 weight-600 colorhp3 lineh-28 font-ks">Consult the world of insurance
                                             can be overwhelming, but Your Insurance Consulting Company made easy.</p>
-                                        <img src="/assets/images/background/plygon1.png" alt="" className="polugonimages" />
+                                        <img src="/assets/images/background/plygon1.webp" alt="" className="polugonimages" />
                                     </div>
                                     <div className="mans-testimonial10">
                                         <div className="images10area">
-                                            <img src="/assets/images/elementor/elementor64.png" alt="" className="elmentorsauhtor keyframe3" />
-                                            <img src="/assets/images/sectionimg/testimonnialauthor1.png" alt="" className="manimages10" />
+                                            <img src="/assets/images/elementor/elementor64.webp" alt="" className="elmentorsauhtor keyframe3" />
+                                            <img src="/assets/images/sectionimg/testimonnialauthor1.webp" alt="" className="manimages10" />
                                         </div>
                                         <h1> <Link href="#" className="font-18 weight-600 colorhp3 font-ks d-inline-block margin-b14">Rodrygo De
                                             Paul</Link></h1>
@@ -108,12 +108,12 @@ export default function Testimonial10() {
                                         </ul>
                                         <p className="font-18 weight-600 colorhp3 lineh-28 font-ks">Consult the world of insurance
                                             can be overwhelming, but Your Insurance Consulting Company made easy.</p>
-                                        <img src="/assets/images/background/plygon1.png" alt="" className="polugonimages" />
+                                        <img src="/assets/images/background/plygon1.webp" alt="" className="polugonimages" />
                                     </div>
                                     <div className="mans-testimonial10">
                                         <div className="images10area">
-                                            <img src="/assets/images/elementor/elementor64.png" alt="" className="elmentorsauhtor keyframe3" />
-                                            <img src="/assets/images/sectionimg/testimonialauthor2.png" alt="" className="manimages10" />
+                                            <img src="/assets/images/elementor/elementor64.webp" alt="" className="elmentorsauhtor keyframe3" />
+                                            <img src="/assets/images/sectionimg/testimonialauthor2.webp" alt="" className="manimages10" />
                                         </div>
                                         <h1> <Link href="#" className="font-18 weight-600 colorhp3 font-ks d-inline-block margin-b14">Rodrygo De
                                             Paul</Link></h1>
@@ -132,12 +132,12 @@ export default function Testimonial10() {
                                         </ul>
                                         <p className="font-18 weight-600 colorhp3 lineh-28 font-ks">Consult the world of insurance
                                             can be overwhelming, but Your Insurance Consulting Company made easy.</p>
-                                        <img src="/assets/images/background/plygon1.png" alt="" className="polugonimages" />
+                                        <img src="/assets/images/background/plygon1.webp" alt="" className="polugonimages" />
                                     </div>
                                     <div className="mans-testimonial10">
                                         <div className="images10area">
-                                            <img src="/assets/images/elementor/elementor64.png" alt="" className="elmentorsauhtor keyframe3" />
-                                            <img src="/assets/images/sectionimg/testimonialauhto3.png" alt="" className="manimages10" />
+                                            <img src="/assets/images/elementor/elementor64.webp" alt="" className="elmentorsauhtor keyframe3" />
+                                            <img src="/assets/images/sectionimg/testimonialauhto3.webp" alt="" className="manimages10" />
                                         </div>
                                         <h1> <Link href="#" className="font-18 weight-600 colorhp3 font-ks d-inline-block margin-b14">Rodrygo De
                                             Paul</Link></h1>
@@ -156,12 +156,12 @@ export default function Testimonial10() {
                                         </ul>
                                         <p className="font-18 weight-600 colorhp3 lineh-28 font-ks">Consult the world of insurance
                                             can be overwhelming, but Your Insurance Consulting Company made easy.</p>
-                                        <img src="/assets/images/background/plygon1.png" alt="" className="polugonimages" />
+                                        <img src="/assets/images/background/plygon1.webp" alt="" className="polugonimages" />
                                     </div>
                                     <div className="mans-testimonial10">
                                         <div className="images10area">
-                                            <img src="/assets/images/elementor/elementor64.png" alt="" className="elmentorsauhtor keyframe3" />
-                                            <img src="/assets/images/sectionimg/testimonnialauthor1.png" alt="" className="manimages10" />
+                                            <img src="/assets/images/elementor/elementor64.webp" alt="" className="elmentorsauhtor keyframe3" />
+                                            <img src="/assets/images/sectionimg/testimonnialauthor1.webp" alt="" className="manimages10" />
                                         </div>
                                         <h1> <Link href="#" className="font-18 weight-600 colorhp3 font-ks d-inline-block margin-b14">Rodrygo De
                                             Paul</Link></h1>
@@ -180,12 +180,12 @@ export default function Testimonial10() {
                                         </ul>
                                         <p className="font-18 weight-600 colorhp3 lineh-28 font-ks">Consult the world of insurance
                                             can be overwhelming, but Your Insurance Consulting Company made easy.</p>
-                                        <img src="/assets/images/background/plygon1.png" alt="" className="polugonimages" />
+                                        <img src="/assets/images/background/plygon1.webp" alt="" className="polugonimages" />
                                     </div>
                                     <div className="mans-testimonial10">
                                         <div className="images10area">
-                                            <img src="/assets/images/elementor/elementor64.png" alt="" className="elmentorsauhtor keyframe3" />
-                                            <img src="/assets/images/sectionimg/testimonialauthor2.png" alt="" className="manimages10" />
+                                            <img src="/assets/images/elementor/elementor64.webp" alt="" className="elmentorsauhtor keyframe3" />
+                                            <img src="/assets/images/sectionimg/testimonialauthor2.webp" alt="" className="manimages10" />
                                         </div>
                                         <h1> <Link href="#" className="font-18 weight-600 colorhp3 font-ks d-inline-block margin-b14">Rodrygo De
                                             Paul</Link></h1>
@@ -204,12 +204,12 @@ export default function Testimonial10() {
                                         </ul>
                                         <p className="font-18 weight-600 colorhp3 lineh-28 font-ks">Consult the world of insurance
                                             can be overwhelming, but Your Insurance Consulting Company made easy.</p>
-                                        <img src="/assets/images/background/plygon1.png" alt="" className="polugonimages" />
+                                        <img src="/assets/images/background/plygon1.webp" alt="" className="polugonimages" />
                                     </div>
                                     <div className="mans-testimonial10">
                                         <div className="images10area">
-                                            <img src="/assets/images/elementor/elementor64.png" alt="" className="elmentorsauhtor keyframe3" />
-                                            <img src="/assets/images/sectionimg/testimonialauhto3.png" alt="" className="manimages10" />
+                                            <img src="/assets/images/elementor/elementor64.webp" alt="" className="elmentorsauhtor keyframe3" />
+                                            <img src="/assets/images/sectionimg/testimonialauhto3.webp" alt="" className="manimages10" />
                                         </div>
                                         <h1> <Link href="#" className="font-18 weight-600 colorhp3 font-ks d-inline-block margin-b14">Rodrygo De
                                             Paul</Link></h1>
@@ -228,12 +228,12 @@ export default function Testimonial10() {
                                         </ul>
                                         <p className="font-18 weight-600 colorhp3 lineh-28 font-ks">Consult the world of insurance
                                             can be overwhelming, but Your Insurance Consulting Company made easy.</p>
-                                        <img src="/assets/images/background/plygon1.png" alt="" className="polugonimages" />
+                                        <img src="/assets/images/background/plygon1.webp" alt="" className="polugonimages" />
                                     </div>
                                     <div className="mans-testimonial10">
                                         <div className="images10area">
-                                            <img src="/assets/images/elementor/elementor64.png" alt="" className="elmentorsauhtor keyframe3" />
-                                            <img src="/assets/images/sectionimg/testimonnialauthor1.png" alt="" className="manimages10" />
+                                            <img src="/assets/images/elementor/elementor64.webp" alt="" className="elmentorsauhtor keyframe3" />
+                                            <img src="/assets/images/sectionimg/testimonnialauthor1.webp" alt="" className="manimages10" />
                                         </div>
                                         <h1> <Link href="#" className="font-18 weight-600 colorhp3 font-ks d-inline-block margin-b14">Rodrygo De
                                             Paul</Link></h1>
@@ -252,12 +252,12 @@ export default function Testimonial10() {
                                         </ul>
                                         <p className="font-18 weight-600 colorhp3 lineh-28 font-ks">Consult the world of insurance
                                             can be overwhelming, but Your Insurance Consulting Company made easy.</p>
-                                        <img src="/assets/images/background/plygon1.png" alt="" className="polugonimages" />
+                                        <img src="/assets/images/background/plygon1.webp" alt="" className="polugonimages" />
                                     </div>
                                     <div className="mans-testimonial10">
                                         <div className="images10area">
-                                            <img src="/assets/images/elementor/elementor64.png" alt="" className="elmentorsauhtor keyframe3" />
-                                            <img src="/assets/images/sectionimg/testimonialauthor2.png" alt="" className="manimages10" />
+                                            <img src="/assets/images/elementor/elementor64.webp" alt="" className="elmentorsauhtor keyframe3" />
+                                            <img src="/assets/images/sectionimg/testimonialauthor2.webp" alt="" className="manimages10" />
                                         </div>
                                         <h1> <Link href="#" className="font-18 weight-600 colorhp3 font-ks d-inline-block margin-b14">Rodrygo De
                                             Paul</Link></h1>
@@ -276,12 +276,12 @@ export default function Testimonial10() {
                                         </ul>
                                         <p className="font-18 weight-600 colorhp3 lineh-28 font-ks">Consult the world of insurance
                                             can be overwhelming, but Your Insurance Consulting Company made easy.</p>
-                                        <img src="/assets/images/background/plygon1.png" alt="" className="polugonimages" />
+                                        <img src="/assets/images/background/plygon1.webp" alt="" className="polugonimages" />
                                     </div>
                                     <div className="mans-testimonial10">
                                         <div className="images10area">
-                                            <img src="/assets/images/elementor/elementor64.png" alt="" className="elmentorsauhtor keyframe3" />
-                                            <img src="/assets/images/sectionimg/testimonialauhto3.png" alt="" className="manimages10" />
+                                            <img src="/assets/images/elementor/elementor64.webp" alt="" className="elmentorsauhtor keyframe3" />
+                                            <img src="/assets/images/sectionimg/testimonialauhto3.webp" alt="" className="manimages10" />
                                         </div>
                                         <h1> <Link href="#" className="font-18 weight-600 colorhp3 font-ks d-inline-block margin-b14">Rodrygo De
                                             Paul</Link></h1>

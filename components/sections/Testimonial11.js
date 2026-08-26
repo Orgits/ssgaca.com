@@ -88,7 +88,7 @@ export default function Testimonial11() {
                                 <div className="border-4 margin-b24" />
                                 <div className="mans-author">
                                     <div className="mans">
-                                        <img src="/assets/images/sectionimg/testomonial1.png" alt="" />
+                                        <img src="/assets/images/sectionimg/testomonial1.webp" alt="" />
                                     </div>
                                     <div className="names-text">
                                         <h1 className="font-16 font-outfit lineh-16 colorhp11 weight-600 margin-b11">Tina Wilkinson
@@ -116,7 +116,7 @@ export default function Testimonial11() {
                                 <div className="border-4 margin-b24" />
                                 <div className="mans-author">
                                     <div className="mans">
-                                        <img src="/assets/images/sectionimg/testimonial2.png" alt="" />
+                                        <img src="/assets/images/sectionimg/testimonial2.webp" alt="" />
                                     </div>
                                     <div className="names-text">
                                         <h1 className="font-16 font-outfit lineh-16 colorhp11 weight-600 margin-b11">Tina Wilkinson
@@ -144,7 +144,7 @@ export default function Testimonial11() {
                                 <div className="border-4 margin-b24" />
                                 <div className="mans-author">
                                     <div className="mans">
-                                        <img src="/assets/images/sectionimg/testimonialauhto3.png" alt="" />
+                                        <img src="/assets/images/sectionimg/testimonialauhto3.webp" alt="" />
                                     </div>
                                     <div className="names-text">
                                         <h1 className="font-16 font-outfit lineh-16 colorhp11 weight-600 margin-b11">Tina Wilkinson
@@ -172,7 +172,7 @@ export default function Testimonial11() {
                                 <div className="border-4 margin-b24" />
                                 <div className="mans-author">
                                     <div className="mans">
-                                        <img src="/assets/images/sectionimg/testomonial1.png" alt="" />
+                                        <img src="/assets/images/sectionimg/testomonial1.webp" alt="" />
                                     </div>
                                     <div className="names-text">
                                         <h1 className="font-16 font-outfit lineh-16 colorhp11 weight-600 margin-b11">Tina Wilkinson
@@ -200,7 +200,7 @@ export default function Testimonial11() {
                                 <div className="border-4 margin-b24" />
                                 <div className="mans-author">
                                     <div className="mans">
-                                        <img src="/assets/images/sectionimg/testiinner4.png" alt="" />
+                                        <img src="/assets/images/sectionimg/testiinner4.webp" alt="" />
                                     </div>
                                     <div className="names-text">
                                         <h1 className="font-16 font-outfit lineh-16 colorhp11 weight-600 margin-b11">Tina Wilkinson
@@ -228,7 +228,7 @@ export default function Testimonial11() {
                                 <div className="border-4 margin-b24" />
                                 <div className="mans-author">
                                     <div className="mans">
-                                        <img src="/assets/images/sectionimg/testiinner6.png" alt="" />
+                                        <img src="/assets/images/sectionimg/testiinner6.webp" alt="" />
                                     </div>
                                     <div className="names-text">
                                         <h1 className="font-16 font-outfit lineh-16 colorhp11 weight-600 margin-b11">Tina Wilkinson
@@ -256,7 +256,7 @@ export default function Testimonial11() {
                                 <div className="border-4 margin-b24" />
                                 <div className="mans-author">
                                     <div className="mans">
-                                        <img src="/assets/images/sectionimg/testimonial4.png" alt="" />
+                                        <img src="/assets/images/sectionimg/testimonial4.webp" alt="" />
                                     </div>
                                     <div className="names-text">
                                         <h1 className="font-16 font-outfit lineh-16 colorhp11 weight-600 margin-b11">Tina Wilkinson
@@ -284,7 +284,7 @@ export default function Testimonial11() {
                                 <div className="border-4 margin-b24" />
                                 <div className="mans-author">
                                     <div className="mans">
-                                        <img src="/assets/images/sectionimg/testimonial4.png" alt="" />
+                                        <img src="/assets/images/sectionimg/testimonial4.webp" alt="" />
                                     </div>
                                     <div className="names-text">
                                         <h1 className="font-16 font-outfit lineh-16 colorhp11 weight-600 margin-b11">Tina Wilkinson
@@ -312,7 +312,7 @@ export default function Testimonial11() {
                                 <div className="border-4 margin-b24" />
                                 <div className="mans-author">
                                     <div className="mans">
-                                        <img src="/assets/images/sectionimg/testimonial2.png" alt="" />
+                                        <img src="/assets/images/sectionimg/testimonial2.webp" alt="" />
                                     </div>
                                     <div className="names-text">
                                         <h1 className="font-16 font-outfit lineh-16 colorhp11 weight-600 margin-b11">Tina Wilkinson

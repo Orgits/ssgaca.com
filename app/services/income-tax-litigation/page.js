@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["Income Tax Litigation", "Tax Appeals", "CIT(A)", "ITAT", "Tax Dispute Resolution", "High Court", "Supreme Court"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/income-tax-litigation", siteName: "SSGA CAs", title: "Income Tax Litigation Services | SSGA CAs", description: "Expert representation in income tax litigation at all appellate levels.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/income-tax-litigation", siteName: "SSGA CAs", title: "Income Tax Litigation Services | SSGA CAs", description: "Expert representation in income tax litigation at all appellate levels.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Income Tax Litigation Services | SSGA CAs", description: "Expert representation in income tax litigation at all appellate levels.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -47,7 +47,7 @@ export default function IncomeTaxLitigationPage() {
                         breadcrumbTitle="Income Tax Litigation"
                         mainTitle="Income Tax Litigation"
                         mainDescription="At SSGA CAs, we provide expert representation and advisory services in all matters relating to Income Tax Litigation. Our experienced team assists clients in managing disputes with tax authorities at every stage — from assessment to appellate levels — ensuring compliance, clarity, and effective resolution."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Drafting and filing of appeals before CIT(A), ITAT, High Court, and Supreme Court",
                             "Representation during assessment and reassessment proceedings",

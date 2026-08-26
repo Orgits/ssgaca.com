@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["Risk Assessment", "Risk Management", "Business Risk", "Compliance Risk", "Risk Mitigation"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/audit-assurance/risk-assessment", siteName: "SSGA CAs", title: "Risk Assessment Services | SSGA CAs", description: "Comprehensive risk assessment services to proactively identify and manage business risks.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/audit-assurance/risk-assessment", siteName: "SSGA CAs", title: "Risk Assessment Services | SSGA CAs", description: "Comprehensive risk assessment services to proactively identify and manage business risks.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Risk Assessment Services | SSGA CAs", description: "Comprehensive risk assessment services to proactively identify and manage business risks.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -20,12 +20,12 @@ const siblingServices = [
 ]
 
 const relatedCategories = [
-    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img1.png" },
-    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img2.png" },
-    { name: "International Taxation", href: "/services/international-taxation", image: "/assets/images/sectionimg/servicev1img3.png" },
-    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img4.png" },
-    { name: "Accounting & Finance", href: "/services/accounting-finance", image: "/assets/images/sectionimg/servicev1img1.png" },
-    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.png" },
+    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img1.webp" },
+    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img2.webp" },
+    { name: "International Taxation", href: "/services/international-taxation", image: "/assets/images/sectionimg/servicev1img3.webp" },
+    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img4.webp" },
+    { name: "Accounting & Finance", href: "/services/accounting-finance", image: "/assets/images/sectionimg/servicev1img1.webp" },
+    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.webp" },
 ]
 
 const faqs = [
@@ -60,7 +60,7 @@ export default function RiskAssessmentPage() {
                         breadcrumbTitle="Risk Assessment"
                         mainTitle="Risk Assessment"
                         mainDescription="We provide comprehensive Risk Assessment services to help organizations proactively identify, evaluate, and manage potential threats to their business operations. Our approach is designed to safeguard businesses from financial, operational, compliance, and strategic risks while enhancing resilience and long-term sustainability."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Identification of key risk areas across business functions",
                             "Evaluation of internal controls and governance mechanisms",

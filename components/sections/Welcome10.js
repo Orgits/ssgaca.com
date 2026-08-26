@@ -25,7 +25,7 @@ export default function Welcome10() {
                         <div className="col-lg-5">
                             <div className="welcome-bgarea" data-aos="zoom-in" data-aos-duration={1000}>
                                 <div className="welcome-ellips" data-aos="zoom-out" data-aos-duration={1200}>
-                                    <img src="/assets/images/background/homepagewelbg.png" alt="" className="homewelbg keyframe3" />
+                                    <img src="/assets/images/background/homepagewelbg.webp" alt="" className="homewelbg keyframe3" />
                                     <div className="elips-icon">
                                         <img src="/assets/images/icons/export4.svg" alt="" />
                                     </div>
@@ -35,7 +35,7 @@ export default function Welcome10() {
                                         <div className="exportellips">
                                             <img src="/assets/images/icons/export5.svg" alt="" />
                                         </div>
-                                        <img src="/assets/images/elementor/elementor61.png" alt="" className="elementor60 keyframe3" />
+                                        <img src="/assets/images/elementor/elementor61.webp" alt="" className="elementor60 keyframe3" />
                                     </div>
                                 </div>
                                 <div className="welcomeellips-icon1">
@@ -43,7 +43,7 @@ export default function Welcome10() {
                                         <div className="exportellips">
                                             <img src="/assets/images/icons/export6.svg" alt="" />
                                         </div>
-                                        <img src="/assets/images/elementor/elementor61.png" alt="" className="elementor60 keyframe3" />
+                                        <img src="/assets/images/elementor/elementor61.webp" alt="" className="elementor60 keyframe3" />
                                     </div>
                                 </div>
                                 <div className="welcomeellips-icon2">
@@ -51,7 +51,7 @@ export default function Welcome10() {
                                         <div className="exportellips">
                                             <img src="/assets/images/icons/export7.svg" alt="" />
                                         </div>
-                                        <img src="/assets/images/elementor/elementor61.png" alt="" className="elementor60 keyframe3" />
+                                        <img src="/assets/images/elementor/elementor61.webp" alt="" className="elementor60 keyframe3" />
                                     </div>
                                 </div>
                                 <div className="welcomeellips-icon3">
@@ -59,7 +59,7 @@ export default function Welcome10() {
                                         <div className="exportellips">
                                             <img src="/assets/images/icons/export8.svg" alt="" />
                                         </div>
-                                        <img src="/assets/images/elementor/elementor61.png" alt="" className="elementor60 keyframe3" />
+                                        <img src="/assets/images/elementor/elementor61.webp" alt="" className="elementor60 keyframe3" />
                                     </div>
                                 </div>
                             </div>

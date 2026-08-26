@@ -5,7 +5,7 @@ export default function Cta12() {
         <>
 
             <div className="cta12-section-area section-padding4">
-                <img src="/assets/images/elementor/elementor81.png" alt="" className="elementors81" />
+                <img src="/assets/images/elementor/elementor81.webp" alt="" className="elementors81" />
                 <div className="container">
                     <div className="row align-items-center">
                         <div className="col-lg-7">

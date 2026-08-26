@@ -30,17 +30,17 @@ export default function BlogDetails() {
                                             <img src={`/assets/images/sectionimg/${blogPost.img}`} alt="" className="w-100 innerimg" />
                                             <div className="afteralex-area">
                                                 <div className="alex">
-                                                    <img src="/assets/images/sectionimg/alex1.png" alt="" />
+                                                    <img src="/assets/images/sectionimg/alex1.webp" alt="" />
                                                     <Link href="#" className="color-29">
                                                         <p className="font-ks font-16 lineh-24 weight-600 color-29">Alex Robartson</p>
                                                     </Link>
                                                 </div>
                                                 <div className="alex">
-                                                    <img src="/assets/images/icons/daterane.png" alt="" />
+                                                    <img src="/assets/images/icons/daterane.webp" alt="" />
                                                     <Link href="#" className="font-16 lineh-16 font-ks weight-600 color-29">05 Jun 2023</Link>
                                                 </div>
                                                 <div className="alex">
-                                                    <img src="/assets/images/icons/tag1.png" alt="" />
+                                                    <img src="/assets/images/icons/tag1.webp" alt="" />
                                                     <Link href="#" className="color-29">
                                                         <p className="font-ks font-16 lineh-24 weight-600 color-29">Business Evaluation</p>
                                                     </Link>
@@ -65,7 +65,7 @@ export default function BlogDetails() {
                                                 your vision into reality. By combining industry insights with tailored solutions, we help
                                                 you navigate the complexities of today's business landscape and achieve.</p>
                                             <div className="border30" />
-                                            <img src="/assets/images/sectionimg/blogleftimg2.png" alt="" className="w-100 innerimg" />
+                                            <img src="/assets/images/sectionimg/blogleftimg2.webp" alt="" className="w-100 innerimg" />
                                             <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t32">Organizational
                                                 Development And Leadership Consulting</h1>
                                             <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">With years of experience
@@ -76,7 +76,7 @@ export default function BlogDetails() {
                                             <div className="checkservice-area">
                                                 <ul>
                                                     <li>
-                                                        <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span>Share your expert
+                                                        <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.webp" alt="" /></span>Share your expert
                                                             insights, tips, and advice</p>
                                                     </li>
                                                 </ul>
@@ -84,7 +84,7 @@ export default function BlogDetails() {
                                             <div className="checkservice-area">
                                                 <ul>
                                                     <li>
-                                                        <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span>Detail your
+                                                        <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.webp" alt="" /></span>Detail your
                                                             consulting process and methodology</p>
                                                     </li>
                                                 </ul>
@@ -92,7 +92,7 @@ export default function BlogDetails() {
                                             <div className="checkservice-area">
                                                 <ul>
                                                     <li>
-                                                        <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span>Include a contact
+                                                        <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.webp" alt="" /></span>Include a contact
                                                             form for visitors to submit inquiries</p>
                                                     </li>
                                                 </ul>
@@ -100,7 +100,7 @@ export default function BlogDetails() {
                                             <div className="checkservice-area m-0">
                                                 <ul>
                                                     <li>
-                                                        <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span>List the industries
+                                                        <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.webp" alt="" /></span>List the industries
                                                             you specialize in and have experience with</p>
                                                     </li>
                                                 </ul>
@@ -116,7 +116,7 @@ export default function BlogDetails() {
                                                 <div className="col-lg-6">
                                                     <div className="moda-blog-area">
                                                         <div className="modal-img">
-                                                            <img src="/assets/images/sectionimg/modalimg1.png" alt="" />
+                                                            <img src="/assets/images/sectionimg/modalimg1.webp" alt="" />
                                                         </div>
                                                         <VideoPopup />
                                                     </div>
@@ -131,7 +131,7 @@ export default function BlogDetails() {
                                                         <div className="checkservice-area">
                                                             <ul>
                                                                 <li>
-                                                                    <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span>Business
+                                                                    <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.webp" alt="" /></span>Business
                                                                         Planning</p>
                                                                 </li>
                                                             </ul>
@@ -139,14 +139,14 @@ export default function BlogDetails() {
                                                         <div className="checkservice-area">
                                                             <ul>
                                                                 <li>
-                                                                    <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span>International Business </p>
+                                                                    <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.webp" alt="" /></span>International Business </p>
                                                                 </li>
                                                             </ul>
                                                         </div>
                                                         <div className="checkservice-area">
                                                             <ul>
                                                                 <li>
-                                                                    <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span>Business
+                                                                    <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.webp" alt="" /></span>Business
                                                                         Finance Planning</p>
                                                                 </li>
                                                             </ul>
@@ -187,7 +187,7 @@ export default function BlogDetails() {
                                                 <div className="replyfleex-area">
                                                     <div className="repl-boxarea">
                                                         <div className="replyimg">
-                                                            <img src="/assets/images/sectionimg/replyimg1.png" alt="" />
+                                                            <img src="/assets/images/sectionimg/replyimg1.webp" alt="" />
                                                         </div>
                                                         <div className="reply-text">
                                                             <Link href="#" className="color-29">
@@ -210,7 +210,7 @@ export default function BlogDetails() {
                                                 <div className="replyfleex-area">
                                                     <div className="repl-boxarea">
                                                         <div className="replyimg">
-                                                            <img src="/assets/images/sectionimg/replyiimg2.png" alt="" />
+                                                            <img src="/assets/images/sectionimg/replyiimg2.webp" alt="" />
                                                         </div>
                                                         <div className="reply-text">
                                                             <Link href="#" className="color-29">
@@ -292,11 +292,11 @@ export default function BlogDetails() {
                                     <div className="col-lg-4 col-md-6">
                                         <div className="blog1-boxarea">
                                             <div className="blog1-img">
-                                                <img src="/assets/images/sectionimg/blog4.png" alt="" />
+                                                <img src="/assets/images/sectionimg/blog4.webp" alt="" />
                                             </div>
                                             <div className="blog1-padding">
                                                 <div className="blog1-text">
-                                                    <img src="/assets/images/icons/vector1.png" alt="" />
+                                                    <img src="/assets/images/icons/vector1.webp" alt="" />
                                                     <Link href="#" className="color-ni">
                                                         <p className="font-Ks font-16 weight-500 color-ni lineh-26">02 Nov 2023</p>
                                                     </Link>
@@ -313,11 +313,11 @@ export default function BlogDetails() {
                                     <div className="col-lg-4 col-md-6">
                                         <div className="blog1-boxarea">
                                             <div className="blog1-img">
-                                                <img src="/assets/images/sectionimg/blog5.png" alt="" />
+                                                <img src="/assets/images/sectionimg/blog5.webp" alt="" />
                                             </div>
                                             <div className="blog1-padding">
                                                 <div className="blog1-text">
-                                                    <img src="/assets/images/icons/vector1.png" alt="" />
+                                                    <img src="/assets/images/icons/vector1.webp" alt="" />
                                                     <Link href="#" className="color-ni">
                                                         <p className="font-Ks font-16 weight-500 color-ni lineh-26">02 Nov 2023</p>
                                                     </Link>
@@ -334,11 +334,11 @@ export default function BlogDetails() {
                                     <div className="col-lg-4 col-md-6">
                                         <div className="blog1-boxarea">
                                             <div className="blog1-img">
-                                                <img src="/assets/images/sectionimg/blog6.png" alt="" />
+                                                <img src="/assets/images/sectionimg/blog6.webp" alt="" />
                                             </div>
                                             <div className="blog1-padding">
                                                 <div className="blog1-text">
-                                                    <img src="/assets/images/icons/vector1.png" alt="" />
+                                                    <img src="/assets/images/icons/vector1.webp" alt="" />
                                                     <Link href="#" className="color-ni">
                                                         <p className="font-Ks font-16 weight-500 color-ni lineh-26">02 Nov 2023</p>
                                                     </Link>
@@ -358,7 +358,7 @@ export default function BlogDetails() {
                         {/*===== BLOGLEFT BLOG END=======*/}
                         {/*===== CTA STARST=======*/}
                         <div className="cta5-section-area section-padding4">
-                            <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
+                            <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors72" />
                             <div className="container">
                                 <div className="row align-items-center">
                                     <div className="col-lg-6">
@@ -381,7 +381,7 @@ export default function BlogDetails() {
                                     </div>
                                 </div>
                             </div>
-                            <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
+                            <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors73" />
                         </div>
                     </>
                 )}

@@ -57,7 +57,7 @@ export default function Testimonial3() {
         <>
 
             <div className="testimonial-section-area section-padding5">
-                <img src="/assets/images/elementor/elementor5.png" alt="" className="elementoe5" />
+                <img src="/assets/images/elementor/elementor5.webp" alt="" className="elementoe5" />
                 <div className="container">
                     <div className="row">
                         <div className="col-lg-12" data-aos="fade-down" data-aos-duration={800}>

@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["Risk Assessment", "Risk Management", "Business Risk", "Compliance Risk", "Risk Mitigation"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/risk-assessment", siteName: "SSGA CAs", title: "Risk Assessment Services | SSGA CAs", description: "Comprehensive risk assessment services to proactively identify and manage business risks.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/risk-assessment", siteName: "SSGA CAs", title: "Risk Assessment Services | SSGA CAs", description: "Comprehensive risk assessment services to proactively identify and manage business risks.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Risk Assessment Services | SSGA CAs", description: "Comprehensive risk assessment services to proactively identify and manage business risks.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -47,7 +47,7 @@ export default function RiskAssessmentPage() {
                         breadcrumbTitle="Risk Assessment"
                         mainTitle="Risk Assessment"
                         mainDescription="At SSGA CAs, we provide comprehensive Risk Assessment services to help organizations proactively identify, evaluate, and manage potential threats to their business operations. Our approach is designed to safeguard businesses from financial, operational, compliance, and strategic risks while enhancing resilience and long-term sustainability."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Identification of key risk areas across business functions",
                             "Evaluation of internal controls and governance mechanisms",

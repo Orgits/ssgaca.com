@@ -80,7 +80,7 @@ export default function Service12() {
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor60.png" alt="" className="elementors60" />
+                <img src="/assets/images/elementor/elementor60.webp" alt="" className="elementors60" />
             </div>
         </>
     )

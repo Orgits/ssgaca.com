@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["Corporate Tax Filing", "ITR-6", "ITR-7", "MAT Compliance", "AMT Compliance", "Corporate Tax Advisory"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/corporate-tax-filing", siteName: "SSGA CAs", title: "Corporate Tax Filing Services | SSGA CAs", description: "Comprehensive corporate tax filing with compliance and strategic advisory.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/corporate-tax-filing", siteName: "SSGA CAs", title: "Corporate Tax Filing Services | SSGA CAs", description: "Comprehensive corporate tax filing with compliance and strategic advisory.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Corporate Tax Filing Services | SSGA CAs", description: "Comprehensive corporate tax filing with compliance and strategic advisory.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -43,7 +43,7 @@ export default function CorporateTaxFilingPage() {
                         breadcrumbTitle="Corporate Tax Filing"
                         mainTitle="Corporate Tax Filing"
                         mainDescription="Corporate taxation in India is governed by complex laws, frequent regulatory changes, and strict compliance requirements. At SSGA CAs, we provide comprehensive corporate tax filing services to ensure your company remains fully compliant while optimizing tax efficiency."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Computation of Total Income & Tax Liability as per applicable laws",
                             "Filing of ITR for Companies (ITR-6 / ITR-7, as applicable)",

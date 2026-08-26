@@ -118,7 +118,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                                     <h3 className="font-ks font-24 lineh-24 weight-600 color margin-b margin-t24">Our Location</h3>
                                     <div className="contact-info-single">
                                         <div className="contact-info-icon">
-                                            <img src="/assets/images/icons/location2.png" alt="" />
+                                            <img src="/assets/images/icons/location2.webp" alt="" />
                                         </div>
                                         <div className="contact-info-text">
                                             <Link href={mobileMenuContactInfo.emailHref} className="font-ks font-16 lineh-26 weight-500 color-21">{mobileMenuContactInfo.address}</Link>

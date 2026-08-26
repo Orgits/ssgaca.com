@@ -6,7 +6,7 @@ export default function Service5() {
         <>
 
             <div className="service3-section-area section-padding5">
-                <img src="/assets/images/elementor/elementor18.png" alt="" className="elementor-18" />
+                <img src="/assets/images/elementor/elementor18.webp" alt="" className="elementor-18" />
                 <div className="container">
                     <div className="row">
                         <div className="col-lg-12">
@@ -37,7 +37,7 @@ export default function Service5() {
                                     </div>
                                     <div className="col-lg-6">
                                         <div className="service3-imag1">
-                                            <img src="/assets/images/sectionimg/service8.png" alt="" />
+                                            <img src="/assets/images/sectionimg/service8.webp" alt="" />
                                         </div>
                                     </div>
                                 </div>
@@ -61,7 +61,7 @@ export default function Service5() {
                                     </div>
                                     <div className="col-lg-6 ">
                                         <div className="service3-imag1">
-                                            <img src="/assets/images/sectionimg/service7.png" alt="" />
+                                            <img src="/assets/images/sectionimg/service7.webp" alt="" />
                                         </div>
                                     </div>
                                 </div>
@@ -85,7 +85,7 @@ export default function Service5() {
                                     </div>
                                     <div className="col-lg-6">
                                         <div className="service3-imag1">
-                                            <img src="/assets/images/sectionimg/service9.png" alt="" />
+                                            <img src="/assets/images/sectionimg/service9.webp" alt="" />
                                         </div>
                                     </div>
                                 </div>
@@ -109,7 +109,7 @@ export default function Service5() {
                                     </div>
                                     <div className="col-lg-6">
                                         <div className="service3-imag1">
-                                            <img src="/assets/images/sectionimg/service10.png" alt="" />
+                                            <img src="/assets/images/sectionimg/service10.webp" alt="" />
                                         </div>
                                     </div>
                                 </div>
@@ -133,7 +133,7 @@ export default function Service5() {
                                     </div>
                                     <div className="col-lg-6">
                                         <div className="service3-imag1">
-                                            <img src="/assets/images/sectionimg/service11.png" alt="" />
+                                            <img src="/assets/images/sectionimg/service11.webp" alt="" />
                                         </div>
                                     </div>
                                 </div>
@@ -157,7 +157,7 @@ export default function Service5() {
                                     </div>
                                     <div className="col-lg-6">
                                         <div className="service3-imag1">
-                                            <img src="/assets/images/sectionimg/service12.png" alt="" />
+                                            <img src="/assets/images/sectionimg/service12.webp" alt="" />
                                         </div>
                                     </div>
                                 </div>
@@ -173,7 +173,7 @@ export default function Service5() {
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor16.png" alt="" className="elementor-16" />
+                <img src="/assets/images/elementor/elementor16.webp" alt="" className="elementor-16" />
             </div>
         </>
     )

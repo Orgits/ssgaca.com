@@ -78,7 +78,7 @@ export default function Testimonial6() {
                             <Swiper {...swiperOptions} className="testomonial2-carousel-area1 owl-carousel owl5-carousel">
                                 <SwiperSlide className="testimonial-autor-area">
                                     <div className="qutio1 margin-b">
-                                        <img src="/assets/images/icons/quito12.png" alt="" />
+                                        <img src="/assets/images/icons/quito12.webp" alt="" />
                                     </div>
                                     <div className="star-list">
                                         <ul>
@@ -96,7 +96,7 @@ export default function Testimonial6() {
                                     <div className="border-4 margin-b24" />
                                     <div className="mans-author">
                                         <div className="mans">
-                                            <img src="/assets/images/sectionimg/testomonial1.png" alt="" />
+                                            <img src="/assets/images/sectionimg/testomonial1.webp" alt="" />
                                         </div>
                                         <div className="names-text">
                                             <h1 className="font-16 font-nunito lineh-16 color37 weight-600 margin-b11">Tina
@@ -107,7 +107,7 @@ export default function Testimonial6() {
                                 </SwiperSlide>
                                 <SwiperSlide className="testimonial-autor-area">
                                     <div className="qutio1 margin-b">
-                                        <img src="/assets/images/icons/quito12.png" alt="" />
+                                        <img src="/assets/images/icons/quito12.webp" alt="" />
                                     </div>
                                     <div className="star-list">
                                         <ul>
@@ -125,7 +125,7 @@ export default function Testimonial6() {
                                     <div className="border-4 margin-b24" />
                                     <div className="mans-author">
                                         <div className="mans">
-                                            <img src="/assets/images/sectionimg/testimonial2.png" alt="" />
+                                            <img src="/assets/images/sectionimg/testimonial2.webp" alt="" />
                                         </div>
                                         <div className="names-text">
                                             <h1 className="font-16 font-nunito lineh-16 color37 weight-600 margin-b11">Tina
@@ -136,7 +136,7 @@ export default function Testimonial6() {
                                 </SwiperSlide>
                                 <SwiperSlide className="testimonial-autor-area">
                                     <div className="qutio1 margin-b">
-                                        <img src="/assets/images/icons/quito12.png" alt="" />
+                                        <img src="/assets/images/icons/quito12.webp" alt="" />
                                     </div>
                                     <div className="star-list">
                                         <ul>
@@ -154,7 +154,7 @@ export default function Testimonial6() {
                                     <div className="border-4 margin-b24" />
                                     <div className="mans-author">
                                         <div className="mans">
-                                            <img src="/assets/images/sectionimg/testimonial3.png" alt="" />
+                                            <img src="/assets/images/sectionimg/testimonial3.webp" alt="" />
                                         </div>
                                         <div className="names-text">
                                             <h1 className="font-16 font-nunito lineh-16 color37 weight-600 margin-b11">Tina
@@ -165,7 +165,7 @@ export default function Testimonial6() {
                                 </SwiperSlide>
                                 <SwiperSlide className="testimonial-autor-area">
                                     <div className="qutio1 margin-b">
-                                        <img src="/assets/images/icons/quito12.png" alt="" />
+                                        <img src="/assets/images/icons/quito12.webp" alt="" />
                                     </div>
                                     <div className="star-list">
                                         <ul>
@@ -183,7 +183,7 @@ export default function Testimonial6() {
                                     <div className="border-4 margin-b24" />
                                     <div className="mans-author">
                                         <div className="mans">
-                                            <img src="/assets/images/sectionimg/testomonial1.png" alt="" />
+                                            <img src="/assets/images/sectionimg/testomonial1.webp" alt="" />
                                         </div>
                                         <div className="names-text">
                                             <h1 className="font-16 font-nunito lineh-16 color37 weight-600 margin-b11">Tina
@@ -194,7 +194,7 @@ export default function Testimonial6() {
                                 </SwiperSlide>
                                 <SwiperSlide className="testimonial-autor-area">
                                     <div className="qutio1 margin-b">
-                                        <img src="/assets/images/icons/quito12.png" alt="" />
+                                        <img src="/assets/images/icons/quito12.webp" alt="" />
                                     </div>
                                     <div className="star-list">
                                         <ul>
@@ -212,7 +212,7 @@ export default function Testimonial6() {
                                     <div className="border-4 margin-b24" />
                                     <div className="mans-author">
                                         <div className="mans">
-                                            <img src="/assets/images/sectionimg/testimonial2.png" alt="" />
+                                            <img src="/assets/images/sectionimg/testimonial2.webp" alt="" />
                                         </div>
                                         <div className="names-text">
                                             <h1 className="font-16 font-nunito lineh-16 color37 weight-600 margin-b11 ">Tina
@@ -223,7 +223,7 @@ export default function Testimonial6() {
                                 </SwiperSlide>
                                 <SwiperSlide className="testimonial-autor-area">
                                     <div className="qutio1 margin-b">
-                                        <img src="/assets/images/icons/quito12.png" alt="" />
+                                        <img src="/assets/images/icons/quito12.webp" alt="" />
                                     </div>
                                     <div className="star-list">
                                         <ul>
@@ -241,7 +241,7 @@ export default function Testimonial6() {
                                     <div className="border-4 margin-b24" />
                                     <div className="mans-author">
                                         <div className="mans">
-                                            <img src="/assets/images/sectionimg/testimonial3.png" alt="" />
+                                            <img src="/assets/images/sectionimg/testimonial3.webp" alt="" />
                                         </div>
                                         <div className="names-text">
                                             <h1 className="font-16 font-nunito lineh-16 color37 weight-600 margin-b11">Tina

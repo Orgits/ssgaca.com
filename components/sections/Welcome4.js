@@ -6,7 +6,7 @@ export default function Welcome4() {
         <>
 
             <div className="welcome3-section-area">
-                <img src="/assets/images/elementor/elementor15.png" alt="" className="elementor-12 aniamtion-key-1" />
+                <img src="/assets/images/elementor/elementor15.webp" alt="" className="elementor-12 aniamtion-key-1" />
                 <div className="container">
                     <div className="row align-items-center">
                         <div className="col-lg-6" data-aos="fade-right" data-aos-duration={1000}>
@@ -28,14 +28,14 @@ export default function Welcome4() {
                         <div className="col-lg-6" data-aos="fade-left" data-aos-duration={1000}>
                             <div className="welcome3-author-images">
                                 <div className="welcome3-images">
-                                    <img src="/assets/images/sectionimg/welcome3.png" alt="" />
-                                    <img src="/assets/images/sectionimg/card1.png" alt="" className="card1 aniamtion-key-1" />
+                                    <img src="/assets/images/sectionimg/welcome3.webp" alt="" />
+                                    <img src="/assets/images/sectionimg/card1.webp" alt="" className="card1 aniamtion-key-1" />
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor16.png" alt="" className="elementor-16" />
+                <img src="/assets/images/elementor/elementor16.webp" alt="" className="elementor-16" />
             </div>
         </>
     )

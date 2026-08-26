@@ -66,7 +66,7 @@ export default function Contact5() {
                         </div>
                         <div className="col-lg-6" data-aos="zoom-in" data-aos-duration={1200}>
                             <div className="contactimages6">
-                                <img src="/assets/images/sectionimg/contact2img.png" alt="" />
+                                <img src="/assets/images/sectionimg/contact2img.webp" alt="" />
                             </div>
                         </div>
                         <div className="col-lg-12">

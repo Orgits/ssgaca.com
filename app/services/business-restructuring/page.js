@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["Business Restructuring", "Mergers", "Demergers", "Amalgamations", "Acquisitions", "Capital Restructuring", "NCLT"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/business-restructuring", siteName: "SSGA CAs", title: "Business Restructuring Services | SSGA CAs", description: "Strategic advisory and execution support for business restructuring.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/business-restructuring", siteName: "SSGA CAs", title: "Business Restructuring Services | SSGA CAs", description: "Strategic advisory and execution support for business restructuring.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Business Restructuring Services | SSGA CAs", description: "Strategic advisory and execution support for business restructuring.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -43,7 +43,7 @@ export default function BusinessRestructuringPage() {
                         breadcrumbTitle="Business Restructuring"
                         mainTitle="Business Restructuring"
                         mainDescription="At SSGA CAs, we provide strategic advisory and execution support for Business Restructuring, helping companies realign their operations, structure, and ownership to achieve efficiency, compliance, and growth. Our focus is to deliver solutions that enhance business value while ensuring regulatory adherence."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Mergers, demergers, and amalgamations",
                             "Acquisition structuring and buyouts",

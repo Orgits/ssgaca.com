@@ -11,7 +11,7 @@ export const metadata = {
     openGraph: {
         type: "website",
         locale: "en_IN",
-        url: "https://ssgacas.com/services/audit-assurance/internal-audit",
+        url: "https://ssgaca.com/services/audit-assurance/internal-audit",
         siteName: "SSGA CAs",
         title: "Internal Audit Services | SSGA CAs",
         description: "Internal audit services to strengthen internal controls and improve risk management.",
@@ -33,12 +33,12 @@ const siblingServices = [
 ]
 
 const relatedCategories = [
-    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img1.png" },
-    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img2.png" },
-    { name: "International Taxation", href: "/services/international-taxation", image: "/assets/images/sectionimg/servicev1img3.png" },
-    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img4.png" },
-    { name: "Accounting & Finance", href: "/services/accounting-finance", image: "/assets/images/sectionimg/servicev1img1.png" },
-    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.png" },
+    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img1.webp" },
+    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img2.webp" },
+    { name: "International Taxation", href: "/services/international-taxation", image: "/assets/images/sectionimg/servicev1img3.webp" },
+    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img4.webp" },
+    { name: "Accounting & Finance", href: "/services/accounting-finance", image: "/assets/images/sectionimg/servicev1img1.webp" },
+    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.webp" },
 ]
 
 const faqs = [
@@ -73,7 +73,7 @@ export default function InternalAuditPage() {
                         breadcrumbTitle="Internal Audit"
                         mainTitle="Internal Audit"
                         mainDescription="Our Internal Audit services are designed to help organizations strengthen their internal controls, improve risk management, and enhance operational efficiency. We don't just review records — we partner with management to identify gaps, recommend solutions, and support sustainable business growth."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Review and evaluation of internal control systems",
                             "Assessment of risk management framework",

@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["NRI Property Tax", "Rental Income", "Capital Gains", "Section 54", "Section 54EC", "Repatriation", "Form 15CA", "Form 15CB"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/property-taxation-for-nris", siteName: "SSGA CAs", title: "Property Taxation for NRIs | SSGA CAs", description: "Complete property taxation services for NRIs with compliance and tax efficiency.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/property-taxation-for-nris", siteName: "SSGA CAs", title: "Property Taxation for NRIs | SSGA CAs", description: "Complete property taxation services for NRIs with compliance and tax efficiency.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Property Taxation for NRIs | SSGA CAs", description: "Complete property taxation services for NRIs with compliance and tax efficiency.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -43,7 +43,7 @@ export default function PropertyTaxationForNRIsPage() {
                         breadcrumbTitle="Property Taxation for NRIs"
                         mainTitle="Property Taxation for NRIs"
                         mainDescription="Owning property in India is one of the most common forms of investment by NRIs. However, taxation on property income, sale, and repatriation of funds involves complex rules under the Income Tax Act and FEMA regulations. At SSGA CAs, we provide complete property taxation services for NRIs to ensure compliance while optimizing tax efficiency."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Computation of rental income and tax filing",
                             "Guidance on capital gains tax and reinvestment planning (Section 54/54EC/54F)",

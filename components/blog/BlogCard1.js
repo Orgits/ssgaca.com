@@ -11,7 +11,7 @@ export default function BlogCard1({ item }) {
                     <div className="blog-auhtor2-text blog2-author-poition ">
                         <div className="blog2-ahtuor2 blog-2ahthor bloinner2">
                             <div className="blog-date-list margin-b">
-                                <img src="/assets/images/icons/daterange1.png" alt="" />
+                                <img src="/assets/images/icons/daterange1.webp" alt="" />
                                 <Link href={`/blog/${item.id}`} className="font-16 lineh-16 font-ks weight-600 color">5 Nov 2023</Link>
                             </div>
                             <Link href={`/blog/${item.id}`}>

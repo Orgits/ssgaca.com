@@ -30,7 +30,7 @@ export default function Testimonial1() {
         <>
 
             <div className="testimonial4-scetion-area section-padding5">
-                <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor24" />
+                <img src="/assets/images/elementor/elementor23.webp" alt="" className="elementor24" />
                 <div className="container">
                     <div className="row">
                         <div className="col-lg-12">
@@ -46,7 +46,7 @@ export default function Testimonial1() {
                             <Swiper {...swiperOptions} className="testimonial5-section5-area owl-carousel">
                                 <SwiperSlide className="testimonial5-author text-center">
                                     <div className="testimonial3-img text-center">
-                                        <img src="/assets/images/sectionimg/testimonial4.png" alt="" className="margin-b24" />
+                                        <img src="/assets/images/sectionimg/testimonial4.webp" alt="" className="margin-b24" />
                                     </div>
                                     <h1 className="font-24 font-lora lineh-24 weight-600 color-29 margin-b">Mr. Scott Wyman</h1>
                                     <p className="font-16 lineh-16 weight-500 color-30 font-ks margin-b24">Mobile Developer</p>
@@ -58,7 +58,7 @@ export default function Testimonial1() {
                                 </SwiperSlide>
                                 <SwiperSlide className="testimonial5-author text-center">
                                     <div className="testimonial3-img text-center">
-                                        <img src="/assets/images/sectionimg/testimonial4.png" alt="" className="margin-b24" />
+                                        <img src="/assets/images/sectionimg/testimonial4.webp" alt="" className="margin-b24" />
                                     </div>
                                     <h1 className="font-24 font-lora lineh-24 weight-600 color-29 margin-b">Mr. Scott Wyman</h1>
                                     <p className="font-16 lineh-16 weight-500 color-30 font-ks margin-b24">Mobile Developer</p>
@@ -70,7 +70,7 @@ export default function Testimonial1() {
                                 </SwiperSlide>
                                 <SwiperSlide className="testimonial5-author text-center">
                                     <div className="testimonial3-img text-center">
-                                        <img src="/assets/images/sectionimg/testimonial4.png" alt="" className="margin-b24" />
+                                        <img src="/assets/images/sectionimg/testimonial4.webp" alt="" className="margin-b24" />
                                     </div>
                                     <h1 className="font-24 font-lora lineh-24 weight-600 color-29 margin-b">Mr. Scott Wyman</h1>
                                     <p className="font-16 lineh-16 weight-500 color-30 font-ks margin-b24">Mobile Developer</p>
@@ -82,7 +82,7 @@ export default function Testimonial1() {
                                 </SwiperSlide>
                                 <SwiperSlide className="testimonial5-author text-center">
                                     <div className="testimonial3-img text-center">
-                                        <img src="/assets/images/sectionimg/testimonial4.png" alt="" className="margin-b24" />
+                                        <img src="/assets/images/sectionimg/testimonial4.webp" alt="" className="margin-b24" />
                                     </div>
                                     <h1 className="font-24 font-lora lineh-24 weight-600 color-29 margin-b">Mr. Scott Wyman</h1>
                                     <p className="font-16 lineh-16 weight-500 color-30 font-ks margin-b24">Mobile Developer</p>
@@ -94,7 +94,7 @@ export default function Testimonial1() {
                                 </SwiperSlide>
                                 <SwiperSlide className="testimonial5-author text-center">
                                     <div className="testimonial3-img text-center">
-                                        <img src="/assets/images/sectionimg/testimonial4.png" alt="" className="margin-b24" />
+                                        <img src="/assets/images/sectionimg/testimonial4.webp" alt="" className="margin-b24" />
                                     </div>
                                     <h1 className="font-24 font-lora lineh-24 weight-600 color-29 margin-b">Mr. Scott Wyman</h1>
                                     <p className="font-16 lineh-16 weight-500 color-30 font-ks margin-b24">Mobile Developer</p>
@@ -108,12 +108,12 @@ export default function Testimonial1() {
                         </div>
                         <div className="col-lg-5" data-aos="flip-right" data-aos-duration={1000}>
                             <div className="circle-img">
-                                <img src="/assets/images/sectionimg/circleimg.png" alt="" />
+                                <img src="/assets/images/sectionimg/circleimg.webp" alt="" />
                             </div>
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor25" />
+                <img src="/assets/images/elementor/elementor23.webp" alt="" className="elementor25" />
             </div>
         </>
     )

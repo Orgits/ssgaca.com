@@ -22,7 +22,7 @@ const serviceData = {
     slug: "income-tax-litigation",
     category: "Tax & GST Litigation, Advisory and Dispute Resolution",
     categorySlug: "taxation",
-    image: "/assets/images/services/Income tax litigation.png",
+    image: "/assets/images/services/Income tax litigation.webp",
     metaTitle: "Income Tax Litigation Services | CIT(A), ITAT, High Court — SSGA CAs",
     metaDescription: "Expert representation in income tax assessments, appeals, and litigation under the Income-tax Act, 2025 — from notice response to final resolution.",
     h1: "Income Tax Litigation Services",
@@ -51,10 +51,10 @@ const serviceData = {
 }
 
 const breadcrumbs = [
-    { name: 'Home', url: 'https://ssgacas.com' },
-    { name: 'Services', url: 'https://ssgacas.com/services' },
-    { name: 'Tax & GST Litigation, Advisory and Dispute Resolution', url: 'https://ssgacas.com/services/taxation' },
-    { name: 'Income Tax Litigation', url: 'https://ssgacas.com/services/taxation/income-tax-litigation' },
+    { name: 'Home', url: 'https://ssgaca.com' },
+    { name: 'Services', url: 'https://ssgaca.com/services' },
+    { name: 'Tax & GST Litigation, Advisory and Dispute Resolution', url: 'https://ssgaca.com/services/taxation' },
+    { name: 'Income Tax Litigation', url: 'https://ssgaca.com/services/taxation/income-tax-litigation' },
 ]
 
 export const metadata = {
@@ -63,7 +63,7 @@ export const metadata = {
     keywords: ["Income Tax Litigation", "Tax Appeals", "CIT(A)", "ITAT", "Tax Dispute Resolution", "High Court", "Supreme Court", "Income-tax Act, 2025"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/taxation/income-tax-litigation", siteName: "SSGA CAs", title: serviceData.metaTitle, description: serviceData.metaDescription, images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/taxation/income-tax-litigation", siteName: "SSGA CAs", title: serviceData.metaTitle, description: serviceData.metaDescription, images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: serviceData.metaTitle, description: serviceData.metaDescription, images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -75,8 +75,8 @@ export default function IncomeTaxLitigationPage() {
             <WebPageSchema
                 name={`${serviceData.name} | SSGA CAs`}
                 description={serviceData.metaDescription}
-                url="https://ssgacas.com/services/taxation/income-tax-litigation"
-                image="https://ssgacas.com/assets/images/services/Income tax litigation.png"
+                url="https://ssgaca.com/services/taxation/income-tax-litigation"
+                image="https://ssgaca.com/assets/images/services/Income tax litigation.webp"
                 author="SSGA CAs"
             />
             <FAQSchema faqs={faqs} />
@@ -98,7 +98,7 @@ export default function IncomeTaxLitigationPage() {
                         breadcrumbTitle="Income Tax Litigation"
                         mainTitle="Income Tax Litigation"
                         mainDescription="At SSGA CAs, we provide expert representation and advisory services in all matters relating to Income Tax Litigation. Our experienced team assists clients in managing disputes with tax authorities at every stage — from assessment to appellate levels — ensuring compliance, clarity, and effective resolution."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Drafting and filing of appeals before CIT(A), ITAT, High Court, and Supreme Court",
                             "Representation during assessment and reassessment proceedings",

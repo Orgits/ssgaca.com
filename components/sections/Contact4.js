@@ -5,7 +5,7 @@ export default function Contact4() {
         <>
 
             <div className="contact5author5-section-area section-padding5">
-                <img src="/assets/images/elementor/elementor33.png" alt="" className="elementors3" />
+                <img src="/assets/images/elementor/elementor33.webp" alt="" className="elementors3" />
                 <div className="container">
                     <div className="row">
                         <div className="col-lg-6" data-aos="fade-left" data-aos-duration={1200} data-aos-easing="linear">
@@ -67,9 +67,9 @@ export default function Contact4() {
                         </div>
                         <div className="col-lg-6" data-aos="fade-right" data-aos-duration={1200} data-aos-easing="linear">
                             <div className="contact3-image3">
-                                <img src="/assets/images/elementor/elementor34.png" alt="" className="elementors keyframe3" />
+                                <img src="/assets/images/elementor/elementor34.webp" alt="" className="elementors keyframe3" />
                                 <div className="contact1-img">
-                                    <img src="/assets/images/sectionimg/contact1.png" alt="" />
+                                    <img src="/assets/images/sectionimg/contact1.webp" alt="" />
                                 </div>
                             </div>
                         </div>

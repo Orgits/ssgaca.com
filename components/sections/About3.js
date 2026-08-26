@@ -11,11 +11,11 @@ export default function About3() {
                         <div className="col-lg-6" data-aos="zoom-out" data-aos-duration={1000}>
                             <div className="about-author-imges">
                                 <div className="about1-img">
-                                    <img src="/assets/images/sectionimg/about1-img.png" alt="" className="about-img" />
-                                    <img src="/assets/images/elementor/elementor4.png" alt="" className="elementor-4" />
+                                    <img src="/assets/images/sectionimg/about1-img.webp" alt="" className="about-img" />
+                                    <img src="/assets/images/elementor/elementor4.webp" alt="" className="elementor-4" />
                                 </div>
                                 <div className="about2-img" data-aos="fade-up" data-aos-duration={1200}>
-                                    <img src="/assets/images/sectionimg/about2-img.png" alt="" className="about-img2 aniamtion-key-2" />
+                                    <img src="/assets/images/sectionimg/about2-img.webp" alt="" className="about-img2 aniamtion-key-2" />
                                 </div>
                             </div>
                         </div>

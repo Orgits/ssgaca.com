@@ -1272,7 +1272,7 @@ img.imgw-100 {
   object-fit: cover;
 }
 .welcome-header-area{
-  background-image:url(../images/background/homepage1-bacground.png);
+  background-image:url(../images/background/homepage1-bacground.webp);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -1452,7 +1452,7 @@ img.elementor-2 {
 
 /* homepage2-welcome starts */
 .welcome2-section-area{
-  background-image: url(../images/background/homepage2-background.png);
+  background-image: url(../images/background/homepage2-background.webp);
   background-repeat: no-repeat;
   background-size: cover;
   position: relative;
@@ -1628,7 +1628,7 @@ span.trust {
   display: inline-block;
 }
 .welcome4-positionalarea{
-  /* background-image: url(../images/background/welcome4-background.png); */
+  /* background-image: url(../images/background/welcome4-background.webp); */
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -1713,7 +1713,7 @@ img.elementor-22 {
   bottom: 0;
 }
 .welcome5-section-area{
-  background-image: url(../images/background/homepage5bg.png);
+  background-image: url(../images/background/homepage5bg.webp);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -1952,7 +1952,7 @@ img.elementors1 {
   bottom: 0;
 }
 .welcome3-section-area1.headerh5bg{
-  background-image: url(../images/background/homepagesixbg.png);
+  background-image: url(../images/background/homepagesixbg.webp);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -2070,7 +2070,7 @@ a.home5btn7:hover::after {
   background: #35AC39;
 }
 .welcome7-section-area{
-  background-image: url(../images/sectionimg/welcome7bg.png);
+  background-image: url(../images/sectionimg/welcome7bg.webp);
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -2168,7 +2168,7 @@ img.about7images {
   border-radius: 5px;
 }
 .welcome-eightsection-area{
-  background-image: url(../images/sectionimg/header8bg.png);
+  background-image: url(../images/sectionimg/header8bg.webp);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -2477,7 +2477,7 @@ a.consulitingbt7{
   transition: all .4s ease-in-out;
 }
 .welcome9-section-area{
-  background-image: url(../images/background/Header8bg.png);
+  background-image: url(../images/background/Header8bg.webp);
   position: relative;
   background-repeat: no-repeat;
   background-position: center;
@@ -2701,7 +2701,7 @@ img.header9 {
   padding: 170px 0 110px;
 }
 .welcome10-section-area{
-  background-image: url(../images/sectionimg/header10bg.png);
+  background-image: url(../images/sectionimg/header10bg.webp);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -3049,7 +3049,7 @@ button.selecbtn11:hover{
   top: 103px;
 }
 .welcome12-section-area{
-  background-image: url(../images/background/haeder12.png);
+  background-image: url(../images/background/haeder12.webp);
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -3151,7 +3151,7 @@ img.ball8 {
 }
 .welcome-preview-section-area{
   position: relative;
-  background-image: url(../images/background/previewbg.png);
+  background-image: url(../images/background/previewbg.webp);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -3908,7 +3908,7 @@ transform: translateY(-10px);
   position: absolute;
 }
 .counter6-scetion-area{
-  background-image: url(../images/sectionimg/couterbg2.png);
+  background-image: url(../images/sectionimg/couterbg2.webp);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -4256,7 +4256,7 @@ span.aropaln2 {
 
 /*----=========== SERVICE AREA CSS----============*/
 .service-tax-area{
-  background-image: url(../images/background/ourservice-bacground.png);
+  background-image: url(../images/background/ourservice-bacground.webp);
   background-repeat: no-repeat;
   background-size: cover;
   }
@@ -4340,7 +4340,7 @@ img.elementoe5 {
   right: 0;
 }
 .service-2-section-area{
-  background-image: url(../images/background/service-benefits-bacground.png);
+  background-image: url(../images/background/service-benefits-bacground.webp);
   background-repeat: no-repeat;
   background-size: cover;
 
@@ -4407,7 +4407,7 @@ span.tax-palnning {
   padding: 0 320px;
 }
 .service2-section-areas{
-  background-image: url(../images/background/service2-bacground.png);
+  background-image: url(../images/background/service2-bacground.webp);
   background-size: cover;
   background-repeat: no-repeat;
   position: relative;
@@ -4462,7 +4462,7 @@ a.learn-more span {
   width: 100%;
   left: 0;
   top: 0;
-  background-image: url(../images/sectionimg/servicebg.png);
+  background-image: url(../images/sectionimg/servicebg.webp);
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -4473,7 +4473,7 @@ a.learn-more span {
 .service-after-before:hover::before{
   border-radius: 5px;
   opacity: 0.88;
-  background-image: url(../images/sectionimg/servicebg.png);
+  background-image: url(../images/sectionimg/servicebg.webp);
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -4618,7 +4618,7 @@ img.elementor-18 {
   object-fit: cover;
 }
 .service-3-section-area{
-  background-image: url(../images/background/practice4-background.png);
+  background-image: url(../images/background/practice4-background.webp);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -6643,7 +6643,7 @@ img.elementor-3 {
   position: relative;
 }
 .counter8-section-area{
-  background-image: url(../images/sectionimg/counterbg8.png);
+  background-image: url(../images/sectionimg/counterbg8.webp);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -7560,7 +7560,7 @@ transition: all .4s ease-in-out;
 
 /*----=========== TESTIMONIAL AREA CSS----============*/
 .testimonial-section-area{
-  background-image: url(../images/background/ourservice-bacground.png);
+  background-image: url(../images/background/ourservice-bacground.webp);
   background-repeat: no-repeat;
   background-size: cover;
   position: relative;
@@ -7624,7 +7624,7 @@ transition: all .4s ease-in-out;
 
 /* homepage-2 testimonial */
 .testimonial2-scetion-area{
-  background-image: url(../images/background/casestudy-bacground.png);
+  background-image: url(../images/background/casestudy-bacground.webp);
   background-repeat: no-repeat;
   background-size: cover;
   position: relative;
@@ -7688,7 +7688,7 @@ transition: all .4s ease-in-out;
 /* homepage-2 testimonial */
 
 .testimonial4-scetion-area{
-  background-image: url(../images/background/testimonial4.png);
+  background-image: url(../images/background/testimonial4.webp);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -9286,7 +9286,7 @@ img.elementors15 {
   padding: 0 364px;
 }
 .contact1-section-area{
-  background-image: url(../images/background/service-benefits-bacground.png);
+  background-image: url(../images/background/service-benefits-bacground.webp);
   background-repeat: no-repeat;
   background-size: cover;
   position: relative;
@@ -9419,7 +9419,7 @@ button.theme-get-tex:hover::after {
 
 /* homepage2 contact */
 .contact2-section-area{
-  background-image: url(../images/background/service2-bacground.png);
+  background-image: url(../images/background/service2-bacground.webp);
   background-repeat: no-repeat;
   background-size: cover;
   position: relative;
@@ -9555,7 +9555,7 @@ a.contact3.contactboredrbtn {
   line-height: 16px;
 }
 .contcat5-section-area{
-  background-image: url(../images/background/practice4-background.png);
+  background-image: url(../images/background/practice4-background.webp);
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -10566,7 +10566,7 @@ img.elementors67 {
 
 /*----=========== CASE STUDY AREA CSS----============*/
 .case-study-scetion-area{
-  background-image: url(../images/background/casestudy-bacground.png);
+  background-image: url(../images/background/casestudy-bacground.webp);
   background-repeat: no-repeat;
   background-size: cover;
   position: relative;
@@ -11142,7 +11142,7 @@ a.contact4:hover {
   transition: all .4s ease-in-out;
 }
 .cta4-section-area{
-  background-image:url(../images/sectionimg/cta-backgruoud.png);
+  background-image:url(../images/sectionimg/cta-backgruoud.webp);
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -11207,7 +11207,7 @@ img.elementors73 {
 }
 .cta5-section5-area{
   position: relative;
-  background-image: url(../images/background/cta5bg.png);
+  background-image: url(../images/background/cta5bg.webp);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -11236,7 +11236,7 @@ a.theme6-btn6.backgrnd62{
   background-position:center;
   background-repeat: no-repeat;
   background-size: cover;
-  background-image: url(../images/sectionimg/ctabg3.png);
+  background-image: url(../images/sectionimg/ctabg3.webp);
   z-index: 1;
 }
 .cta6-section-area::after{
@@ -11347,7 +11347,7 @@ a.contactbtn8:hover {
 }
 .cta8-section-area{
   position: relative;
-  background-image: url(../images/sectionimg/cta8bg.png);
+  background-image: url(../images/sectionimg/cta8bg.webp);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -11432,7 +11432,7 @@ a.contactcta10 {
   justify-content: end;
 }
 .cta10-section-area{
-  background-image: url(../images/sectionimg/cta8bg.png);
+  background-image: url(../images/sectionimg/cta8bg.webp);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -11988,7 +11988,7 @@ img.elementors81 {
 
 /* homepage2 footer */
 .footer2-section-area{
-  background-image: url(../images/background/footerbg.png);
+  background-image: url(../images/background/footerbg.webp);
   background-repeat: no-repeat;
   background-size: cover;
 }
@@ -12254,7 +12254,7 @@ img.heightwidth {
 }
 .footer5-section5-area5{
   position: relative ;
-  background-image: url(../images/background/homepage5bg.png);
+  background-image: url(../images/background/homepage5bg.webp);
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -12483,7 +12483,7 @@ img.elementors79 {
   border: 1px solid #394849;
 }
 .preview-footer-area{
-  background-image: url(../images/background/previewfooterbg.png);
+  background-image: url(../images/background/previewfooterbg.webp);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;

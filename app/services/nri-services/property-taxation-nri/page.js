@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["NRI Property Tax", "Rental Income", "Capital Gains", "Section 54", "Section 54EC", "Repatriation", "Form 15CA", "Form 15CB"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/nri-services/property-taxation-nri", siteName: "SSGA CAs", title: "Property Taxation for NRIs | SSGA CAs", description: "Complete property taxation services for NRIs with compliance and tax efficiency.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/nri-services/property-taxation-nri", siteName: "SSGA CAs", title: "Property Taxation for NRIs | SSGA CAs", description: "Complete property taxation services for NRIs with compliance and tax efficiency.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Property Taxation for NRIs | SSGA CAs", description: "Complete property taxation services for NRIs with compliance and tax efficiency.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -18,12 +18,12 @@ const siblingServices = [
 ]
 
 const relatedCategories = [
-    { name: "International Taxation", href: "/services/international-taxation", image: "/assets/images/sectionimg/servicev1img1.png" },
-    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img2.png" },
-    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img3.png" },
-    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img4.png" },
-    { name: "Audit & Assurance", href: "/services/audit-assurance", image: "/assets/images/sectionimg/servicev1img1.png" },
-    { name: "Accounting & Finance", href: "/services/accounting-finance", image: "/assets/images/sectionimg/servicev1img2.png" },
+    { name: "International Taxation", href: "/services/international-taxation", image: "/assets/images/sectionimg/servicev1img1.webp" },
+    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img2.webp" },
+    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img3.webp" },
+    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img4.webp" },
+    { name: "Audit & Assurance", href: "/services/audit-assurance", image: "/assets/images/sectionimg/servicev1img1.webp" },
+    { name: "Accounting & Finance", href: "/services/accounting-finance", image: "/assets/images/sectionimg/servicev1img2.webp" },
 ]
 
 const faqs = [
@@ -58,7 +58,7 @@ export default function PropertyTaxationNRIPage() {
                         breadcrumbTitle="Property Taxation for NRIs"
                         mainTitle="Property Taxation for NRIs"
                         mainDescription="Owning property in India is one of the most common forms of investment by NRIs. However, taxation on property income, sale, and repatriation of funds involves complex rules under the Income Tax Act and FEMA regulations. We provide complete property taxation services for NRIs to ensure compliance while optimizing tax efficiency."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Computation of rental income and tax filing",
                             "Guidance on capital gains tax and reinvestment planning (Section 54/54EC/54F)",

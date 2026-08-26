@@ -90,7 +90,7 @@ export default function Testimonial8() {
                                         <div className="border7" />
                                         <div className="testimonialmans">
                                             <div className="img-textimonial">
-                                                <img src="/assets/images/sectionimg/testimonial7-1img.png" alt="" />
+                                                <img src="/assets/images/sectionimg/testimonial7-1img.webp" alt="" />
                                             </div>
                                             <div className="img-testimonial">
                                                 <Link href="#" className="font-18 lineh-18 weight-600 color-h7 font-ks margin-b11 d-inline-block">Alesha
@@ -119,7 +119,7 @@ export default function Testimonial8() {
                                         <div className="border7" />
                                         <div className="testimonialmans">
                                             <div className="img-textimonial">
-                                                <img src="/assets/images/sectionimg/testimonial2.png" alt="" />
+                                                <img src="/assets/images/sectionimg/testimonial2.webp" alt="" />
                                             </div>
                                             <div className="img-testimonial">
                                                 <Link href="#" className="font-18 lineh-18 weight-600 color-h7 font-ks margin-b11 d-inline-block">Robert
@@ -148,7 +148,7 @@ export default function Testimonial8() {
                                         <div className="border7" />
                                         <div className="testimonialmans">
                                             <div className="img-textimonial">
-                                                <img src="/assets/images/sectionimg/testimonial7-1img.png" alt="" />
+                                                <img src="/assets/images/sectionimg/testimonial7-1img.webp" alt="" />
                                             </div>
                                             <div className="img-testimonial">
                                                 <Link href="#" className="font-18 lineh-18 weight-600 color-h7 font-ks margin-b11 d-inline-block">Alesha
@@ -177,7 +177,7 @@ export default function Testimonial8() {
                                         <div className="border7" />
                                         <div className="testimonialmans">
                                             <div className="img-textimonial">
-                                                <img src="/assets/images/sectionimg/testimonial7-2img.png" alt="" />
+                                                <img src="/assets/images/sectionimg/testimonial7-2img.webp" alt="" />
                                             </div>
                                             <div className="img-testimonial">
                                                 <Link href="#" className="font-18 lineh-18 weight-600 color-h7 font-ks margin-b11 d-inline-block">Robert
@@ -206,7 +206,7 @@ export default function Testimonial8() {
                                         <div className="border7" />
                                         <div className="testimonialmans">
                                             <div className="img-textimonial">
-                                                <img src="/assets/images/sectionimg/testimonial7-1img.png" alt="" />
+                                                <img src="/assets/images/sectionimg/testimonial7-1img.webp" alt="" />
                                             </div>
                                             <div className="img-testimonial">
                                                 <Link href="#" className="font-18 lineh-18 weight-600 color-h7 font-ks margin-b11 d-inline-block">Alesha
@@ -235,7 +235,7 @@ export default function Testimonial8() {
                                         <div className="border7" />
                                         <div className="testimonialmans">
                                             <div className="img-textimonial">
-                                                <img src="/assets/images/sectionimg/testimonial7-2img.png" alt="" />
+                                                <img src="/assets/images/sectionimg/testimonial7-2img.webp" alt="" />
                                             </div>
                                             <div className="img-testimonial">
                                                 <Link href="#" className="font-18 lineh-18 weight-600 color-h7 font-ks margin-b11 d-inline-block">Robert
@@ -264,7 +264,7 @@ export default function Testimonial8() {
                                         <div className="border7" />
                                         <div className="testimonialmans">
                                             <div className="img-textimonial">
-                                                <img src="/assets/images/sectionimg/testimonial7-1img.png" alt="" />
+                                                <img src="/assets/images/sectionimg/testimonial7-1img.webp" alt="" />
                                             </div>
                                             <div className="img-testimonial">
                                                 <Link href="#" className="font-18 lineh-18 weight-600 color-h7 font-ks margin-b11 d-inline-block">Alesha
@@ -293,7 +293,7 @@ export default function Testimonial8() {
                                         <div className="border7" />
                                         <div className="testimonialmans">
                                             <div className="img-textimonial">
-                                                <img src="/assets/images/sectionimg/testimonial7-1img.png" alt="" />
+                                                <img src="/assets/images/sectionimg/testimonial7-1img.webp" alt="" />
                                             </div>
                                             <div className="img-testimonial">
                                                 <Link href="#" className="font-18 lineh-18 weight-600 color-h7 font-ks margin-b11 d-inline-block">Robert
@@ -322,7 +322,7 @@ export default function Testimonial8() {
                                         <div className="border7" />
                                         <div className="testimonialmans">
                                             <div className="img-textimonial">
-                                                <img src="/assets/images/sectionimg/testimonial7-1img.png" alt="" />
+                                                <img src="/assets/images/sectionimg/testimonial7-1img.webp" alt="" />
                                             </div>
                                             <div className="img-testimonial">
                                                 <Link href="#" className="font-18 lineh-18 weight-600 color-h7 font-ks margin-b11 d-inline-block">Alesha

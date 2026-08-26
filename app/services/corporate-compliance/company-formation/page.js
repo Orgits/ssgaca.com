@@ -22,7 +22,7 @@ const serviceData = {
     slug: "company-formation",
     category: "Corporate & Secretarial Services",
     categorySlug: "corporate-compliance",
-    image: "/assets/images/services/Company Formation.png",
+    image: "/assets/images/services/Company Formation.webp",
     metaTitle: "Company Incorporation Services India | Pvt Ltd, OPC, Section 8 — SSGA CAs",
     metaDescription: "End-to-end company formation — structure advisory, MCA incorporation, MOA/AOA drafting, and PAN/TAN/GST registration from SSGA CAs.",
     h1: "Company Formation Services",
@@ -52,10 +52,10 @@ const serviceData = {
 }
 
 const breadcrumbs = [
-    { name: 'Home', url: 'https://ssgacas.com' },
-    { name: 'Services', url: 'https://ssgacas.com/services' },
-    { name: 'Corporate & Secretarial Services', url: 'https://ssgacas.com/services/corporate-compliance' },
-    { name: 'Company Formation', url: 'https://ssgacas.com/services/corporate-compliance/company-formation' },
+    { name: 'Home', url: 'https://ssgaca.com' },
+    { name: 'Services', url: 'https://ssgaca.com/services' },
+    { name: 'Corporate & Secretarial Services', url: 'https://ssgaca.com/services/corporate-compliance' },
+    { name: 'Company Formation', url: 'https://ssgaca.com/services/corporate-compliance/company-formation' },
 ]
 
 export const metadata = {
@@ -64,7 +64,7 @@ export const metadata = {
     keywords: ["Company Formation", "Company Incorporation", "Private Limited Company", "OPC", "Section 8 Company", "MCA Registration"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/corporate-compliance/company-formation", siteName: "SSGA CAs", title: serviceData.metaTitle, description: serviceData.metaDescription, images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/corporate-compliance/company-formation", siteName: "SSGA CAs", title: serviceData.metaTitle, description: serviceData.metaDescription, images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: serviceData.metaTitle, description: serviceData.metaDescription, images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -76,8 +76,8 @@ export default function CompanyFormationPage() {
             <WebPageSchema
                 name={`${serviceData.name} | SSGA CAs`}
                 description={serviceData.metaDescription}
-                url="https://ssgacas.com/services/corporate-compliance/company-formation"
-                image="https://ssgacas.com/assets/images/services/Company Formation.png"
+                url="https://ssgaca.com/services/corporate-compliance/company-formation"
+                image="https://ssgaca.com/assets/images/services/Company Formation.webp"
                 author="SSGA CAs"
             />
             <FAQSchema faqs={faqs} />
@@ -99,7 +99,7 @@ export default function CompanyFormationPage() {
                         breadcrumbTitle="Company Formation"
                         mainTitle="Company Formation"
                         mainDescription="We offer end-to-end assistance in Company Formation to help entrepreneurs and businesses establish a strong legal foundation in India. We simplify the incorporation process, ensuring compliance with the Companies Act, 2013, and all related regulatory requirements."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Advisory on choosing the right business structure (Private Limited, Public Limited, Section 8, or One Person Company)",
                             "Name approval and incorporation with the Ministry of Corporate Affairs (MCA)",

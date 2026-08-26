@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["Virtual CFO", "Fractional CFO", "Financial Planning", "Cash Flow Management", "Investor Relations", "Fundraising Support", "Management Reporting"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/accounting-finance/virtual-cfo", siteName: "SSGA CAs", title: "Virtual CFO Services | SSGA CAs", description: "Strategic financial leadership without the cost of a full-time CFO.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/accounting-finance/virtual-cfo", siteName: "SSGA CAs", title: "Virtual CFO Services | SSGA CAs", description: "Strategic financial leadership without the cost of a full-time CFO.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Virtual CFO Services | SSGA CAs", description: "Strategic financial leadership without the cost of a full-time CFO.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -18,12 +18,12 @@ const siblingServices = [
 ]
 
 const relatedCategories = [
-    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img1.png" },
-    { name: "Audit & Assurance", href: "/services/audit-assurance", image: "/assets/images/sectionimg/servicev1img2.png" },
-    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img3.png" },
-    { name: "International Taxation", href: "/services/international-taxation", image: "/assets/images/sectionimg/servicev1img4.png" },
-    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img1.png" },
-    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.png" },
+    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img1.webp" },
+    { name: "Audit & Assurance", href: "/services/audit-assurance", image: "/assets/images/sectionimg/servicev1img2.webp" },
+    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img3.webp" },
+    { name: "International Taxation", href: "/services/international-taxation", image: "/assets/images/sectionimg/servicev1img4.webp" },
+    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img1.webp" },
+    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.webp" },
 ]
 
 const faqs = [
@@ -58,7 +58,7 @@ export default function VirtualCFOPage() {
                         breadcrumbTitle="Virtual CFO Services"
                         mainTitle="Virtual CFO Services"
                         mainDescription="In today's competitive business environment, financial expertise is crucial for growth — but not every organization can afford a full-time CFO. We offer Virtual CFO Services that bring you the strategic insights of an experienced CFO without the cost of hiring in-house. We act as your trusted financial partner, helping you manage, monitor, and grow your business with confidence."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Financial Planning & Budgeting – Strategic planning to optimize resources and achieve growth targets",
                             "Cash Flow & Working Capital Management – Ensuring liquidity and efficiency",

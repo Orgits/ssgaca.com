@@ -10,8 +10,8 @@ export default function About9() {
                     <div className="row align-items-center">
                         <div className="col-lg-6">
                             <div className="about-imagesrea" data-aos="zoom-out" data-aos-duration={1200}>
-                                <img src="/assets/images/sectionimg/welcome9about.png" alt="" />
-                                <img src="/assets/images/elementor/Transparency1.png" alt="" className="trandparency aniamtion-key-1" />
+                                <img src="/assets/images/sectionimg/welcome9about.webp" alt="" />
+                                <img src="/assets/images/elementor/Transparency1.webp" alt="" className="trandparency aniamtion-key-1" />
                             </div>
                         </div>
                         <div className="col-lg-6">
@@ -25,7 +25,7 @@ export default function About9() {
                                 <div className="progress-resonsive margin-t32">
                                     <div className="group-progress">
                                         <div className="group-icons">
-                                            <img src="/assets/images/icons/groupexport.png" alt="" />
+                                            <img src="/assets/images/icons/groupexport.webp" alt="" />
                                         </div>
                                         <div className="bar" data-aos="fade-left" data-aos-duration={1400}>
                                             <div className="info">
@@ -40,7 +40,7 @@ export default function About9() {
                                     </div>
                                     <div className="group-progress" data-aos="fade-left" data-aos-duration={1400}>
                                         <div className="group-icons">
-                                            <img src="/assets/images/icons/groupexport.png" alt="" />
+                                            <img src="/assets/images/icons/groupexport.webp" alt="" />
                                         </div>
                                         <div className="bar margin-t32">
                                             <div className="info">
@@ -55,7 +55,7 @@ export default function About9() {
                                     </div>
                                     <div className="group-progress" data-aos="fade-left" data-aos-duration={1400}>
                                         <div className="group-icons">
-                                            <img src="/assets/images/icons/groupexport.png" alt="" />
+                                            <img src="/assets/images/icons/groupexport.webp" alt="" />
                                         </div>
                                         <div className="bar margin-t32">
                                             <div className="info">

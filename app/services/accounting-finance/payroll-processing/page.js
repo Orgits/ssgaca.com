@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["Payroll Processing", "Payroll Outsourcing", "Salary Computation", "PF Compliance", "ESI Compliance", "TDS on Salary", "Full & Final Settlement"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/accounting-finance/payroll-processing", siteName: "SSGA CAs", title: "Payroll Processing Services | SSGA CAs", description: "End-to-end payroll solutions ensuring compliance, accuracy, and employee satisfaction.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/accounting-finance/payroll-processing", siteName: "SSGA CAs", title: "Payroll Processing Services | SSGA CAs", description: "End-to-end payroll solutions ensuring compliance, accuracy, and employee satisfaction.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Payroll Processing Services | SSGA CAs", description: "End-to-end payroll solutions ensuring compliance, accuracy, and employee satisfaction.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -18,12 +18,12 @@ const siblingServices = [
 ]
 
 const relatedCategories = [
-    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img1.png" },
-    { name: "Audit & Assurance", href: "/services/audit-assurance", image: "/assets/images/sectionimg/servicev1img2.png" },
-    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img3.png" },
-    { name: "International Taxation", href: "/services/international-taxation", image: "/assets/images/sectionimg/servicev1img4.png" },
-    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img1.png" },
-    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.png" },
+    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img1.webp" },
+    { name: "Audit & Assurance", href: "/services/audit-assurance", image: "/assets/images/sectionimg/servicev1img2.webp" },
+    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img3.webp" },
+    { name: "International Taxation", href: "/services/international-taxation", image: "/assets/images/sectionimg/servicev1img4.webp" },
+    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img1.webp" },
+    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.webp" },
 ]
 
 const faqs = [
@@ -58,7 +58,7 @@ export default function PayrollProcessingPage() {
                         breadcrumbTitle="Payroll Processing"
                         mainTitle="Payroll Processing"
                         mainDescription="Managing payroll is more than just calculating salaries — it involves compliance, accuracy, and employee satisfaction. We offer comprehensive payroll processing solutions that ensure your employees are paid on time, statutory deductions are managed correctly, and compliance is never compromised."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Salary Structuring & Computation – Gross pay, allowances, deductions, and net pay calculation",
                             "Statutory Compliance – PF, ESI, PT, TDS, and Labour Welfare Fund deductions and filings",

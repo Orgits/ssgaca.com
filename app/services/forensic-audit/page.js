@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["Forensic Audit", "Fraud Investigation", "Financial Forensics", "Litigation Support", "Fraud Detection"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/forensic-audit", siteName: "SSGA CAs", title: "Forensic Audit Services | SSGA CAs", description: "Specialized forensic audit services to detect fraud and investigate financial irregularities.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/forensic-audit", siteName: "SSGA CAs", title: "Forensic Audit Services | SSGA CAs", description: "Specialized forensic audit services to detect fraud and investigate financial irregularities.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Forensic Audit Services | SSGA CAs", description: "Specialized forensic audit services to detect fraud and investigate financial irregularities.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -47,7 +47,7 @@ export default function ForensicAuditPage() {
                         breadcrumbTitle="Forensic Audit"
                         mainTitle="Forensic Audit"
                         mainDescription="At SSGA CAs, we provide specialized Forensic Audit services to help organizations detect fraud, investigate financial irregularities, and prevent future risks. Our forensic experts combine accounting, auditing, and investigative skills to uncover the truth behind complex financial transactions."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Investigation of suspected fraud, misappropriation, or financial misconduct",
                             "Analysis of accounting records, electronic data, and supporting documents",

@@ -11,7 +11,7 @@ export default function Footer7() {
                                 <div className="row">
                                     <div className="col-lg-3">
                                         <div className="contact5-logo5-text">
-                                            <img src="/assets/images/logo/logo10.png" alt="" />
+                                            <img src="/assets/images/logo/logo10.webp" alt="" />
                                             <p className="font-ks font-16 weight-500 lineh-26 color32 margin-t margin-b24">Include
                                                 any additional information that may be relevant or helpful for visitors, such as
                                                 FAQs, pricing options, or service packages. Provide contact details.</p>
@@ -54,7 +54,7 @@ export default function Footer7() {
                                                 <Link href="/mailto:info@ssgaca.com" className="font-16 lineh-24 color32 weight-400 font-ks">info@ssgaca.com</Link>
                                             </div>
                                             <span className="location-fooetr ">
-                                                <img src="/assets/images/icons/location2.png" alt="" className="heightwidth" />
+                                                <img src="/assets/images/icons/location2.webp" alt="" className="heightwidth" />
                                                 <Link href="#" className="font-16 font-ks lineh-26 weight-500 color32 margin-t">8708
                                                     Technology Forest <br /> Pl Suite 125 -G, The <br /> Woodlands, TX 77381</Link>
                                             </span>
@@ -89,7 +89,7 @@ export default function Footer7() {
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor74.png" alt="" className="elementorimg74" />
+                <img src="/assets/images/elementor/elementor74.webp" alt="" className="elementorimg74" />
             </div>
 
         </>

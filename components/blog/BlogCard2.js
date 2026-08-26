@@ -10,7 +10,7 @@ export default function BlogCard2({ item }) {
                     </div>
                     <div className="blog1-padding">
                         <div className="blog1-text">
-                            <img src="/assets/images/icons/vector1.png" alt="" />
+                            <img src="/assets/images/icons/vector1.webp" alt="" />
                             <Link href="/blogright" className="color-29">
                                 <p className="font-ks font-16 weight-600 color-29 lineh-26">02 Nov 2023</p>
                             </Link>

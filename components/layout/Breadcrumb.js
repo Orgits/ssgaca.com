@@ -5,14 +5,14 @@ import { BreadcrumbSchema } from "@/components/seo/StructuredData"
 
 export default function Breadcrumb({ breadcrumbTitle, breadcrumbs = [], categorySlug = '' }) {
     const defaultBreadcrumbs = [
-        { name: 'Home', url: 'https://ssgacas.com' },
-        { name: 'Services', url: 'https://ssgacas.com/services' },
+        { name: 'Home', url: 'https://ssgaca.com' },
+        { name: 'Services', url: 'https://ssgaca.com/services' },
     ]
 
     const allBreadcrumbs = breadcrumbs.length > 0
         ? breadcrumbs
         : breadcrumbTitle
-            ? [...defaultBreadcrumbs, { name: breadcrumbTitle, url: `https://ssgacas.com/services/${categorySlug}/${breadcrumbTitle.toLowerCase().replace(/\s+/g, '-')}` }]
+            ? [...defaultBreadcrumbs, { name: breadcrumbTitle, url: `https://ssgaca.com/services/${categorySlug}/${breadcrumbTitle.toLowerCase().replace(/\s+/g, '-')}` }]
             : defaultBreadcrumbs
 
     return (

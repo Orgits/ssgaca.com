@@ -17,12 +17,12 @@ export default function About11() {
                                             <div className="row">
                                                 <div className="col-lg-12 col-md-6">
                                                     <div className="images-firsts" data-aos="fade-down" data-aos-duration={1000}>
-                                                        <img src="/assets/images/sectionimg/about11-img1.png" alt="" />
+                                                        <img src="/assets/images/sectionimg/about11-img1.webp" alt="" />
                                                     </div>
                                                 </div>
                                                 <div className="col-lg-12 col-md-6">
                                                     <div className="images-firsts m-0" data-aos="fade-up" data-aos-duration={1200}>
-                                                        <img src="/assets/images/sectionimg/about11-img2.png" alt="" />
+                                                        <img src="/assets/images/sectionimg/about11-img2.webp" alt="" />
                                                     </div>
                                                 </div>
                                             </div>
@@ -30,7 +30,7 @@ export default function About11() {
                                     </div>
                                     <div className="col-lg-6">
                                         <div className="images-second" data-aos="zoom-out" data-aos-duration={1400}>
-                                            <img src="/assets/images/sectionimg/about11-img3.png" alt="" />
+                                            <img src="/assets/images/sectionimg/about11-img3.webp" alt="" />
                                         </div>
                                     </div>
                                 </div>

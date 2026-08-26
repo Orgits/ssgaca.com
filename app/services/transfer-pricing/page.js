@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["Transfer Pricing", "Arm's Length Pricing", "Transfer Pricing Documentation", "Benchmarking", "Safe Harbor", "Tax Authorities"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/transfer-pricing", siteName: "SSGA CAs", title: "Transfer Pricing Services | SSGA CAs", description: "Comprehensive Transfer Pricing services for compliance and tax efficiency.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/transfer-pricing", siteName: "SSGA CAs", title: "Transfer Pricing Services | SSGA CAs", description: "Comprehensive Transfer Pricing services for compliance and tax efficiency.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Transfer Pricing Services | SSGA CAs", description: "Comprehensive Transfer Pricing services for compliance and tax efficiency.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -44,7 +44,7 @@ export default function TransferPricingPage() {
                         breadcrumbTitle="Transfer Pricing"
                         mainTitle="Transfer Pricing"
                         mainDescription="At SSGA CAs, we provide comprehensive Transfer Pricing services to ensure compliance with international and domestic regulations while optimizing tax efficiency. Our team helps businesses structure cross-border transactions and documentation in line with arm's length principles."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Determination of arm's length pricing for related-party transactions",
                             "Preparation and maintenance of transfer pricing documentation",

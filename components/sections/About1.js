@@ -11,8 +11,8 @@ export default function About1() {
                     <div className="row align-items-center">
                         <div className="col-lg-6" data-aos="fade-right" data-aos-duration={1000}>
                             <div className="about3-images1">
-                                <img src="/assets/images/sectionimg/about3-img1.png" alt="" data-aos="zoom-out" data-aos-duration={1200} />
-                                <img src="/assets/images/elementor/elementor17.png" alt="" className="elementor-9 keyframe3" />
+                                <img src="/assets/images/sectionimg/about3-img1.webp" alt="" data-aos="zoom-out" data-aos-duration={1200} />
+                                <img src="/assets/images/elementor/elementor17.webp" alt="" className="elementor-9 keyframe3" />
                             </div>
                         </div>
                         <div className="col-lg-6" data-aos="fade-left" data-aos-duration={800}>

@@ -21,17 +21,17 @@ export default function Welcome2() {
                             <div className="welcome2-images-area">
                                 <div className="welcome-imgs-area">
                                     <div className="main-img">
-                                        <img src="/assets/images/sectionimg/welcome-img-2.png" alt="SSGA CAs - Expert Chartered Accountants" className="main-imgs" />
-                                        <img src="/assets/images/sectionimg/ecommers-img.png" alt="" className="ecommer aniamtion-key-2" data-aos="fade-left" data-aos-duration={1400} />
+                                        <img src="/assets/images/sectionimg/welcome-img-2.webp" alt="SSGA CAs - Expert Chartered Accountants" className="main-imgs" />
+                                        <img src="/assets/images/sectionimg/ecommers-img.webp" alt="" className="ecommer aniamtion-key-2" data-aos="fade-left" data-aos-duration={1400} />
                                     </div>
-                                    <img src="/assets/images/elementor/elementor7.png" alt="" className="elementor-8 aniamtion-key-1" />
-                                    <img src="/assets/images/elementor/elementor8.png" alt="" className="elementor9 aniamtion-key-2" />
+                                    <img src="/assets/images/elementor/elementor7.webp" alt="" className="elementor-8 aniamtion-key-1" />
+                                    <img src="/assets/images/elementor/elementor8.webp" alt="" className="elementor9 aniamtion-key-2" />
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor6.png" alt="" className="elementor-6" />
+                <img src="/assets/images/elementor/elementor6.webp" alt="" className="elementor-6" />
             </div>
         </>
     )

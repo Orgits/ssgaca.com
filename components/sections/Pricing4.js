@@ -11,7 +11,7 @@ export default function Pricing4() {
         <>
 
             <div className="pricing8-section-area section-padding8">
-                <img src="/assets/images/elementor/elementor52.png" alt="" className="elmenotrs12" />
+                <img src="/assets/images/elementor/elementor52.webp" alt="" className="elmenotrs12" />
                 <div className="container">
                     <div className="row">
                         <div className="col-lg-7 m-auto">
@@ -313,7 +313,7 @@ export default function Pricing4() {
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor53.png" alt="" className="elemneotrs13" />
+                <img src="/assets/images/elementor/elementor53.webp" alt="" className="elemneotrs13" />
             </div>
         </>
     )

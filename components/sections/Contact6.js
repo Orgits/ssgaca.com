@@ -93,7 +93,7 @@ export default function Contact6() {
                                         <div className="contact-padding margin-t" data-aos="fade-right" data-aos-duration={1200}>
                                             <div className="contact2-auhtor-section1">
                                                 <div className="clock-area">
-                                                    <img src="/assets/images/icons/phone11.png" alt="" className="ts" />
+                                                    <img src="/assets/images/icons/phone11.webp" alt="" className="ts" />
                                                 </div>
                                                 <div className="contact-location">
                                                     <h1 className="font-20 font-lora lineh-24 color-h7 weight-600 margin-b ts">Call

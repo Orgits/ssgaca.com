@@ -17,12 +17,12 @@ export default function Blog2() {
                         <div className="col-lg-6" data-aos="zoom-out" data-aos-duration={1000}>
                             <div className="blog2-author-area">
                                 <div className="blog2-images">
-                                    <img src="/assets/images/sectionimg/blog2-img.png" alt="Tax Updates" />
+                                    <img src="/assets/images/sectionimg/blog2-img.webp" alt="Tax Updates" />
                                 </div>
                                 <div className="blog-auhtor2-text blog2-author-poition " data-aos="zoom-out" data-aos-duration={1400}>
                                     <div className="blog2-ahtuor2 blog-2ahthor">
                                         <div className="blog-date-list margin-b">
-                                            <img src="/assets/images/icons/daterange1.png" alt="" />
+                                            <img src="/assets/images/icons/daterange1.webp" alt="" />
                                             <Link href="#" className="font-16 lineh-16 font-outfit weight-500 color ts">[SSGA TO PROVIDE DATE]</Link>
                                         </div>
                                         <Link href="/insights/budget-2024-key-highlights" className="ts">
@@ -38,7 +38,7 @@ export default function Blog2() {
                             <div className="blog-auhtor2-text margin-b30" data-aos="zoom-in" data-aos-duration={1200}>
                                 <div className="blog2-ahtuor2">
                                     <div className="blog-date-list margin-b">
-                                        <img src="/assets/images/icons/daterane.png" alt="" className="ts" />
+                                        <img src="/assets/images/icons/daterane.webp" alt="" className="ts" />
                                         <Link href="#" className="font-16 lineh-16 font-outfit weight-500 color-17 ts">[SSGA TO PROVIDE DATE]</Link>
                                     </div>
                                     <Link href="/insights/transfer-pricing-documentation">
@@ -51,7 +51,7 @@ export default function Blog2() {
                             <div className="blog-auhtor2-text " data-aos="zoom-in" data-aos-duration={1400}>
                                 <div className="blog2-ahtuor2">
                                     <div className="blog-date-list margin-b">
-                                        <img src="/assets/images/icons/daterane.png" alt="" className="ts" />
+                                        <img src="/assets/images/icons/daterane.webp" alt="" className="ts" />
                                         <Link href="#" className="font-16 lineh-16 font-outfit weight-500 color-17 ts">[SSGA TO PROVIDE DATE]</Link>
                                     </div>
                                     <Link href="/insights/gst-amnesty-scheme">

@@ -84,7 +84,7 @@ export default function Footer2() {
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor14.png" alt="" className="elementor-14" />
+                <img src="/assets/images/elementor/elementor14.webp" alt="" className="elementor-14" />
             </div>
 
         </>

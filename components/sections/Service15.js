@@ -20,7 +20,7 @@ export default function Service15() {
                         <div className="col-lg-4 col-md-6" data-aos="fade-right" data-aos-duration={1000} data-aos-easing="linear">
                             <div className="service11-boxarea text-center">
                                 <div className="service11-img">
-                                    <img src="/assets/images/sectionimg/service11-img1.png" alt="" />
+                                    <img src="/assets/images/sectionimg/service11-img1.webp" alt="" />
                                 </div>
                                 <div className="service11-boxtext text-center">
                                     <Link href="/servicemiddle" className="font-outfit font-20 lineh-30 weight-600 colorhp11 d-inline-block margin-b ts">Visa
@@ -39,7 +39,7 @@ export default function Service15() {
                         <div className="col-lg-4 col-md-6" data-aos="fade-right" data-aos-duration={800} data-aos-easing="linear">
                             <div className="service11-boxarea text-center">
                                 <div className="service11-img">
-                                    <img src="/assets/images/sectionimg/service11-img2.png" alt="" />
+                                    <img src="/assets/images/sectionimg/service11-img2.webp" alt="" />
                                 </div>
                                 <div className="service11-boxtext text-center">
                                     <Link href="/servicemiddle" className="font-outfit font-20 lineh-30 weight-600 colorhp11 d-inline-block margin-b ts">Visa
@@ -58,7 +58,7 @@ export default function Service15() {
                         <div className="col-lg-4 col-md-6" data-aos="fade-right" data-aos-duration={600} data-aos-easing="linear">
                             <div className="service11-boxarea text-center">
                                 <div className="service11-img">
-                                    <img src="/assets/images/sectionimg/service11-img3.png" alt="" />
+                                    <img src="/assets/images/sectionimg/service11-img3.webp" alt="" />
                                 </div>
                                 <div className="service11-boxtext text-center">
                                     <Link href="/servicemiddle" className="font-outfit font-20 lineh-30 weight-600 colorhp11 d-inline-block margin-b ts">Immigration

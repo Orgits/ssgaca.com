@@ -68,7 +68,7 @@ export default function Service18() {
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor77.png" alt="" className="elementors77" />
+                <img src="/assets/images/elementor/elementor77.webp" alt="" className="elementors77" />
             </div>
         </>
     )

@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["Cross-Border Taxation", "International Tax", "FEMA", "RBI", "Foreign Tax Credit", "Treaty Benefits"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/cross-border-taxation", siteName: "SSGA CAs", title: "Cross-Border Taxation Services | SSGA CAs", description: "Expert cross-border tax advisory for global operations.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/cross-border-taxation", siteName: "SSGA CAs", title: "Cross-Border Taxation Services | SSGA CAs", description: "Expert cross-border tax advisory for global operations.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Cross-Border Taxation Services | SSGA CAs", description: "Expert cross-border tax advisory for global operations.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -43,7 +43,7 @@ export default function CrossBorderTaxationPage() {
                         breadcrumbTitle="Cross-Border Taxation"
                         mainTitle="Cross-Border Taxation"
                         mainDescription="At SSGA CAs, we provide expert advisory on Cross-Border Taxation to help businesses and individuals navigate complex international tax rules. Our services ensure compliance while optimizing tax efficiency for global transactions and operations."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Advisory on taxation of foreign income, investments, and remittances",
                             "Guidance on compliance with FEMA, RBI, and Indian tax regulations",

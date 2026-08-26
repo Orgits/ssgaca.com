@@ -4,8 +4,8 @@ import { serviceCategories } from "@/lib/services"
 import { BreadcrumbSchema, WebPageSchema } from "@/components/seo/StructuredData"
 
 const breadcrumbs = [
-    { name: 'Home', url: 'https://ssgacas.com' },
-    { name: 'Services', url: 'https://ssgacas.com/services' },
+    { name: 'Home', url: 'https://ssgaca.com' },
+    { name: 'Services', url: 'https://ssgaca.com/services' },
 ]
 
 export const metadata = {
@@ -17,7 +17,7 @@ export const metadata = {
     openGraph: {
         type: "website",
         locale: "en_IN",
-        url: "https://ssgacas.com/services",
+        url: "https://ssgaca.com/services",
         siteName: "SSGA CAs",
         title: "Services | SSGA CAs - Audit, Tax, Compliance & Advisory",
         description: "Explore SSGA CAs' comprehensive professional services across 5 practice areas.",
@@ -45,13 +45,13 @@ export default function ServicesPage() {
             <WebPageSchema
                 name="Services | SSGA CAs"
                 description="Explore SSGA CAs' comprehensive professional services across 5 practice areas."
-                url="https://ssgacas.com/services"
+                url="https://ssgaca.com/services"
                 image="/assets/images/logo/ssgaca-logo.svg"
             />
             <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Our Services">
                 <div>
                     <div className="case5-section-area section-padding5">
-                        <img src="/assets/images/elementor/elementor29.png" alt="" className="elemen29" />
+                        <img src="/assets/images/elementor/elementor29.webp" alt="" className="elemen29" />
                         <div className="container">
                             <div className="row">
                                 <div className="col-lg-7 m-auto">
@@ -70,22 +70,22 @@ export default function ServicesPage() {
                                             <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b40">{category.description}</p>
                                         </div>
                                     </div>
-                                    <div className="row">
+                                    <div className="row g-4">
                                         {category.services.map((service, index) => (
-                                            <div key={service.slug} className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-duration={600 + index * 100} data-aos-easing="linear">
-                                                <div className="case5-worksarea margin-b30">
-                                                    <div className="workservice5">
-                                                        <Link href={`/services/${service.slug}`}>
-                                                            <img src={service.image} alt={service.name} className="img-fluid w-100" style={{ height: '220px', objectFit: 'cover' }} />
-                                                        </Link>
-                                                    </div>
-                                                    <div className="servicetextimg p-0 margint20">
-                                                        <Link href={`/services/${service.slug}`} className="font-lora font-22 lineh-30 weight-600 color-29 d-inline-block margin-b hovertext">{service.name}</Link>
-                                                        <p className="font-ks font-15 lineh-24 weight-500 color-30 margin-b20" style={{display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical', overflow: 'hidden'}}>{service.description}</p>
-                                                        <div className="learnmore51">
-                                                            <Link href={`/services/${service.slug}`} className="font-ks font-16 lineh-16 weight-700 color-29">View Details <span className="ms-2"><i className="fa-solid fa-arrow-right-long" /></span></Link>
+                                            <div key={service.slug} className="col-lg-4 col-md-6">
+                                                <div className="related-service-card h-100">
+                                                    <Link href={`/services/${category.slug}/${service.slug}`} className="d-block h-100 text-decoration-none">
+                                                        <div className="related-service-image">
+                                                            <img src={service.image} alt={service.name} className="img-fluid w-100" />
                                                         </div>
-                                                    </div>
+                                                        <div className="related-service-content p-4">
+                                                            <h3 className="font-lora font-20 lineh-28 weight-600 color-29 mb-3">{service.name}</h3>
+                                                            <p className="font-ks font-15 lineh-24 weight-500 color-30 mb-3" style={{display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical', overflow: 'hidden'}}>{service.description}</p>
+                                                            <span className="font-ks font-14 lineh-16 weight-600 color-29 d-inline-flex align-items-center">
+                                                                View Details <i className="fa-solid fa-arrow-right ms-2"></i>
+                                                            </span>
+                                                        </div>
+                                                    </Link>
                                                 </div>
                                             </div>
                                         ))}
@@ -100,11 +100,11 @@ export default function ServicesPage() {
                                 </div>
                             </div>
                         </div>
-                        <img src="/assets/images/elementor/elementor30.png" alt="" className="elemen30" />
+                        <img src="/assets/images/elementor/elementor30.webp" alt="" className="elemen30" />
                     </div>
                     {/*===== CTA STARTS=======*/}
                     <div className="cta5-section-area section-padding4">
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
+                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors72" />
                         <div className="container">
                             <div className="row align-items-center">
                                 <div className="col-lg-6">
@@ -128,7 +128,7 @@ export default function ServicesPage() {
                                 </div>
                             </div>
                         </div>
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
+                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors73" />
                     </div>
                 </div>
             </Layout>

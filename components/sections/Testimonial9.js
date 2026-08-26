@@ -85,7 +85,7 @@ export default function Testimonial9() {
                                     <div className="teimonials9-flex9 ts">
                                         <div className="testimonialmans ts">
                                             <div className="img-textimonial">
-                                                <img src="/assets/images/sectionimg/testimonial7-2img.png" alt="" />
+                                                <img src="/assets/images/sectionimg/testimonial7-2img.webp" alt="" />
                                             </div>
                                             <div className="img-testimonial ts">
                                                 <Link href="#" className="font-18 lineh-18 weight-600 color-h7 font-ks margin-b11 d-inline-block ts">Luis
@@ -111,7 +111,7 @@ export default function Testimonial9() {
                                     <div className="teimonials9-flex9">
                                         <div className="testimonialmans">
                                             <div className="img-textimonial">
-                                                <img src="/assets/images/sectionimg/testimonial7-1img.png" alt="" />
+                                                <img src="/assets/images/sectionimg/testimonial7-1img.webp" alt="" />
                                             </div>
                                             <div className="img-testimonial">
                                                 <Link href="#" className="font-18 lineh-18 weight-600 color-h7 font-ks margin-b11 d-inline-block">Phil
@@ -137,7 +137,7 @@ export default function Testimonial9() {
                                     <div className="teimonials9-flex9">
                                         <div className="testimonialmans">
                                             <div className="img-textimonial">
-                                                <img src="/assets/images/sectionimg/testimonial7-2img.png" alt="" />
+                                                <img src="/assets/images/sectionimg/testimonial7-2img.webp" alt="" />
                                             </div>
                                             <div className="img-testimonial">
                                                 <Link href="#" className="font-18 lineh-18 weight-600 color-h7 font-ks margin-b11 d-inline-block">Luis
@@ -163,7 +163,7 @@ export default function Testimonial9() {
                                     <div className="teimonials9-flex9">
                                         <div className="testimonialmans">
                                             <div className="img-textimonial">
-                                                <img src="/assets/images/sectionimg/testimonial7-1img.png" alt="" />
+                                                <img src="/assets/images/sectionimg/testimonial7-1img.webp" alt="" />
                                             </div>
                                             <div className="img-testimonial">
                                                 <Link href="#" className="font-18 lineh-18 weight-600 color-h7 font-ks margin-b11 d-inline-block">Phil
@@ -189,7 +189,7 @@ export default function Testimonial9() {
                                     <div className="teimonials9-flex9">
                                         <div className="testimonialmans">
                                             <div className="img-textimonial">
-                                                <img src="/assets/images/sectionimg/testimonial7-2img.png" alt="" />
+                                                <img src="/assets/images/sectionimg/testimonial7-2img.webp" alt="" />
                                             </div>
                                             <div className="img-testimonial">
                                                 <Link href="#" className="font-18 lineh-18 weight-600 color-h7 font-ks margin-b11 d-inline-block">Luis
@@ -215,7 +215,7 @@ export default function Testimonial9() {
                                     <div className="teimonials9-flex9">
                                         <div className="testimonialmans">
                                             <div className="img-textimonial">
-                                                <img src="/assets/images/sectionimg/testimonial7-1img.png" alt="" />
+                                                <img src="/assets/images/sectionimg/testimonial7-1img.webp" alt="" />
                                             </div>
                                             <div className="img-testimonial">
                                                 <Link href="#" className="font-18 lineh-18 weight-600 color-h7 font-ks margin-b11 d-inline-block">Phil
@@ -241,7 +241,7 @@ export default function Testimonial9() {
                                     <div className="teimonials9-flex9">
                                         <div className="testimonialmans">
                                             <div className="img-textimonial">
-                                                <img src="/assets/images/sectionimg/testimonial7-2img.png" alt="" />
+                                                <img src="/assets/images/sectionimg/testimonial7-2img.webp" alt="" />
                                             </div>
                                             <div className="img-testimonial">
                                                 <Link href="#" className="font-18 lineh-18 weight-600 color-h7 font-ks margin-b11 d-inline-block">Luis
@@ -267,7 +267,7 @@ export default function Testimonial9() {
                                     <div className="teimonials9-flex9">
                                         <div className="testimonialmans">
                                             <div className="img-textimonial">
-                                                <img src="/assets/images/sectionimg/testimonial7-1img.png" alt="" />
+                                                <img src="/assets/images/sectionimg/testimonial7-1img.webp" alt="" />
                                             </div>
                                             <div className="img-testimonial">
                                                 <Link href="#" className="font-18 lineh-18 weight-600 color-h7 font-ks margin-b11 d-inline-block">Phil
@@ -293,7 +293,7 @@ export default function Testimonial9() {
                                     <div className="teimonials9-flex9">
                                         <div className="testimonialmans">
                                             <div className="img-textimonial">
-                                                <img src="/assets/images/sectionimg/testimonial7-2img.png" alt="" />
+                                                <img src="/assets/images/sectionimg/testimonial7-2img.webp" alt="" />
                                             </div>
                                             <div className="img-testimonial">
                                                 <Link href="#" className="font-18 lineh-18 weight-600 color-h7 font-ks margin-b11 d-inline-block">Luis
@@ -308,7 +308,7 @@ export default function Testimonial9() {
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor60.png" alt="" className="elementors60" />
+                <img src="/assets/images/elementor/elementor60.webp" alt="" className="elementors60" />
             </div>
         </>
     )

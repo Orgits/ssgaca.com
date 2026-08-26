@@ -22,43 +22,43 @@ export default function Welcome9() {
                         </div>
                         <div className="col-lg-2">
                             <div className="others-author-area9 aniamtion-key-2">
-                                <img src="/assets/images/elementor/elementor58.png" alt="" className="aniamtion-key-2 animation8class" />
+                                <img src="/assets/images/elementor/elementor58.webp" alt="" className="aniamtion-key-2 animation8class" />
                                 <p className="font-ks font-20 lineh-26 weight-600 color-h9">Insurance Consult our Expert Agent</p>
                                 <div className="welcome9-author" data-aos="zoom-in" data-aos-duration={1000}>
-                                    <img src="/assets/images/sectionimg/welcome9author.png" alt="" className="header9" />
+                                    <img src="/assets/images/sectionimg/welcome9author.webp" alt="" className="header9" />
                                 </div>
                             </div>
                         </div>
                         <div className="col-lg-5">
                             <div className="welconme8-imga" data-aos="zoom-out" data-aos-duration={1400}>
-                                <img src="/assets/images/sectionimg/welcome8.png" alt="" className="welcome9" />
+                                <img src="/assets/images/sectionimg/welcome8.webp" alt="" className="welcome9" />
                                 <div className="others9-type aniamtion-key-1">
                                     <div className="groupexpo">
-                                        <img src="/assets/images/icons/groupexport.png" alt="" />
+                                        <img src="/assets/images/icons/groupexport.webp" alt="" />
                                     </div>
                                     <p className="font-16 font-ks lineh-16 weight-600 color-h9">Insurance Policies</p>
                                 </div>
                                 <div className="others9-type otherstype9 aniamtion-key-2">
                                     <div className="groupexpo">
-                                        <img src="/assets/images/icons/groupexport.png" alt="" />
+                                        <img src="/assets/images/icons/groupexport.webp" alt="" />
                                     </div>
                                     <p className="font-16 font-ks lineh-16 weight-600 color-h9">Premium Calculation</p>
                                 </div>
                                 {/* <div class="otherstype10">
                 <div class="groupexpo">
-                  <img src="/assets/images/icons/groupexport.png" alt="">
+                  <img src="/assets/images/icons/groupexport.webp" alt="">
                 </div>
                 <p class="font-16 font-ks lineh-16 weight-600 color-h9">Insurance IQ Advisors</p>
               </div> */}
                                 <div className="otherstype10" data-aos="fade-left" data-aos-easing="linear" data-aos-duration={800}>
                                     <div className="groupexpo">
-                                        <img src="/assets/images/icons/groupexport.png" alt="" />
+                                        <img src="/assets/images/icons/groupexport.webp" alt="" />
                                     </div>
                                     <p className="font-16 font-ks lineh-16 weight-600 color-h9">Insurance IQ Advisors</p>
                                 </div>
                                 <div className="otherstype11" data-aos="fade-left" data-aos-easing="linear" data-aos-duration={1000}>
                                     <div className="groupexpo">
-                                        <img src="/assets/images/icons/groupexport.png" alt="" />
+                                        <img src="/assets/images/icons/groupexport.webp" alt="" />
                                     </div>
                                     <p className="font-16 font-ks lineh-16 weight-600 color-h9">Trust Guard Consulting</p>
                                 </div>
@@ -66,8 +66,8 @@ export default function Welcome9() {
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor56.png" alt="" className="elementors18s" />
-                <img src="/assets/images/elementor/elementor57.png" alt="" className="elementors19" />
+                <img src="/assets/images/elementor/elementor56.webp" alt="" className="elementors18s" />
+                <img src="/assets/images/elementor/elementor57.webp" alt="" className="elementors19" />
             </div>
         </>
     )

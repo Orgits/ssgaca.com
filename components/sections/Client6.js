@@ -18,12 +18,12 @@ export default function Client6() {
                         </div>
                     </div>
                     <div className="worksall-section-area">
-                        <img src="/assets/images/elementor/elementor67.png" alt="" className="elementors67" />
+                        <img src="/assets/images/elementor/elementor67.webp" alt="" className="elementors67" />
                         <div className="row">
                             <div className="col-lg-3" data-aos="zoom-in" data-aos-duration={1000} data-aos-easing="linear">
                                 <div className="client10-boxarea text-center">
                                     <div className="client10-icon margin-b20 ts">
-                                        <img src="/assets/images/elementor/elementor64.png" alt="" className="elemnetors64 keyframe3" />
+                                        <img src="/assets/images/elementor/elementor64.webp" alt="" className="elemnetors64 keyframe3" />
                                         <div className="service10-icon ts">
                                             <img src="/assets/images/icons/group11.svg" alt="" className="ts" />
                                         </div>
@@ -39,7 +39,7 @@ export default function Client6() {
                             <div className="col-lg-3" data-aos="zoom-out" data-aos-duration={1200} data-aos-easing="linear">
                                 <div className="client10-boxarea text-center positionboxarea">
                                     <div className="client10-icon margin-b20 ts">
-                                        <img src="/assets/images/elementor/elementor64.png" alt="" className="elemnetors64 keyframe3" />
+                                        <img src="/assets/images/elementor/elementor64.webp" alt="" className="elemnetors64 keyframe3" />
                                         <div className="service10-icon ts">
                                             <img src="/assets/images/icons/group10.svg" alt="" className="ts" />
                                         </div>
@@ -56,7 +56,7 @@ export default function Client6() {
                             <div className="col-lg-3" data-aos="zoom-in" data-aos-duration={1400} data-aos-easing="linear">
                                 <div className="client10-boxarea text-center">
                                     <div className="client10-icon margin-b20 ts">
-                                        <img src="/assets/images/elementor/elementor64.png" alt="" className="elemnetors64 keyframe3" />
+                                        <img src="/assets/images/elementor/elementor64.webp" alt="" className="elemnetors64 keyframe3" />
                                         <div className="service10-icon ts">
                                             <img src="/assets/images/icons/group9.svg" alt="" className="ts" />
                                         </div>
@@ -73,7 +73,7 @@ export default function Client6() {
                             <div className="col-lg-3" data-aos="zoom-in" data-aos-duration={1600} data-aos-easing="linear">
                                 <div className="client10-boxarea text-center positionboxarea">
                                     <div className="client10-icon margin-b20 ts">
-                                        <img src="/assets/images/elementor/elementor64.png" alt="" className="elemnetors64 keyframe3" />
+                                        <img src="/assets/images/elementor/elementor64.webp" alt="" className="elemnetors64 keyframe3" />
                                         <div className="service10-icon ts">
                                             <img src="/assets/images/icons/group8.svg" alt="" className="ts" />
                                         </div>

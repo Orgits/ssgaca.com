@@ -11,17 +11,17 @@ export default function About8() {
                         <div className="col-lg-6" data-aos="fade-right" data-aos-duration={1000}>
                             <div className="about2-author-images">
                                 <div className="about2-scetion-images" data-aos="zoom-out" data-aos-duration={1200}>
-                                    <img src="/assets/images/sectionimg/about3-img.png" alt="" />
+                                    <img src="/assets/images/sectionimg/about3-img.webp" alt="" />
                                 </div>
                                 <div className="row">
                                     <div className="col-lg-6" data-aos="fade-up" data-aos-duration={1200}>
                                         <div className="about-2-authr1">
-                                            <img src="/assets/images/sectionimg/about4-img.png" alt="" />
+                                            <img src="/assets/images/sectionimg/about4-img.webp" alt="" />
                                         </div>
                                     </div>
                                     <div className="col-lg-6" data-aos="fade-up" data-aos-duration={1400}>
                                         <div className="about-2-authr1">
-                                            <img src="/assets/images/sectionimg/about5-img.png" alt="" />
+                                            <img src="/assets/images/sectionimg/about5-img.webp" alt="" />
                                         </div>
                                     </div>
                                 </div>

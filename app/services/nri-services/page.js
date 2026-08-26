@@ -95,7 +95,7 @@ export default function NRIServicesPage() {
                                                 {service.features.map((feature, fIndex) => (
                                                     <div className="col-lg-6 margin-b16" key={fIndex}>
                                                         <div className="checkservice-area">
-                                                            <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span> {feature}</p>
+                                                            <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.webp" alt="" /></span> {feature}</p>
                                                         </div>
                                                     </div>
                                                 ))}
@@ -105,7 +105,7 @@ export default function NRIServicesPage() {
                                             <ul>
                                                 {service.whyChoose.map((reason, rIndex) => (
                                                     <li key={rIndex} className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12">
-                                                        <span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> {reason}
+                                                        <span><img src="/assets/images/icons/check1.webp" alt="" className="margin-r10" /></span> {reason}
                                                     </li>
                                                 ))}
                                             </ul>
@@ -118,7 +118,7 @@ export default function NRIServicesPage() {
                     </div>
                     {/*===== CTA STARST=======*/}
                     <div className="cta5-section-area section-padding4">
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
+                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors72" />
                         <div className="container">
                             <div className="row align-items-center">
                                 <div className="col-lg-6">
@@ -138,7 +138,7 @@ export default function NRIServicesPage() {
                                 </div>
                             </div>
                         </div>
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
+                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors73" />
                     </div>
                 </div>
             </Layout>

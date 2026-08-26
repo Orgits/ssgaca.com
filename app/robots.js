@@ -24,7 +24,7 @@ export default function robots() {
                 disallow: '/',
             },
         ],
-        sitemap: 'https://ssgacas.com/sitemap.xml',
-        host: 'https://ssgacas.com',
+        sitemap: 'https://ssgaca.com/sitemap.xml',
+        host: 'https://ssgaca.com',
     }
 }

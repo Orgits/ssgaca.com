@@ -6,7 +6,7 @@ export default function Service6() {
         <>
 
             <div className="service5-section-area section-padding5">
-                <img src="/assets/images/elementor/elementor26.png" alt="" className="elementoe5" />
+                <img src="/assets/images/elementor/elementor26.webp" alt="" className="elementoe5" />
                 <div className="container">
                     <div className="row">
                         <div className="col-lg-6 m-auto">
@@ -22,7 +22,7 @@ export default function Service6() {
                         <div className="col-lg-4" data-aos="fade-up" data-aos-easing="linear" data-aos-duration={800}>
                             <div className="service5-box5area margin-b30">
                                 <div className="service5img">
-                                    <img src="/assets/images/sectionimg/service5img1.png" alt="" />
+                                    <img src="/assets/images/sectionimg/service5img1.webp" alt="" />
                                 </div>
                                 <div className="servicetextimg">
                                     <Link href="/servicemiddle" className="font-outfit font-22 lineh-22 weight-600 color37 d-inline-block margin-b">Process
@@ -39,7 +39,7 @@ export default function Service6() {
                         <div className="col-lg-4" data-aos="fade-up" data-aos-easing="linear" data-aos-duration={1000}>
                             <div className="service5-box5area margin-b30">
                                 <div className="service5img">
-                                    <img src="/assets/images/sectionimg/service5img2.png" alt="" />
+                                    <img src="/assets/images/sectionimg/service5img2.webp" alt="" />
                                 </div>
                                 <div className="servicetextimg">
                                     <Link href="/servicemiddle" className="font-outfit font-22 lineh-22 weight-600 color37 d-inline-block margin-b">Strategy
@@ -56,7 +56,7 @@ export default function Service6() {
                         <div className="col-lg-4" data-aos="fade-up" data-aos-easing="linear" data-aos-duration={1200}>
                             <div className="service5-box5area margin-b30">
                                 <div className="service5img">
-                                    <img src="/assets/images/sectionimg/service5img3.png" alt="" />
+                                    <img src="/assets/images/sectionimg/service5img3.webp" alt="" />
                                 </div>
                                 <div className="servicetextimg">
                                     <Link href="/servicemiddle" className="font-outfit font-22 lineh-22 weight-600 color37 d-inline-block margin-b">Change
@@ -80,7 +80,7 @@ export default function Service6() {
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor28.png" alt="" className="elementor-16" />
+                <img src="/assets/images/elementor/elementor28.webp" alt="" className="elementor-16" />
             </div>
         </>
     )

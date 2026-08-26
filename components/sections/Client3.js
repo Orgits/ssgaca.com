@@ -28,7 +28,7 @@ export default function Client3() {
                             <div className="animation-3ss" data-aos="fade-left" data-aos-duration={1000}>
                                 <div className="service3-boxarea1 margin-b30">
                                     <div className="service3-icon">
-                                        <img src="/assets/images/icons/document1.png" alt="" />
+                                        <img src="/assets/images/icons/document1.webp" alt="" />
                                     </div>
                                     <div className="service3-auhtor3">
                                         <Link href="/servicemiddle" className="color-ni">
@@ -43,7 +43,7 @@ export default function Client3() {
                             <div className="animation-3ss" data-aos="fade-left" data-aos-duration={1200}>
                                 <div className="service3-boxarea1 margin-b30">
                                     <div className="service3-icon">
-                                        <img src="/assets/images/icons/document2.png" alt="" />
+                                        <img src="/assets/images/icons/document2.webp" alt="" />
                                     </div>
                                     <div className="service3-auhtor3">
                                         <Link href="/servicemiddle" className="color-ni">
@@ -58,7 +58,7 @@ export default function Client3() {
                             <div className="animatin-3ss" data-aos="fade-left" data-aos-duration={1400}>
                                 <div className="service3-boxarea1">
                                     <div className="service3-icon">
-                                        <img src="/assets/images/icons/document3.png" alt="" />
+                                        <img src="/assets/images/icons/document3.webp" alt="" />
                                     </div>
                                     <div className="service3-auhtor3">
                                         <Link href="/servicemiddle" className="color-ni">

@@ -5,10 +5,10 @@ export default function Welcome12() {
         <>
 
             <div className="welcome12-section-area">
-                <img src="/assets/images/elementor/ball6.png" alt="" className="ball6 aniamtion-key-4" />
-                <img src="/assets/images/elementor/ball7.png" alt="" className="ball7 aniamtion-key-3" />
-                <img src="/assets/images/elementor/ball8.png" alt="" className="ball8 aniamtion-key-2" />
-                <img src="/assets/images/elementor/ball9.png" alt="" className="ball9 aniamtion-key-4" />
+                <img src="/assets/images/elementor/ball6.webp" alt="" className="ball6 aniamtion-key-4" />
+                <img src="/assets/images/elementor/ball7.webp" alt="" className="ball7 aniamtion-key-3" />
+                <img src="/assets/images/elementor/ball8.webp" alt="" className="ball8 aniamtion-key-2" />
+                <img src="/assets/images/elementor/ball9.webp" alt="" className="ball9 aniamtion-key-4" />
                 <div className="container">
                     <div className="row align-items-center">
                         <div className="col-lg-5">
@@ -41,8 +41,8 @@ export default function Welcome12() {
                         <div className="col-lg-1" />
                         <div className="col-lg-6">
                             <div className="haeder12-images">
-                                <img src="/assets/images/sectionimg/welcome12img.png" alt="" className="welcome12img" />
-                                <img src="/assets/images/elementor/elementor80.png" alt="" className="elementors80 keyframe5" />
+                                <img src="/assets/images/sectionimg/welcome12img.webp" alt="" className="welcome12img" />
+                                <img src="/assets/images/elementor/elementor80.webp" alt="" className="elementors80 keyframe5" />
                             </div>
                         </div>
                     </div>

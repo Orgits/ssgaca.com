@@ -66,8 +66,8 @@ export default function Conatact2() {
                                 </div>
                                 <div className="col-lg-6" data-aos="zoom-out" data-aos-easing="linear" data-aos-duration={1200}>
                                     <div className="contcat6-images margin-b30">
-                                        <img src="/assets/images/sectionimg/contact9img1.png" alt="" className="contact9auhtorimg" />
-                                        <img src="/assets/images/elementor/Transparency1.png" alt="" className="trandparency1 aniamtion-key-1" />
+                                        <img src="/assets/images/sectionimg/contact9img1.webp" alt="" className="contact9auhtorimg" />
+                                        <img src="/assets/images/elementor/Transparency1.webp" alt="" className="trandparency1 aniamtion-key-1" />
                                     </div>
                                 </div>
                             </div>
@@ -75,7 +75,7 @@ export default function Conatact2() {
                                 <div className="col-lg-4" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800}>
                                     <div className="phonearea-contact9 margin-t32">
                                         <div className="phone9images">
-                                            <img src="/assets/images/icons/phone12.png" alt="" className="ts" />
+                                            <img src="/assets/images/icons/phone12.webp" alt="" className="ts" />
                                         </div>
                                         <div className="phone9textarea">
                                             <h1 className="font-lora font-20 lineh-20 weight-600 color-h9  margin-b20 d-inline-block ts">
@@ -87,7 +87,7 @@ export default function Conatact2() {
                                 <div className="col-lg-4" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={1000}>
                                     <div className="phonearea-contact9 margin-t32">
                                         <div className="phone9images">
-                                            <img src="/assets/images/icons/location.png" alt="" className="ts" />
+                                            <img src="/assets/images/icons/location.webp" alt="" className="ts" />
                                         </div>
                                         <div className="phone9textarea">
                                             <h1 className="font-lora font-20 lineh-20 weight-600 color-h9  margin-b20 d-inline-block ts">
@@ -100,7 +100,7 @@ export default function Conatact2() {
                                 <div className="col-lg-4" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={1200}>
                                     <div className="phonearea-contact9 margin-t32">
                                         <div className="phone9images">
-                                            <img src="/assets/images/icons/clock.png" alt="" className="ts" />
+                                            <img src="/assets/images/icons/clock.webp" alt="" className="ts" />
                                         </div>
                                         <div className="phone9textarea">
                                             <h1 className="font-lora font-20 lineh-20 weight-600 color-h9  margin-b20 d-inline-block ts">

@@ -6,7 +6,7 @@ export default function Conatact1() {
         <>
 
             <div className="contact1-section-area section-padding5">
-                <img src="/assets/images/elementor/elementor1.png" alt="" className="elementor7" />
+                <img src="/assets/images/elementor/elementor1.webp" alt="" className="elementor7" />
                 <div className="container">
                     <div className="row">
                         <div className="col-lg-12">

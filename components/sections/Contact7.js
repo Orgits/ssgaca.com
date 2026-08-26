@@ -64,8 +64,8 @@ export default function Contact7() {
                         </div>
                         <div className="col-lg-6" data-aos="zoom-in" data-aos-duration={1200}>
                             <div className="contcat8-images8">
-                                <img src="/assets/images/sectionimg/contact8img.png" alt="" className="confidence" />
-                                <img src="/assets/images/elementor/elementor17.png" alt="" className="elementors17 keyframe3" />
+                                <img src="/assets/images/sectionimg/contact8img.webp" alt="" className="confidence" />
+                                <img src="/assets/images/elementor/elementor17.webp" alt="" className="elementors17 keyframe3" />
                             </div>
                         </div>
                         <div className="col-lg-12">

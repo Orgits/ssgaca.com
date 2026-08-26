@@ -22,7 +22,7 @@ const serviceData = {
     slug: "foreign-remittance-compliance",
     category: "International Tax, FEMA & NRI Advisory",
     categorySlug: "international-taxation",
-    image: "/assets/images/services/Foreign Remittance Compliance.png",
+    image: "/assets/images/services/Foreign Remittance Compliance.webp",
     metaTitle: "Foreign Remittance Compliance | Form 145 & 146 Certification — SSGA CAs",
     metaDescription: "FEMA-compliant foreign remittance certification — Form 145 (formerly 15CA) and Form 146 (formerly 15CB) — from SSGA CAs' cross-border tax team.",
     h1: "Foreign Remittance Compliance",
@@ -59,10 +59,10 @@ const serviceData = {
 }
 
 const breadcrumbs = [
-    { name: 'Home', url: 'https://ssgacas.com' },
-    { name: 'Services', url: 'https://ssgacas.com/services' },
-    { name: 'International Tax, FEMA & NRI Advisory', url: 'https://ssgacas.com/services/international-taxation' },
-    { name: 'Foreign Remittance Compliance', url: 'https://ssgacas.com/services/nri-services/foreign-remittance-compliance' },
+    { name: 'Home', url: 'https://ssgaca.com' },
+    { name: 'Services', url: 'https://ssgaca.com/services' },
+    { name: 'International Tax, FEMA & NRI Advisory', url: 'https://ssgaca.com/services/international-taxation' },
+    { name: 'Foreign Remittance Compliance', url: 'https://ssgaca.com/services/nri-services/foreign-remittance-compliance' },
 ]
 
 export const metadata = {
@@ -71,7 +71,7 @@ export const metadata = {
     keywords: ["Foreign Remittance", "Form 145", "Form 146", "Form 15CA", "Form 15CB", "LRS", "FEMA Compliance", "RBI Guidelines", "TDS on Remittance", "Income-tax Act, 2025"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/nri-services/foreign-remittance-compliance", siteName: "SSGA CAs", title: serviceData.metaTitle, description: serviceData.metaDescription, images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/nri-services/foreign-remittance-compliance", siteName: "SSGA CAs", title: serviceData.metaTitle, description: serviceData.metaDescription, images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: serviceData.metaTitle, description: serviceData.metaDescription, images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -83,8 +83,8 @@ export default function ForeignRemittanceCompliancePage() {
             <WebPageSchema
                 name={`${serviceData.name} | SSGA CAs`}
                 description={serviceData.metaDescription}
-                url="https://ssgacas.com/services/nri-services/foreign-remittance-compliance"
-                image="https://ssgacas.com/assets/images/services/Foreign Remittance Compliance.png"
+                url="https://ssgaca.com/services/nri-services/foreign-remittance-compliance"
+                image="https://ssgaca.com/assets/images/services/Foreign Remittance Compliance.webp"
                 author="SSGA CAs"
             />
             <FAQSchema faqs={faqs} />
@@ -106,7 +106,7 @@ export default function ForeignRemittanceCompliancePage() {
                         breadcrumbTitle="Foreign Remittance Compliance"
                         mainTitle="Foreign Remittance Compliance"
                         mainDescription="Every remittance from India is strictly regulated under FEMA and monitored by RBI. We ensure your foreign remittances are compliant, seamless, and tax-efficient."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Form 145 & 146 Certification – Tax clearance certificates for remittances (renamed from Form 15CA/15CB)",
                             "Verification of TDS applicability on foreign payments",

@@ -22,7 +22,7 @@ const serviceData = {
     slug: "nri-tax-filing",
     category: "International Tax, FEMA & NRI Advisory",
     categorySlug: "international-taxation",
-    image: "/assets/images/services/NRI Tax Filing.png",
+    image: "/assets/images/services/NRI Tax Filing.webp",
     metaTitle: "NRI Tax Filing Services India | ITR for Non-Residents — SSGA CAs",
     metaDescription: "Income tax return filing, DTAA relief, and TDS refund claims for NRIs — accurate, compliant filing under the Income-tax Act, 2025.",
     h1: "NRI Income Tax Return Filing",
@@ -71,10 +71,10 @@ const serviceData = {
 }
 
 const breadcrumbs = [
-    { name: 'Home', url: 'https://ssgacas.com' },
-    { name: 'Services', url: 'https://ssgacas.com/services' },
-    { name: 'International Tax, FEMA & NRI Advisory', url: 'https://ssgacas.com/services/international-taxation' },
-    { name: 'NRI Tax Filing', url: 'https://ssgacas.com/services/nri-services/nri-tax-filing' },
+    { name: 'Home', url: 'https://ssgaca.com' },
+    { name: 'Services', url: 'https://ssgaca.com/services' },
+    { name: 'International Tax, FEMA & NRI Advisory', url: 'https://ssgaca.com/services/international-taxation' },
+    { name: 'NRI Tax Filing', url: 'https://ssgaca.com/services/nri-services/nri-tax-filing' },
 ]
 
 export const metadata = {
@@ -83,7 +83,7 @@ export const metadata = {
     keywords: ["NRI Tax Filing", "NRI ITR", "DTAA Benefits", "TDS Refund", "Repatriation", "Non-Resident Indian Tax", "Income-tax Act, 2025"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/nri-services/nri-tax-filing", siteName: "SSGA CAs", title: serviceData.metaTitle, description: serviceData.metaDescription, images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/nri-services/nri-tax-filing", siteName: "SSGA CAs", title: serviceData.metaTitle, description: serviceData.metaDescription, images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: serviceData.metaTitle, description: serviceData.metaDescription, images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -95,8 +95,8 @@ export default function NRITaxFilingPage() {
             <WebPageSchema
                 name={`${serviceData.name} | SSGA CAs`}
                 description={serviceData.metaDescription}
-                url="https://ssgacas.com/services/nri-services/nri-tax-filing"
-                image="https://ssgacas.com/assets/images/services/NRI Tax Filing.png"
+                url="https://ssgaca.com/services/nri-services/nri-tax-filing"
+                image="https://ssgaca.com/assets/images/services/NRI Tax Filing.webp"
                 author="SSGA CAs"
             />
             <FAQSchema faqs={faqs} />
@@ -118,7 +118,7 @@ export default function NRITaxFilingPage() {
                         breadcrumbTitle="NRI Tax Filing"
                         mainTitle="NRI Tax Filing"
                         mainDescription="Managing taxes from abroad can be complex. We simplify NRI tax filing and ensure full compliance with Indian laws while maximizing benefits available under the Income Tax Act."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Assess your residential status and tax liability",
                             "Compute income & apply eligible deductions",

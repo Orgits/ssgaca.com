@@ -10,12 +10,12 @@ export default function About6() {
                     <div className="row">
                         <div className="col-lg-7">
                             <div className="home6about" data-aos="zoom-out" data-aos-duration={1200}>
-                                <img src="/assets/images/sectionimg/abouthome6img.png" alt="" />
+                                <img src="/assets/images/sectionimg/abouthome6img.webp" alt="" />
                             </div>
                         </div>
                         <div className="col-lg-5">
                             <div className="homeaboutimages" data-aos="zoom-out" data-aos-duration={1400}>
-                                <img src="/assets/images/sectionimg/abouthomeimg1.png" alt="" />
+                                <img src="/assets/images/sectionimg/abouthomeimg1.webp" alt="" />
                             </div>
                         </div>
                     </div>

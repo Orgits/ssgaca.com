@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["ROC Compliance", "Annual Returns", "AOC-4", "MGT-7", "Statutory Registers", "Secretarial Audit", "Event-Based Filings"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/corporate-compliance/roc-compliances", siteName: "SSGA CAs", title: "ROC Compliances Services | SSGA CAs", description: "Complete ROC compliance services for companies and LLPs.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/corporate-compliance/roc-compliances", siteName: "SSGA CAs", title: "ROC Compliances Services | SSGA CAs", description: "Complete ROC compliance services for companies and LLPs.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "ROC Compliances Services | SSGA CAs", description: "Complete ROC compliance services for companies and LLPs.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -20,12 +20,12 @@ const siblingServices = [
 ]
 
 const relatedCategories = [
-    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img1.png" },
-    { name: "Audit & Assurance", href: "/services/audit-assurance", image: "/assets/images/sectionimg/servicev1img2.png" },
-    { name: "International Taxation", href: "/services/international-taxation", image: "/assets/images/sectionimg/servicev1img3.png" },
-    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img4.png" },
-    { name: "Accounting & Finance", href: "/services/accounting-finance", image: "/assets/images/sectionimg/servicev1img1.png" },
-    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.png" },
+    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img1.webp" },
+    { name: "Audit & Assurance", href: "/services/audit-assurance", image: "/assets/images/sectionimg/servicev1img2.webp" },
+    { name: "International Taxation", href: "/services/international-taxation", image: "/assets/images/sectionimg/servicev1img3.webp" },
+    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img4.webp" },
+    { name: "Accounting & Finance", href: "/services/accounting-finance", image: "/assets/images/sectionimg/servicev1img1.webp" },
+    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.webp" },
 ]
 
 const faqs = [
@@ -60,7 +60,7 @@ export default function ROCCompliancesPage() {
                         breadcrumbTitle="ROC Compliances"
                         mainTitle="ROC Compliances"
                         mainDescription="We provide complete support for ROC (Registrar of Companies) Compliances, ensuring that your business remains fully compliant with the requirements of the Companies Act, 2013 and LLP Act. Timely and accurate filings not only help avoid penalties but also enhance corporate credibility."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Preparation and filing of annual returns and financial statements (AOC-4, MGT-7, etc.)",
                             "Maintenance of statutory registers and records",

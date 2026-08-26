@@ -25,7 +25,7 @@ export const metadata = {
     openGraph: {
         type: "website",
         locale: "en_IN",
-        url: "https://ssgacas.com",
+        url: "https://ssgaca.com",
         siteName: "SSGA CAs",
         title: "SSGA CAs | Chartered Accountants | Audit, Tax & Advisory Services",
         description: "SSGA CAs - Leading Chartered Accountants firm providing comprehensive audit, taxation, corporate compliance, international taxation, NRI services, and business advisory.",

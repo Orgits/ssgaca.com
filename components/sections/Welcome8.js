@@ -24,7 +24,7 @@ export default function Welcome8() {
                         </div>
                         <div className="col-lg-6">
                             <div className="welcomecontact-header" data-aos="zoom-out" data-aos-duration={1200}>
-                                <img src="/assets/images/elementor/elementor50.png" alt="" className="elemenors8 keyframe3" />
+                                <img src="/assets/images/elementor/elementor50.webp" alt="" className="elemenors8 keyframe3" />
                                 <h1 className="font-lora font-24 lineh-24 weight-600 color39 margin-b20">Request a free consult now!
                                 </h1>
                                 <p>What services can we help you with?</p>
@@ -72,7 +72,7 @@ export default function Welcome8() {
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor49.png" alt="" className="elementors7 aniamtion-key-1" />
+                <img src="/assets/images/elementor/elementor49.webp" alt="" className="elementors7 aniamtion-key-1" />
             </div>
         </>
     )

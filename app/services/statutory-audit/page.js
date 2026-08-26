@@ -19,13 +19,13 @@ const faqs = [
 ]
 
 const breadcrumbs = [
-    { name: 'Home', url: 'https://ssgacas.com' },
-    { name: 'Services', url: 'https://ssgacas.com/services' },
-    { name: 'Audit & Assurance Services', url: 'https://ssgacas.com/services/audit-assurance' },
-    { name: service?.name || 'Statutory Audit', url: `https://ssgacas.com/services/audit-assurance/${service?.slug || 'statutory-audit'}` },
+    { name: 'Home', url: 'https://ssgaca.com' },
+    { name: 'Services', url: 'https://ssgaca.com/services' },
+    { name: 'Audit & Assurance Services', url: 'https://ssgaca.com/services/audit-assurance' },
+    { name: service?.name || 'Statutory Audit', url: `https://ssgaca.com/services/audit-assurance/${service?.slug || 'statutory-audit'}` },
 ]
 
-const serviceUrl = `https://ssgacas.com/services/audit-assurance/${service?.slug || 'statutory-audit'}`
+const serviceUrl = `https://ssgaca.com/services/audit-assurance/${service?.slug || 'statutory-audit'}`
 
 export const metadata = {
     title: service?.metaTitle || "Statutory Audit Services | SSGA CAs",
@@ -57,7 +57,7 @@ export default function StatutoryAuditPage() {
                 name={`${service?.name || 'Statutory Audit'} | SSGA CAs`}
                 description={service?.metaDescription || "Independent Statutory Audit services per Companies Act 2013"}
                 url={serviceUrl}
-                image={service?.image ? `https://ssgacas.com${service.image}` : undefined}
+                image={service?.image ? `https://ssgaca.com${service.image}` : undefined}
                 author="SSGA CAs"
             />
             {faqs.length > 0 && <FAQSchema faqs={faqs} />}
@@ -79,7 +79,7 @@ export default function StatutoryAuditPage() {
                         breadcrumbTitle={service?.name || "Statutory Audit"}
                         mainTitle={service?.h1 || "Statutory Audit Services"}
                         mainDescription={service?.description || "At SSGA CAs, we provide independent and reliable Statutory Audit services in compliance with the Companies Act and applicable regulatory requirements. Our audit approach goes beyond ensuring statutory compliance — we focus on enhancing transparency, building stakeholder confidence, and identifying opportunities for better governance."}
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={service?.sections?.[0]?.bullets || [
                             "Examination of financial statements to ensure true and fair presentation",
                             "Compliance check with the provisions of the Companies Act, 2013 and applicable accounting standards",

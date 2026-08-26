@@ -67,7 +67,7 @@ export default function FAQContent() {
                 <div>
                     {/*===== FAQ SECTION STARTS=======*/}
                     <div className="faq-section-area section-padding5">
-                        <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor24" />
+                        <img src="/assets/images/elementor/elementor23.webp" alt="" className="elementor24" />
                         <div className="container">
                             <div className="row">
                                 <div className="col-lg-7 m-auto">
@@ -127,12 +127,12 @@ export default function FAQContent() {
                                 </div>
                             </div>
                         </div>
-                        <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor25" />
+                        <img src="/assets/images/elementor/elementor23.webp" alt="" className="elementor25" />
                     </div>
                     {/*===== FAQ END=======*/}
                     {/*===== CTA STARTS=======*/}
                     <div className="cta5-section-area section-padding4">
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
+                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors72" />
                         <div className="container">
                             <div className="row align-items-center">
                                 <div className="col-lg-6">
@@ -160,7 +160,7 @@ export default function FAQContent() {
                                 </div>
                             </div>
                         </div>
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
+                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors73" />
                     </div>
                     {/*===== CTA END=======*/}
                 </div>

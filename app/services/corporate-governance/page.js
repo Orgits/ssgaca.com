@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["Corporate Governance", "Board Governance", "SEBI Compliance", "Internal Controls", "Risk Management", "Governance Audit"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/corporate-governance", siteName: "SSGA CAs", title: "Corporate Governance Services | SSGA CAs", description: "Implement strong corporate governance practices for transparency and accountability.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/corporate-governance", siteName: "SSGA CAs", title: "Corporate Governance Services | SSGA CAs", description: "Implement strong corporate governance practices for transparency and accountability.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Corporate Governance Services | SSGA CAs", description: "Implement strong corporate governance practices for transparency and accountability.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -43,7 +43,7 @@ export default function CorporateGovernancePage() {
                         breadcrumbTitle="Corporate Governance"
                         mainTitle="Corporate Governance"
                         mainDescription="At SSGA CAs, we help organizations implement strong Corporate Governance practices that promote transparency, accountability, and ethical decision-making. Effective governance not only ensures compliance with regulatory requirements but also builds stakeholder trust and long-term sustainability."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Advisory on compliance with the Companies Act, SEBI, and other regulatory frameworks",
                             "Designing and implementing governance structures, policies, and procedures",

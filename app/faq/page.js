@@ -9,7 +9,7 @@ export const metadata = {
     openGraph: {
         type: "website",
         locale: "en_IN",
-        url: "https://ssgacas.com/faq",
+        url: "https://ssgaca.com/faq",
         siteName: "SSGA CAs",
         title: "Frequently Asked Questions | SSGA CAs",
         description: "Find answers to common questions about SSGA CAs' audit, tax, and advisory services.",

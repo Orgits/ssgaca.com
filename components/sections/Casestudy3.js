@@ -6,7 +6,7 @@ export default function Casestudy3() {
         <>
 
             <div className="case5-section-area section-padding5">
-                <img src="/assets/images/elementor/elementor29.png" alt="" className="elemen29" />
+                <img src="/assets/images/elementor/elementor29.webp" alt="" className="elemen29" />
                 <div className="container">
                     <div className="row">
                         <div className="col-lg-5 m-auto">
@@ -22,7 +22,7 @@ export default function Casestudy3() {
                         <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-duration={600} data-aos-easing="linear">
                             <div className="case5-worksarea margin-b30">
                                 <div className="workservice5">
-                                    <img src="/assets/images/sectionimg/casestudy1img.png" alt="" />
+                                    <img src="/assets/images/sectionimg/casestudy1img.webp" alt="" />
                                 </div>
                                 <div className="servicetextimg p-0 margint20">
                                     <Link href="/casemiddle" className="font-outfit font-24 lineh-32 weight-600 color37 d-inline-block margin-b hovertext">Elevate
@@ -37,7 +37,7 @@ export default function Casestudy3() {
                         <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-duration={800} data-aos-easing="linear">
                             <div className="case5-worksarea margin-b30">
                                 <div className="workservice5">
-                                    <img src="/assets/images/sectionimg/casestudyimg2.png" alt="" />
+                                    <img src="/assets/images/sectionimg/casestudyimg2.webp" alt="" />
                                 </div>
                                 <div className="servicetextimg p-0 margint20">
                                     <Link href="/casemiddle" className="font-outfit font-24 lineh-32 weight-600 color37 d-inline-block margin-b hovertext">Unleash
@@ -52,7 +52,7 @@ export default function Casestudy3() {
                         <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-duration={1000} data-aos-easing="linear">
                             <div className="case5-worksarea margin-b30">
                                 <div className="workservice5">
-                                    <img src="/assets/images/sectionimg/case-img1.png" alt="" />
+                                    <img src="/assets/images/sectionimg/case-img1.webp" alt="" />
                                 </div>
                                 <div className="servicetextimg p-0 margint20">
                                     <Link href="/casemiddle" className="font-outfit font-24 lineh-32 weight-600 color37 d-inline-block margin-b hovertext">Unleash
@@ -74,7 +74,7 @@ export default function Casestudy3() {
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor30.png" alt="" className="elemen30" />
+                <img src="/assets/images/elementor/elementor30.webp" alt="" className="elemen30" />
             </div>
         </>
     )

@@ -21,7 +21,7 @@ export default function Team3() {
                             <div className="team11-parent-boxarea">
                                 <div className="team11-boxarea">
                                     <div className="team11imges">
-                                        <img src="/assets/images/sectionimg/team11img1.png" alt="" />
+                                        <img src="/assets/images/sectionimg/team11img1.webp" alt="" />
                                     </div>
                                     <div className="team11-social-links">
                                         <ul>
@@ -48,7 +48,7 @@ export default function Team3() {
                             <div className="team11-parent-boxarea">
                                 <div className="team11-boxarea">
                                     <div className="team11imges">
-                                        <img src="/assets/images/sectionimg/team11img2.png" alt="" />
+                                        <img src="/assets/images/sectionimg/team11img2.webp" alt="" />
                                     </div>
                                     <div className="team11-social-links">
                                         <ul>
@@ -75,7 +75,7 @@ export default function Team3() {
                             <div className="team11-parent-boxarea">
                                 <div className="team11-boxarea">
                                     <div className="team11imges">
-                                        <img src="/assets/images/sectionimg/team11img3.png" alt="" />
+                                        <img src="/assets/images/sectionimg/team11img3.webp" alt="" />
                                     </div>
                                     <div className="team11-social-links">
                                         <ul>

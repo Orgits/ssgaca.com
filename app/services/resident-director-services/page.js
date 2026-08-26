@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["Resident Director", "Foreign Company India", "Companies Act 2013", "182 Days Stay", "Board Meetings", "ROC Compliance", "India Entry"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/resident-director-services", siteName: "SSGA CAs", title: "Resident Director Services | SSGA CAs", description: "Qualified Resident Director for foreign companies incorporating in India.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/resident-director-services", siteName: "SSGA CAs", title: "Resident Director Services | SSGA CAs", description: "Qualified Resident Director for foreign companies incorporating in India.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Resident Director Services | SSGA CAs", description: "Qualified Resident Director for foreign companies incorporating in India.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -43,7 +43,7 @@ export default function ResidentDirectorServicesPage() {
                         breadcrumbTitle="Resident Director Services"
                         mainTitle="Resident Director Services"
                         mainDescription="According to the Companies Act, 2013, every company incorporated in India must have at least one Resident Director — a person who has stayed in India for a minimum of 182 days during the previous calendar year. For foreign companies and startups entering India, fulfilling this requirement can be challenging. At SSGA CAs, we provide Resident Director Services to ensure smooth company incorporation and ongoing compliance."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Appointing a qualified Resident Director in compliance with Indian laws",
                             "Ensuring statutory compliance with ROC and regulatory authorities",

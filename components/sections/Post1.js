@@ -19,7 +19,7 @@ export default function Post1() {
                             <div className="col-lg-3 col-md-6" data-aos="fade-up" data-aos-duration={1000} data-aos-easing="linear">
                                 <div className="post-boxarea">
                                     <div className="post-images">
-                                        <img src="/assets/images/sectionimg/posiimg1.png" alt="" />
+                                        <img src="/assets/images/sectionimg/posiimg1.webp" alt="" />
                                     </div>
                                     <div className="postiocns">
                                         <Link href="#"><span><i className="fa-brands fa-instagram" /></span></Link>
@@ -29,7 +29,7 @@ export default function Post1() {
                             <div className="col-lg-3 col-md-6" data-aos="fade-up" data-aos-duration={1200} data-aos-easing="linear">
                                 <div className="post-boxarea">
                                     <div className="post-images">
-                                        <img src="/assets/images/sectionimg/posiimg2.png" alt="" />
+                                        <img src="/assets/images/sectionimg/posiimg2.webp" alt="" />
                                     </div>
                                     <div className="postiocns">
                                         <Link href="#"><i className="fa-brands fa-instagram" /></Link>
@@ -39,7 +39,7 @@ export default function Post1() {
                             <div className="col-lg-3 col-md-6" data-aos="fade-up" data-aos-duration={1400} data-aos-easing="linear">
                                 <div className="post-boxarea">
                                     <div className="post-images">
-                                        <img src="/assets/images/sectionimg/postimg3.png" alt="" />
+                                        <img src="/assets/images/sectionimg/postimg3.webp" alt="" />
                                     </div>
                                     <div className="postiocns">
                                         <Link href="#"><i className="fa-brands fa-instagram" /></Link>
@@ -49,7 +49,7 @@ export default function Post1() {
                             <div className="col-lg-3 col-md-6" data-aos="fade-up" data-aos-duration={1600} data-aos-easing="linear">
                                 <div className="post-boxarea">
                                     <div className="post-images">
-                                        <img src="/assets/images/sectionimg/postimg4.png" alt="" />
+                                        <img src="/assets/images/sectionimg/postimg4.webp" alt="" />
                                     </div>
                                     <div className="postiocns">
                                         <Link href="#"><i className="fa-brands fa-instagram" /></Link>

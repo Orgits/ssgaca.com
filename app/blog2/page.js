@@ -13,12 +13,12 @@ export default function Home() {
                                 <div className="col-lg-6">
                                     <div className="blog2-author-area">
                                         <div className="blog2-images">
-                                            <img src="/assets/images/sectionimg/blog2-img.png" alt="" />
+                                            <img src="/assets/images/sectionimg/blog2-img.webp" alt="" />
                                         </div>
                                         <div className="blog-auhtor2-text blog2-author-poition ">
                                             <div className="blog2-ahtuor2 blog-2ahthor bloinner2">
                                                 <div className="blog-date-list margin-b">
-                                                    <img src="/assets/images/icons/daterange1.png" alt="" />
+                                                    <img src="/assets/images/icons/daterange1.webp" alt="" />
                                                     <Link href="#" className="font-16 lineh-16 font-ks weight-600 color">5 Nov 2023</Link>
                                                 </div>
                                                 <Link href="/blogmiddle">
@@ -38,7 +38,7 @@ export default function Home() {
                                     <div className="blog-auhtor2-text margin-b30 ">
                                         <div className="blog2-ahtuor2 blog2inner">
                                             <div className="blog-date-list margin-b">
-                                                <img src="/assets/images/icons/daterane.png" alt="" />
+                                                <img src="/assets/images/icons/daterane.webp" alt="" />
                                                 <Link href="#" className="font-16 lineh-16 font-ks weight-500 color-17">5 Nov 2023</Link>
                                             </div>
                                             <Link href="/blogmiddle">
@@ -55,7 +55,7 @@ export default function Home() {
                                     <div className="blog-auhtor2-text ">
                                         <div className="blog2-ahtuor2 blog2inner">
                                             <div className="blog-date-list margin-b">
-                                                <img src="/assets/images/icons/daterane.png" alt="" />
+                                                <img src="/assets/images/icons/daterane.webp" alt="" />
                                                 <Link href="#" className="font-16 lineh-16 font-outfit weight-500 color-17">5 Nov 2023</Link>
                                             </div>
                                             <Link href="/blogmiddle">
@@ -75,12 +75,12 @@ export default function Home() {
                                 <div className="col-lg-6">
                                     <div className="blog2-author-area">
                                         <div className="blog2-images">
-                                            <img src="/assets/images/sectionimg/bloginner-2.png" alt="" />
+                                            <img src="/assets/images/sectionimg/bloginner-2.webp" alt="" />
                                         </div>
                                         <div className="blog-auhtor2-text blog2-author-poition ">
                                             <div className="blog2-ahtuor2 blog-2ahthor bloinner2">
                                                 <div className="blog-date-list margin-b">
-                                                    <img src="/assets/images/icons/daterange1.png" alt="" />
+                                                    <img src="/assets/images/icons/daterange1.webp" alt="" />
                                                     <Link href="#" className="font-16 lineh-16 font-ks weight-600 color">5 Nov 2023</Link>
                                                 </div>
                                                 <Link href="/blogmiddle">
@@ -100,7 +100,7 @@ export default function Home() {
                                     <div className="blog-auhtor2-text margin-b30 ">
                                         <div className="blog2-ahtuor2 blog2inner">
                                             <div className="blog-date-list margin-b">
-                                                <img src="/assets/images/icons/daterane.png" alt="" />
+                                                <img src="/assets/images/icons/daterane.webp" alt="" />
                                                 <Link href="#" className="font-16 lineh-16 font-ks weight-500 color-17">5 Nov 2023</Link>
                                             </div>
                                             <Link href="/blogmiddle">
@@ -117,7 +117,7 @@ export default function Home() {
                                     <div className="blog-auhtor2-text ">
                                         <div className="blog2-ahtuor2 blog2inner">
                                             <div className="blog-date-list margin-b">
-                                                <img src="/assets/images/icons/daterane.png" alt="" />
+                                                <img src="/assets/images/icons/daterane.webp" alt="" />
                                                 <Link href="#" className="font-16 lineh-16 font-outfit weight-500 color-17">5 Nov 2023</Link>
                                             </div>
                                             <Link href="/blogmiddle">
@@ -137,12 +137,12 @@ export default function Home() {
                                 <div className="col-lg-6">
                                     <div className="blog2-author-area ">
                                         <div className="blog2-images">
-                                            <img src="/assets/images/sectionimg/bloginner-3.png" alt="" />
+                                            <img src="/assets/images/sectionimg/bloginner-3.webp" alt="" />
                                         </div>
                                         <div className="blog-auhtor2-text blog2-author-poition ">
                                             <div className="blog2-ahtuor2 blog-2ahthor bloinner2">
                                                 <div className="blog-date-list margin-b">
-                                                    <img src="/assets/images/icons/daterange1.png" alt="" />
+                                                    <img src="/assets/images/icons/daterange1.webp" alt="" />
                                                     <Link href="#" className="font-16 lineh-16 font-ks weight-600 color">5 Nov 2023</Link>
                                                 </div>
                                                 <Link href="/blogmiddle">
@@ -162,7 +162,7 @@ export default function Home() {
                                     <div className="blog-auhtor2-text margin-b30 ">
                                         <div className="blog2-ahtuor2 blog2inner">
                                             <div className="blog-date-list margin-b">
-                                                <img src="/assets/images/icons/daterane.png" alt="" />
+                                                <img src="/assets/images/icons/daterane.webp" alt="" />
                                                 <Link href="#" className="font-16 lineh-16 font-ks weight-500 color-17">5 Nov 2023</Link>
                                             </div>
                                             <Link href="/blogmiddle">
@@ -179,7 +179,7 @@ export default function Home() {
                                     <div className="blog-auhtor2-text ">
                                         <div className="blog2-ahtuor2 blog2inner">
                                             <div className="blog-date-list margin-b">
-                                                <img src="/assets/images/icons/daterane.png" alt="" />
+                                                <img src="/assets/images/icons/daterane.webp" alt="" />
                                                 <Link href="#" className="font-16 lineh-16 font-outfit weight-500 color-17">5 Nov 2023</Link>
                                             </div>
                                             <Link href="/blogmiddle">
@@ -223,7 +223,7 @@ export default function Home() {
                     {/*===== BLOG 3 END=======*/}
                     {/*===== CTA STARST=======*/}
                     <div className="cta5-section-area section-padding4">
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
+                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors72" />
                         <div className="container">
                             <div className="row align-items-center">
                                 <div className="col-lg-6">
@@ -246,7 +246,7 @@ export default function Home() {
                                 </div>
                             </div>
                         </div>
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
+                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors73" />
                     </div>
             </Layout>
         </>

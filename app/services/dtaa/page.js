@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["DTAA", "Double Taxation Avoidance", "Tax Treaties", "Withholding Tax", "Foreign Tax Credit", "Cross-Border Tax"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/dtaa", siteName: "SSGA CAs", title: "DTAA Advisory Services | SSGA CAs", description: "Specialized DTAA advisory for cross-border tax optimization.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/dtaa", siteName: "SSGA CAs", title: "DTAA Advisory Services | SSGA CAs", description: "Specialized DTAA advisory for cross-border tax optimization.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "DTAA Advisory Services | SSGA CAs", description: "Specialized DTAA advisory for cross-border tax optimization.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -43,7 +43,7 @@ export default function DTAAPage() {
                         breadcrumbTitle="DTAA"
                         mainTitle="DTAA (Double Taxation Avoidance Agreement)"
                         mainDescription="At SSGA CAs, we provide specialized advisory on DTAA to help businesses and individuals avoid being taxed twice on the same income in different countries. Our services ensure compliance with international tax treaties while optimizing tax liability."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Advisory on applicability of DTAA provisions for cross-border income",
                             "Assistance in claiming tax relief and exemptions under DTAA",

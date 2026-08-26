@@ -6,7 +6,7 @@ export default function Welcome1() {
         <>
 
             <div className="welcome4-section-area">
-                <img src="/assets/images/background/welcome4-background.png" alt="" className="img-4" />
+                <img src="/assets/images/background/welcome4-background.webp" alt="" className="img-4" />
                 <div className="container">
                     <div className="row align-items-center">
                         <div className="col-lg-6" data-aos="fade-right" data-aos-duration={1000}>
@@ -30,30 +30,30 @@ export default function Welcome1() {
                             <div className="welcome4-positionalarea">
                                 <div className="imag4">
                                     <div className="position-bg ">
-                                        <img src="/assets/images/background/position-bg.png" alt="" className="keyframe3" />
-                                        <img src="/assets/images/elementor/elementor73.png" alt="" className="elementors82 keyframe4" />
+                                        <img src="/assets/images/background/position-bg.webp" alt="" className="keyframe3" />
+                                        <img src="/assets/images/elementor/elementor73.webp" alt="" className="elementors82 keyframe4" />
                                     </div>
                                     <div className="ima1-4">
-                                        <img src="/assets/images/sectionimg/welcome4img.png" alt="" data-aos="zoom-out-up" data-aos-duration={1200} />
+                                        <img src="/assets/images/sectionimg/welcome4img.webp" alt="" data-aos="zoom-out-up" data-aos-duration={1200} />
                                     </div>
                                     <div className="special-1">
-                                        <img src="/assets/images/icons/special1.png" alt="" className="aniamtion-key-1" />
+                                        <img src="/assets/images/icons/special1.webp" alt="" className="aniamtion-key-1" />
                                     </div>
                                     <div className="special-2">
-                                        <img src="/assets/images/icons/special2.png" alt="" className="aniamtion-key-2" />
+                                        <img src="/assets/images/icons/special2.webp" alt="" className="aniamtion-key-2" />
                                     </div>
                                     <div className="special-3">
-                                        <img src="/assets/images/icons/special3.png" alt="" className="aniamtion-key-1" />
+                                        <img src="/assets/images/icons/special3.webp" alt="" className="aniamtion-key-1" />
                                     </div>
                                 </div>
                                 <div className="elementor-21">
-                                    <img src="/assets/images/elementor/elementor21.png" alt="" className="aniamtion-key-2" />
+                                    <img src="/assets/images/elementor/elementor21.webp" alt="" className="aniamtion-key-2" />
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor22.png" alt="" className="elementor-22" />
+                <img src="/assets/images/elementor/elementor22.webp" alt="" className="elementor-22" />
             </div>
         </>
     )

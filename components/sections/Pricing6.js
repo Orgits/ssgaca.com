@@ -58,7 +58,7 @@ export default function Pricing6() {
                                                                         offer a wide range of insurance to <br /> be solutions,  health
                                                                         to property.</p>
                                                                     <div className="pricing-allowarea ts">
-                                                                        <img src="/assets/images/elementor/elementor64.png" alt="" className="elementorspricing keyframe3" />
+                                                                        <img src="/assets/images/elementor/elementor64.webp" alt="" className="elementorspricing keyframe3" />
                                                                         <h1 className="font-48 font-lora weight-600 color lineh-52 ts">$49
                                                                         </h1><span className="font-16 font-ks lineh-16 weight-500 colorhp3">/Per
                                                                             Month</span>
@@ -99,7 +99,7 @@ export default function Pricing6() {
                                                                         offer a wide range of insurance to <br /> be solutions,  health
                                                                         to property.</p>
                                                                     <div className="pricing-allowarea ts">
-                                                                        <img src="/assets/images/elementor/elementor64.png" alt="" className="elementorspricing keyframe3" />
+                                                                        <img src="/assets/images/elementor/elementor64.webp" alt="" className="elementorspricing keyframe3" />
                                                                         <h1 className="font-48 font-lora weight-600 color lineh-52 ts">$99
                                                                         </h1><span className="font-16 font-ks lineh-16 weight-500 colorhp3">/Per
                                                                             Month</span>
@@ -140,7 +140,7 @@ export default function Pricing6() {
                                                                         offer a wide range of insurance to <br /> be solutions,  health
                                                                         to property.</p>
                                                                     <div className="pricing-allowarea">
-                                                                        <img src="/assets/images/elementor/elementor64.png" alt="" className="elementorspricing keyframe3" />
+                                                                        <img src="/assets/images/elementor/elementor64.webp" alt="" className="elementorspricing keyframe3" />
                                                                         <h1 className="font-48 font-lora weight-600 color lineh-52 ts">$69
                                                                         </h1><span className="font-16 font-ks lineh-16 weight-500 colorhp3">/Per
                                                                             Month</span>
@@ -187,7 +187,7 @@ export default function Pricing6() {
                                                                         offer a wide range of insurance to <br /> be solutions,  health
                                                                         to property.</p>
                                                                     <div className="pricing-allowarea ts">
-                                                                        <img src="/assets/images/elementor/elementor64.png" alt="" className="elementorspricing keyframe3" />
+                                                                        <img src="/assets/images/elementor/elementor64.webp" alt="" className="elementorspricing keyframe3" />
                                                                         <h1 className="font-48 font-lora weight-600 color lineh-52 ts">$299
                                                                         </h1><span className="font-16 font-ks lineh-16 weight-500 colorhp3">/Per
                                                                             Annual</span>
@@ -228,7 +228,7 @@ export default function Pricing6() {
                                                                         offer a wide range of insurance to <br /> be solutions,  health
                                                                         to property.</p>
                                                                     <div className="pricing-allowarea ts">
-                                                                        <img src="/assets/images/elementor/elementor64.png" alt="" className="elementorspricing keyframe3" />
+                                                                        <img src="/assets/images/elementor/elementor64.webp" alt="" className="elementorspricing keyframe3" />
                                                                         <h1 className="font-48 font-lora weight-600 color lineh-52 ts">$599
                                                                         </h1><span className="font-16 font-ks lineh-16 weight-500 colorhp3">/Per
                                                                             Annual</span>
@@ -269,7 +269,7 @@ export default function Pricing6() {
                                                                         offer a wide range of insurance to <br /> be solutions,  health
                                                                         to property.</p>
                                                                     <div className="pricing-allowarea ts">
-                                                                        <img src="/assets/images/elementor/elementor64.png" alt="" className="elementorspricing keyframe3" />
+                                                                        <img src="/assets/images/elementor/elementor64.webp" alt="" className="elementorspricing keyframe3" />
                                                                         <h1 className="font-48 font-lora weight-600 color lineh-52 ts">$399
                                                                         </h1><span className="font-16 font-ks lineh-16 weight-500 colorhp3">/Per
                                                                             Annual</span>

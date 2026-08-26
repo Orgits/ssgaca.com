@@ -28,7 +28,7 @@ export default function Cta1() {
                                         industries and legal domains. You can trust in our expertise and dedication to achieving
                                         the best possible outcomes for you.”</p>
                                     <div className="cta4-manarea margin-t40">
-                                        <img src="/assets/images/sectionimg/ctaman.png" alt="" />
+                                        <img src="/assets/images/sectionimg/ctaman.webp" alt="" />
                                         <div className="cta4-mantext">
                                             <h1 className="font-24 font-lora weight-600 lineh-24 color margin-b">Alex-David Luis
                                             </h1>
@@ -42,7 +42,7 @@ export default function Cta1() {
                                         industries and legal domains. You can trust in our expertise and dedication to achieving
                                         the best possible outcomes for you.”</p>
                                     <div className="cta4-manarea margin-t40">
-                                        <img src="/assets/images/sectionimg/ctaman.png" alt="" />
+                                        <img src="/assets/images/sectionimg/ctaman.webp" alt="" />
                                         <div className="cta4-mantext">
                                             <h1 className="font-24 font-lora weight-600 lineh-24 color margin-b">Alex-David Luis
                                             </h1>
@@ -56,7 +56,7 @@ export default function Cta1() {
                                         industries and legal domains. You can trust in our expertise and dedication to achieving
                                         the best possible outcomes for you.”</p>
                                     <div className="cta4-manarea margin-t40">
-                                        <img src="/assets/images/sectionimg/ctaman.png" alt="" />
+                                        <img src="/assets/images/sectionimg/ctaman.webp" alt="" />
                                         <div className="cta4-mantext">
                                             <h1 className="font-24 font-lora weight-600 lineh-24 color margin-b">Alex-David Luis
                                             </h1>
@@ -70,7 +70,7 @@ export default function Cta1() {
                                         industries and legal domains. You can trust in our expertise and dedication to achieving
                                         the best possible outcomes for you.”</p>
                                     <div className="cta4-manarea margin-t40">
-                                        <img src="/assets/images/sectionimg/ctaman.png" alt="" />
+                                        <img src="/assets/images/sectionimg/ctaman.webp" alt="" />
                                         <div className="cta4-mantext">
                                             <h1 className="font-24 font-lora weight-600 lineh-24 color margin-b">Alex-David Luis
                                             </h1>

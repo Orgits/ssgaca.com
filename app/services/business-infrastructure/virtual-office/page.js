@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["Virtual Office", "Business Address", "Company Registration Address", "GST Registration", "Mail Handling", "Meeting Rooms", "Remote Work"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/business-infrastructure/virtual-office", siteName: "SSGA CAs", title: "Virtual Office Services | SSGA CAs", description: "Professional business address and office services without physical space costs.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/business-infrastructure/virtual-office", siteName: "SSGA CAs", title: "Virtual Office Services | SSGA CAs", description: "Professional business address and office services without physical space costs.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Virtual Office Services | SSGA CAs", description: "Professional business address and office services without physical space costs.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -17,12 +17,12 @@ const siblingServices = [
 ]
 
 const relatedCategories = [
-    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img1.png" },
-    { name: "Accounting & Finance", href: "/services/accounting-finance", image: "/assets/images/sectionimg/servicev1img2.png" },
-    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img3.png" },
-    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img4.png" },
-    { name: "Audit & Assurance", href: "/services/audit-assurance", image: "/assets/images/sectionimg/servicev1img1.png" },
-    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.png" },
+    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img1.webp" },
+    { name: "Accounting & Finance", href: "/services/accounting-finance", image: "/assets/images/sectionimg/servicev1img2.webp" },
+    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img3.webp" },
+    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img4.webp" },
+    { name: "Audit & Assurance", href: "/services/audit-assurance", image: "/assets/images/sectionimg/servicev1img1.webp" },
+    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.webp" },
 ]
 
 const faqs = [
@@ -57,7 +57,7 @@ export default function VirtualOfficePage() {
                         breadcrumbTitle="Virtual Office Services"
                         mainTitle="Virtual Office Services"
                         mainDescription="In today's digital world, businesses no longer need a physical office to establish their presence. A Virtual Office allows you to register your company at a premium business address, access essential office facilities, and stay compliant — without the high costs of renting or maintaining physical space."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Premium Business Address – Use our address for company registration, GST, ROC, and mailing purposes",
                             "Mail Handling & Forwarding – Receive, manage, and forward important business correspondence",

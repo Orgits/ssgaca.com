@@ -73,7 +73,7 @@ export default function Testimonial7() {
                             <Swiper {...swiperOptions} className="testimonial7-carousel-area owl-carousel">
                                 <SwiperSlide className="textimonial7-carousel">
                                     <div className="testimonialimagesauthor7">
-                                        <img src="/assets/images/icons/quito3.png" alt="" />
+                                        <img src="/assets/images/icons/quito3.webp" alt="" />
                                     </div>
                                     <ul>
                                         <li className="color-24"><i className="fa-solid fa-star" /></li>
@@ -89,7 +89,7 @@ export default function Testimonial7() {
                                     <div className="border7" />
                                     <div className="testimonialmans">
                                         <div className="img-textimonial">
-                                            <img src="/assets/images/sectionimg/testimonial7-1img.png" alt="" />
+                                            <img src="/assets/images/sectionimg/testimonial7-1img.webp" alt="" />
                                         </div>
                                         <div className="img-testimonial">
                                             <Link href="#" className="font-18 lineh-18 weight-600 color-h7 font-ks margin-b11 d-inline-block">Alesha
@@ -100,7 +100,7 @@ export default function Testimonial7() {
                                 </SwiperSlide>
                                 <SwiperSlide className="textimonial7-carousel">
                                     <div className="testimonialimagesauthor7">
-                                        <img src="/assets/images/icons/quito3.png" alt="" />
+                                        <img src="/assets/images/icons/quito3.webp" alt="" />
                                     </div>
                                     <ul>
                                         <li className="color-24"><i className="fa-solid fa-star" /></li>
@@ -116,7 +116,7 @@ export default function Testimonial7() {
                                     <div className="border7" />
                                     <div className="testimonialmans">
                                         <div className="img-textimonial">
-                                            <img src="/assets/images/sectionimg/testimonial7-2img.png" alt="" />
+                                            <img src="/assets/images/sectionimg/testimonial7-2img.webp" alt="" />
                                         </div>
                                         <div className="img-testimonial">
                                             <Link href="#" className="font-18 lineh-18 weight-600 color-h7 font-ks margin-b11 d-inline-block">Robert
@@ -127,7 +127,7 @@ export default function Testimonial7() {
                                 </SwiperSlide>
                                 <SwiperSlide className="textimonial7-carousel">
                                     <div className="testimonialimagesauthor7">
-                                        <img src="/assets/images/icons/quito3.png" alt="" />
+                                        <img src="/assets/images/icons/quito3.webp" alt="" />
                                     </div>
                                     <ul>
                                         <li className="color-24"><i className="fa-solid fa-star" /></li>
@@ -143,7 +143,7 @@ export default function Testimonial7() {
                                     <div className="border7" />
                                     <div className="testimonialmans">
                                         <div className="img-textimonial">
-                                            <img src="/assets/images/sectionimg/testimonial7-1img.png" alt="" />
+                                            <img src="/assets/images/sectionimg/testimonial7-1img.webp" alt="" />
                                         </div>
                                         <div className="img-testimonial">
                                             <Link href="#" className="font-18 lineh-18 weight-600 color-h7 font-ks margin-b11 d-inline-block">Alesha
@@ -154,7 +154,7 @@ export default function Testimonial7() {
                                 </SwiperSlide>
                                 <SwiperSlide className="textimonial7-carousel">
                                     <div className="testimonialimagesauthor7">
-                                        <img src="/assets/images/icons/quito3.png" alt="" />
+                                        <img src="/assets/images/icons/quito3.webp" alt="" />
                                     </div>
                                     <ul>
                                         <li className="color-24"><i className="fa-solid fa-star" /></li>
@@ -170,7 +170,7 @@ export default function Testimonial7() {
                                     <div className="border7" />
                                     <div className="testimonialmans">
                                         <div className="img-textimonial">
-                                            <img src="/assets/images/sectionimg/testimonial7-2img.png" alt="" />
+                                            <img src="/assets/images/sectionimg/testimonial7-2img.webp" alt="" />
                                         </div>
                                         <div className="img-testimonial">
                                             <Link href="#" className="font-18 lineh-18 weight-600 color-h7 font-ks margin-b11 d-inline-block">Robert
@@ -181,7 +181,7 @@ export default function Testimonial7() {
                                 </SwiperSlide>
                                 <SwiperSlide className="textimonial7-carousel">
                                     <div className="testimonialimagesauthor7">
-                                        <img src="/assets/images/icons/quito3.png" alt="" />
+                                        <img src="/assets/images/icons/quito3.webp" alt="" />
                                     </div>
                                     <ul>
                                         <li className="color-24"><i className="fa-solid fa-star" /></li>
@@ -197,7 +197,7 @@ export default function Testimonial7() {
                                     <div className="border7" />
                                     <div className="testimonialmans">
                                         <div className="img-textimonial">
-                                            <img src="/assets/images/sectionimg/testimonial7-1img.png" alt="" />
+                                            <img src="/assets/images/sectionimg/testimonial7-1img.webp" alt="" />
                                         </div>
                                         <div className="img-testimonial">
                                             <Link href="#" className="font-18 lineh-18 weight-600 color-h7 font-ks margin-b11 d-inline-block">Alesha
@@ -208,7 +208,7 @@ export default function Testimonial7() {
                                 </SwiperSlide>
                                 <SwiperSlide className="textimonial7-carousel">
                                     <div className="testimonialimagesauthor7">
-                                        <img src="/assets/images/icons/quito3.png" alt="" />
+                                        <img src="/assets/images/icons/quito3.webp" alt="" />
                                     </div>
                                     <ul>
                                         <li className="color-24"><i className="fa-solid fa-star" /></li>
@@ -224,7 +224,7 @@ export default function Testimonial7() {
                                     <div className="border7" />
                                     <div className="testimonialmans">
                                         <div className="img-textimonial">
-                                            <img src="/assets/images/sectionimg/testimonial7-2img.png" alt="" />
+                                            <img src="/assets/images/sectionimg/testimonial7-2img.webp" alt="" />
                                         </div>
                                         <div className="img-testimonial">
                                             <Link href="#" className="font-18 lineh-18 weight-600 color-h7 font-ks margin-b11 d-inline-block">Robert
@@ -235,7 +235,7 @@ export default function Testimonial7() {
                                 </SwiperSlide>
                                 <SwiperSlide className="textimonial7-carousel">
                                     <div className="testimonialimagesauthor7">
-                                        <img src="/assets/images/icons/quito3.png" alt="" />
+                                        <img src="/assets/images/icons/quito3.webp" alt="" />
                                     </div>
                                     <ul>
                                         <li className="color-24"><i className="fa-solid fa-star" /></li>
@@ -251,7 +251,7 @@ export default function Testimonial7() {
                                     <div className="border7" />
                                     <div className="testimonialmans">
                                         <div className="img-textimonial">
-                                            <img src="/assets/images/sectionimg/testimonial7-2img.png" alt="" />
+                                            <img src="/assets/images/sectionimg/testimonial7-2img.webp" alt="" />
                                         </div>
                                         <div className="img-testimonial">
                                             <Link href="#" className="font-18 lineh-18 weight-600 color-h7 font-ks margin-b11 d-inline-block">Alesha

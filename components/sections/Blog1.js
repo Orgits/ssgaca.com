@@ -21,11 +21,11 @@ export default function Blog1() {
                         <div className="col-lg-6" data-aos="fade-up" data-aos-duration={1000}>
                             <div className="blog5-author5">
                                 <div className="blog5-imag5">
-                                    <img src="/assets/images/sectionimg/blog7.png" alt="" />
+                                    <img src="/assets/images/sectionimg/blog7.webp" alt="" />
                                 </div>
                                 <div className="blog-auhtor-text">
                                     <div className="blog-author-flex">
-                                        <img src="/assets/images/icons/email6.png" alt="" />
+                                        <img src="/assets/images/icons/email6.webp" alt="" />
                                         <Link href="#">
                                             <p className="font-outfit font-16 lineh-26 weight-500 color-17">13 May 2023</p>
                                         </Link>
@@ -43,11 +43,11 @@ export default function Blog1() {
                         <div className="col-lg-6" data-aos="fade-up" data-aos-duration={1200}>
                             <div className="blog5-author5">
                                 <div className="blog5-imag5">
-                                    <img src="/assets/images/sectionimg/blog8.png" alt="" />
+                                    <img src="/assets/images/sectionimg/blog8.webp" alt="" />
                                 </div>
                                 <div className="blog-auhtor-text">
                                     <div className="blog-author-flex">
-                                        <img src="/assets/images/icons/email6.png" alt="" />
+                                        <img src="/assets/images/icons/email6.webp" alt="" />
                                         <Link href="#">
                                             <p className="font-outfit font-16 lineh-26 weight-500 color-17">13 May 2023</p>
                                         </Link>

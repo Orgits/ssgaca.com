@@ -7,7 +7,7 @@ export const metadata = {
     openGraph: {
         type: "website",
         locale: "en_IN",
-        url: "https://ssgacas.com/services/audit-assurance",
+        url: "https://ssgaca.com/services/audit-assurance",
         siteName: "SSGA CAs",
         title: "Audit & Assurance Services | SSGA CAs",
         description: "Independent, reliable, and value-adding audit services that go beyond compliance.",

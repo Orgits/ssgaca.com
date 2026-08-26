@@ -21,11 +21,11 @@ export default function Blog10() {
                         <div className="col-lg-6" data-aos="zoom-out" data-aos-duration={800} data-aos-easing="linear">
                             <div className="auhtor-blog10">
                                 <div className="auhtorblogimg">
-                                    <img src="/assets/images/sectionimg/authorblog1.png" alt="" className="blogauhtor" />
+                                    <img src="/assets/images/sectionimg/authorblog1.webp" alt="" className="blogauhtor" />
                                 </div>
                                 <div className="autherblog-textarea">
                                     <div className="blog1-text">
-                                        <img src="/assets/images/icons/vector1.png" alt="" className="ts" />
+                                        <img src="/assets/images/icons/vector1.webp" alt="" className="ts" />
                                         <Link href="#" className="color-h7">
                                             <p className="font-ks font-16 weight-500 color-h7 lineh-26 ts">02 Nov 2023</p>
                                         </Link>
@@ -45,13 +45,13 @@ export default function Blog10() {
                                 <div className="row align-items-center">
                                     <div className="col-lg-6">
                                         <div className="blog-divided1 margin-b20">
-                                            <img src="/assets/images/sectionimg/authorblog2.png" alt="" className=" w-100 h-100" />
+                                            <img src="/assets/images/sectionimg/authorblog2.webp" alt="" className=" w-100 h-100" />
                                         </div>
                                     </div>
                                     <div className="col-lg-6" data-aos="fade-left" data-aos-duration={1200}>
                                         <div className="blog-divided1-text margin-b20">
                                             <div className="blog1-text margin-b20">
-                                                <img src="/assets/images/icons/vector1.png" alt="" className="ts" />
+                                                <img src="/assets/images/icons/vector1.webp" alt="" className="ts" />
                                                 <Link href="#" className="color-h7">
                                                     <p className="font-ks font-16 weight-500 color-h7 lineh-26 ts">02 Nov 2023</p>
                                                 </Link>
@@ -63,13 +63,13 @@ export default function Blog10() {
                                     </div>
                                     <div className="col-lg-6" data-aos="fade-left" data-aos-duration={1000}>
                                         <div className="blog-divided1 margin-b20">
-                                            <img src="/assets/images/sectionimg/authorblog3.png" alt="" className=" w-100 h-100" />
+                                            <img src="/assets/images/sectionimg/authorblog3.webp" alt="" className=" w-100 h-100" />
                                         </div>
                                     </div>
                                     <div className="col-lg-6" data-aos="fade-left" data-aos-duration={1200}>
                                         <div className="blog-divided1-text margin-b20">
                                             <div className="blog1-text margin-b20">
-                                                <img src="/assets/images/icons/vector1.png" alt="" className="ts" />
+                                                <img src="/assets/images/icons/vector1.webp" alt="" className="ts" />
                                                 <Link href="#" className="color-h7">
                                                     <p className="font-ks font-16 weight-500 color-h7 lineh-26 ts">02 Nov 2023</p>
                                                 </Link>
@@ -81,13 +81,13 @@ export default function Blog10() {
                                     </div>
                                     <div className="col-lg-6" data-aos="fade-left" data-aos-duration={1000}>
                                         <div className="blog-divided1 margin-b20">
-                                            <img src="/assets/images/sectionimg/authorblog4.png" alt="" className=" w-100 h-100" />
+                                            <img src="/assets/images/sectionimg/authorblog4.webp" alt="" className=" w-100 h-100" />
                                         </div>
                                     </div>
                                     <div className="col-lg-6" data-aos="fade-left" data-aos-duration={1200}>
                                         <div className="blog-divided1-text margin-b20">
                                             <div className="blog1-text margin-b20">
-                                                <img src="/assets/images/icons/vector1.png" alt="" className="ts" />
+                                                <img src="/assets/images/icons/vector1.webp" alt="" className="ts" />
                                                 <Link href="#" className="color-h7">
                                                     <p className="font-ks font-16 weight-500 color-h7 lineh-26 ts">02 Nov 2023</p>
                                                 </Link>

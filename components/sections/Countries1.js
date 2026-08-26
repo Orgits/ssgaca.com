@@ -49,7 +49,7 @@ export default function Countries1() {
                                                 <div className="col-lg-3 col-md-6">
                                                     <div className="countries-placearea text-center">
                                                         <div className="countriesfirstimg">
-                                                            <img src="/assets/images/sectionimg/countriesimg1.png" alt="" />
+                                                            <img src="/assets/images/sectionimg/countriesimg1.webp" alt="" />
                                                         </div>
                                                         <div className="countries-placeauhtor">
                                                             <Link href="/servicemiddle" className="font-outfit font-20 lineh-24 weight-500 colorhp11 d-inline-block margin-b ts">United
@@ -61,14 +61,14 @@ export default function Countries1() {
                                                                 More <span className="ts"><i className="fa-solid fa-arrow-right" /></span></Link>
                                                         </div>
                                                         <div className="flagsarea">
-                                                            <img src="/assets/images/sectionimg/flag1.png" alt="" className="flags1" />
+                                                            <img src="/assets/images/sectionimg/flag1.webp" alt="" className="flags1" />
                                                         </div>
                                                     </div>
                                                 </div>
                                                 <div className="col-lg-3 col-md-6">
                                                     <div className="countries-placearea text-center">
                                                         <div className="countriesfirstimg">
-                                                            <img src="/assets/images/sectionimg/countriesimg2.png" alt="" />
+                                                            <img src="/assets/images/sectionimg/countriesimg2.webp" alt="" />
                                                         </div>
                                                         <div className="countries-placeauhtor">
                                                             <Link href="/servicemiddle" className="font-outfit font-20 lineh-24 weight-500 colorhp11 d-inline-block margin-b ts">Afghanistan</Link>
@@ -79,14 +79,14 @@ export default function Countries1() {
                                                                 More <span className="ts"><i className="fa-solid fa-arrow-right" /></span></Link>
                                                         </div>
                                                         <div className="flagsarea">
-                                                            <img src="/assets/images/sectionimg/flag2.png" alt="" className="flags1" />
+                                                            <img src="/assets/images/sectionimg/flag2.webp" alt="" className="flags1" />
                                                         </div>
                                                     </div>
                                                 </div>
                                                 <div className="col-lg-3 col-md-6">
                                                     <div className="countries-placearea text-center">
                                                         <div className="countriesfirstimg">
-                                                            <img src="/assets/images/sectionimg/countriesimg3.png" alt="" />
+                                                            <img src="/assets/images/sectionimg/countriesimg3.webp" alt="" />
                                                         </div>
                                                         <div className="countries-placeauhtor">
                                                             <Link href="/servicemiddle" className="font-outfit font-20 lineh-24 weight-500 colorhp11 d-inline-block margin-b ts">India</Link>
@@ -97,14 +97,14 @@ export default function Countries1() {
                                                                 More <span className="ts"><i className="fa-solid fa-arrow-right" /></span></Link>
                                                         </div>
                                                         <div className="flagsarea">
-                                                            <img src="/assets/images/sectionimg/flag3.png" alt="" className="flags1" />
+                                                            <img src="/assets/images/sectionimg/flag3.webp" alt="" className="flags1" />
                                                         </div>
                                                     </div>
                                                 </div>
                                                 <div className="col-lg-3 col-md-6">
                                                     <div className="countries-placearea text-center">
                                                         <div className="countriesfirstimg">
-                                                            <img src="/assets/images/sectionimg/countriesimg4.png" alt="" />
+                                                            <img src="/assets/images/sectionimg/countriesimg4.webp" alt="" />
                                                         </div>
                                                         <div className="countries-placeauhtor">
                                                             <Link href="/servicemiddle" className="font-outfit font-20 lineh-24 weight-500 colorhp11 d-inline-block margin-b ts">Portugal</Link>
@@ -115,14 +115,14 @@ export default function Countries1() {
                                                                 More <span className="ts"><i className="fa-solid fa-arrow-right" /></span></Link>
                                                         </div>
                                                         <div className="flagsarea">
-                                                            <img src="/assets/images/sectionimg/flag4.png" alt="" className="flags1" />
+                                                            <img src="/assets/images/sectionimg/flag4.webp" alt="" className="flags1" />
                                                         </div>
                                                     </div>
                                                 </div>
                                                 <div className="col-lg-3 col-md-6">
                                                     <div className="countries-placearea text-center">
                                                         <div className="countriesfirstimg">
-                                                            <img src="/assets/images/sectionimg/countriesimg5.png" alt="" />
+                                                            <img src="/assets/images/sectionimg/countriesimg5.webp" alt="" />
                                                         </div>
                                                         <div className="countries-placeauhtor">
                                                             <Link href="/servicemiddle" className="font-outfit font-20 lineh-24 weight-500 colorhp11 d-inline-block margin-b ts">South
@@ -134,14 +134,14 @@ export default function Countries1() {
                                                                 More <span className="ts"><i className="fa-solid fa-arrow-right" /></span></Link>
                                                         </div>
                                                         <div className="flagsarea">
-                                                            <img src="/assets/images/sectionimg/flag5.png" alt="" className="flags1" />
+                                                            <img src="/assets/images/sectionimg/flag5.webp" alt="" className="flags1" />
                                                         </div>
                                                     </div>
                                                 </div>
                                                 <div className="col-lg-3 col-md-6">
                                                     <div className="countries-placearea text-center">
                                                         <div className="countriesfirstimg">
-                                                            <img src="/assets/images/sectionimg/countriesimg6.png" alt="" />
+                                                            <img src="/assets/images/sectionimg/countriesimg6.webp" alt="" />
                                                         </div>
                                                         <div className="countries-placeauhtor">
                                                             <Link href="/servicemiddle" className="font-outfit font-20 lineh-24 weight-500 colorhp11 d-inline-block margin-b ts">Argentina</Link>
@@ -152,14 +152,14 @@ export default function Countries1() {
                                                                 More <span className="ts"><i className="fa-solid fa-arrow-right" /></span></Link>
                                                         </div>
                                                         <div className="flagsarea">
-                                                            <img src="/assets/images/sectionimg/flag6.png" alt="" className="flags1" />
+                                                            <img src="/assets/images/sectionimg/flag6.webp" alt="" className="flags1" />
                                                         </div>
                                                     </div>
                                                 </div>
                                                 <div className="col-lg-3 col-md-6">
                                                     <div className="countries-placearea text-center">
                                                         <div className="countriesfirstimg">
-                                                            <img src="/assets/images/sectionimg/countriesimg7.png" alt="" />
+                                                            <img src="/assets/images/sectionimg/countriesimg7.webp" alt="" />
                                                         </div>
                                                         <div className="countries-placeauhtor">
                                                             <Link href="/servicemiddle" className="font-outfit font-20 lineh-24 weight-500 colorhp11 d-inline-block margin-b ts">Brazil</Link>
@@ -170,14 +170,14 @@ export default function Countries1() {
                                                                 More <span className="ts"><i className="fa-solid fa-arrow-right" /></span></Link>
                                                         </div>
                                                         <div className="flagsarea">
-                                                            <img src="/assets/images/sectionimg/flag7.png" alt="" className="flags1" />
+                                                            <img src="/assets/images/sectionimg/flag7.webp" alt="" className="flags1" />
                                                         </div>
                                                     </div>
                                                 </div>
                                                 <div className="col-lg-3 col-md-6">
                                                     <div className="countries-placearea text-center">
                                                         <div className="countriesfirstimg">
-                                                            <img src="/assets/images/sectionimg/countriesimg8.png" alt="" />
+                                                            <img src="/assets/images/sectionimg/countriesimg8.webp" alt="" />
                                                         </div>
                                                         <div className="countries-placeauhtor">
                                                             <Link href="/servicemiddle" className="font-outfit font-20 lineh-24 weight-500 colorhp11 d-inline-block margin-b ts">Saudi
@@ -189,7 +189,7 @@ export default function Countries1() {
                                                                 More <span className="ts"><i className="fa-solid fa-arrow-right" /></span></Link>
                                                         </div>
                                                         <div className="flagsarea">
-                                                            <img src="/assets/images/sectionimg/flag8.png" alt="" className="flags1" />
+                                                            <img src="/assets/images/sectionimg/flag8.webp" alt="" className="flags1" />
                                                         </div>
                                                     </div>
                                                 </div>
@@ -202,7 +202,7 @@ export default function Countries1() {
                                                 <div className="col-lg-3 col-md-6">
                                                     <div className="countries-placearea text-center">
                                                         <div className="countriesfirstimg">
-                                                            <img src="/assets/images/sectionimg/countriesimg2.png" alt="" />
+                                                            <img src="/assets/images/sectionimg/countriesimg2.webp" alt="" />
                                                         </div>
                                                         <div className="countries-placeauhtor">
                                                             <Link href="/servicemiddle" className="font-outfit font-20 lineh-24 weight-500 colorhp11 d-inline-block margin-b ts">Afghanistan</Link>
@@ -213,14 +213,14 @@ export default function Countries1() {
                                                                 More <span className="ts"><i className="fa-solid fa-arrow-right" /></span></Link>
                                                         </div>
                                                         <div className="flagsarea">
-                                                            <img src="/assets/images/sectionimg/flag2.png" alt="" className="flags1" />
+                                                            <img src="/assets/images/sectionimg/flag2.webp" alt="" className="flags1" />
                                                         </div>
                                                     </div>
                                                 </div>
                                                 <div className="col-lg-3 col-md-6">
                                                     <div className="countries-placearea text-center">
                                                         <div className="countriesfirstimg">
-                                                            <img src="/assets/images/sectionimg/countriesimg3.png" alt="" />
+                                                            <img src="/assets/images/sectionimg/countriesimg3.webp" alt="" />
                                                         </div>
                                                         <div className="countries-placeauhtor">
                                                             <Link href="/servicemiddle" className="font-outfit font-20 lineh-24 weight-500 colorhp11 d-inline-block margin-b ts">India</Link>
@@ -231,14 +231,14 @@ export default function Countries1() {
                                                                 More <span className="ts"><i className="fa-solid fa-arrow-right" /></span></Link>
                                                         </div>
                                                         <div className="flagsarea">
-                                                            <img src="/assets/images/sectionimg/flag3.png" alt="" className="flags1" />
+                                                            <img src="/assets/images/sectionimg/flag3.webp" alt="" className="flags1" />
                                                         </div>
                                                     </div>
                                                 </div>
                                                 <div className="col-lg-3 col-md-6">
                                                     <div className="countries-placearea text-center">
                                                         <div className="countriesfirstimg">
-                                                            <img src="/assets/images/sectionimg/countriesimg8.png" alt="" />
+                                                            <img src="/assets/images/sectionimg/countriesimg8.webp" alt="" />
                                                         </div>
                                                         <div className="countries-placeauhtor">
                                                             <Link href="/servicemiddle" className="font-outfit font-20 lineh-24 weight-500 colorhp11 d-inline-block margin-b ts">Saudi
@@ -250,7 +250,7 @@ export default function Countries1() {
                                                                 More <span className="ts"><i className="fa-solid fa-arrow-right" /></span></Link>
                                                         </div>
                                                         <div className="flagsarea">
-                                                            <img src="/assets/images/sectionimg/flag8.png" alt="" className="flags1" />
+                                                            <img src="/assets/images/sectionimg/flag8.webp" alt="" className="flags1" />
                                                         </div>
                                                     </div>
                                                 </div>
@@ -262,7 +262,7 @@ export default function Countries1() {
                                             <div className="col-lg-3 col-md-6">
                                                 <div className="countries-placearea text-center">
                                                     <div className="countriesfirstimg">
-                                                        <img src="/assets/images/sectionimg/countriesimg4.png" alt="" />
+                                                        <img src="/assets/images/sectionimg/countriesimg4.webp" alt="" />
                                                     </div>
                                                     <div className="countries-placeauhtor">
                                                         <Link href="/servicemiddle" className="font-outfit font-20 lineh-24 weight-500 colorhp11 d-inline-block margin-b ts">Portugal</Link>
@@ -272,7 +272,7 @@ export default function Countries1() {
                                                             More <span className="ts"><i className="fa-solid fa-arrow-right" /></span></Link>
                                                     </div>
                                                     <div className="flagsarea">
-                                                        <img src="/assets/images/sectionimg/flag4.png" alt="" className="flags1" />
+                                                        <img src="/assets/images/sectionimg/flag4.webp" alt="" className="flags1" />
                                                     </div>
                                                 </div>
                                             </div>
@@ -284,7 +284,7 @@ export default function Countries1() {
                                                 <div className="col-lg-3 col-md-6">
                                                     <div className="countries-placearea text-center">
                                                         <div className="countriesfirstimg">
-                                                            <img src="/assets/images/sectionimg/countriesimg6.png" alt="" />
+                                                            <img src="/assets/images/sectionimg/countriesimg6.webp" alt="" />
                                                         </div>
                                                         <div className="countries-placeauhtor">
                                                             <Link href="/servicemiddle" className="font-outfit font-20 lineh-24 weight-500 colorhp11 d-inline-block margin-b ts">Argentina</Link>
@@ -295,14 +295,14 @@ export default function Countries1() {
                                                                 More <span className="ts"><i className="fa-solid fa-arrow-right" /></span></Link>
                                                         </div>
                                                         <div className="flagsarea">
-                                                            <img src="/assets/images/sectionimg/flag6.png" alt="" className="flags1" />
+                                                            <img src="/assets/images/sectionimg/flag6.webp" alt="" className="flags1" />
                                                         </div>
                                                     </div>
                                                 </div>
                                                 <div className="col-lg-3 col-md-6">
                                                     <div className="countries-placearea text-center">
                                                         <div className="countriesfirstimg">
-                                                            <img src="/assets/images/sectionimg/countriesimg7.png" alt="" />
+                                                            <img src="/assets/images/sectionimg/countriesimg7.webp" alt="" />
                                                         </div>
                                                         <div className="countries-placeauhtor">
                                                             <Link href="/servicemiddle" className="font-outfit font-20 lineh-24 weight-500 colorhp11 d-inline-block margin-b ts">Brazil</Link>
@@ -313,14 +313,14 @@ export default function Countries1() {
                                                                 More <span className="ts"><i className="fa-solid fa-arrow-right" /></span></Link>
                                                         </div>
                                                         <div className="flagsarea">
-                                                            <img src="/assets/images/sectionimg/flag7.png" alt="" className="flags1" />
+                                                            <img src="/assets/images/sectionimg/flag7.webp" alt="" className="flags1" />
                                                         </div>
                                                     </div>
                                                 </div>
                                                 <div className="col-lg-3 col-md-6">
                                                     <div className="countries-placearea text-center">
                                                         <div className="countriesfirstimg">
-                                                            <img src="/assets/images/sectionimg/countriesimg5.png" alt="" />
+                                                            <img src="/assets/images/sectionimg/countriesimg5.webp" alt="" />
                                                         </div>
                                                         <div className="countries-placeauhtor">
                                                             <Link href="/servicemiddle" className="font-outfit font-20 lineh-24 weight-500 colorhp11 d-inline-block margin-b ts">South
@@ -332,7 +332,7 @@ export default function Countries1() {
                                                                 More <span className="ts"><i className="fa-solid fa-arrow-right" /></span></Link>
                                                         </div>
                                                         <div className="flagsarea">
-                                                            <img src="/assets/images/sectionimg/flag5.png" alt="" className="flags1" />
+                                                            <img src="/assets/images/sectionimg/flag5.webp" alt="" className="flags1" />
                                                         </div>
                                                     </div>
                                                 </div>
@@ -345,7 +345,7 @@ export default function Countries1() {
                                                 <div className="col-lg-3 col-md-6">
                                                     <div className="countries-placearea text-center">
                                                         <div className="countriesfirstimg">
-                                                            <img src="/assets/images/sectionimg/countriesimg1.png" alt="" />
+                                                            <img src="/assets/images/sectionimg/countriesimg1.webp" alt="" />
                                                         </div>
                                                         <div className="countries-placeauhtor">
                                                             <Link href="/servicemiddle" className="font-outfit font-20 lineh-24 weight-500 colorhp11 d-inline-block margin-b ts">United
@@ -357,14 +357,14 @@ export default function Countries1() {
                                                                 More <span className="ts"><i className="fa-solid fa-arrow-right" /></span></Link>
                                                         </div>
                                                         <div className="flagsarea">
-                                                            <img src="/assets/images/sectionimg/flag1.png" alt="" className="flags1" />
+                                                            <img src="/assets/images/sectionimg/flag1.webp" alt="" className="flags1" />
                                                         </div>
                                                     </div>
                                                 </div>
                                                 <div className="col-lg-3 col-md-6">
                                                     <div className="countries-placearea text-center">
                                                         <div className="countriesfirstimg">
-                                                            <img src="/assets/images/sectionimg/countriesimg5.png" alt="" />
+                                                            <img src="/assets/images/sectionimg/countriesimg5.webp" alt="" />
                                                         </div>
                                                         <div className="countries-placeauhtor">
                                                             <Link href="/servicemiddle" className="font-outfit font-20 lineh-24 weight-500 colorhp11 d-inline-block margin-b ts">South
@@ -376,7 +376,7 @@ export default function Countries1() {
                                                                 More <span className="ts"><i className="fa-solid fa-arrow-right" /></span></Link>
                                                         </div>
                                                         <div className="flagsarea">
-                                                            <img src="/assets/images/sectionimg/flag5.png" alt="" className="flags1" />
+                                                            <img src="/assets/images/sectionimg/flag5.webp" alt="" className="flags1" />
                                                         </div>
                                                     </div>
                                                 </div>
@@ -389,7 +389,7 @@ export default function Countries1() {
                                                 <div className="col-lg-3 col-md-6">
                                                     <div className="countries-placearea text-center">
                                                         <div className="countriesfirstimg">
-                                                            <img src="/assets/images/sectionimg/countriesimg1.png" alt="" />
+                                                            <img src="/assets/images/sectionimg/countriesimg1.webp" alt="" />
                                                         </div>
                                                         <div className="countries-placeauhtor">
                                                             <Link href="/servicemiddle" className="font-outfit font-20 lineh-24 weight-500 colorhp11 d-inline-block margin-b ts">United
@@ -401,14 +401,14 @@ export default function Countries1() {
                                                                 More <span className="ts"><i className="fa-solid fa-arrow-right" /></span></Link>
                                                         </div>
                                                         <div className="flagsarea">
-                                                            <img src="/assets/images/sectionimg/flag1.png" alt="" className="flags1" />
+                                                            <img src="/assets/images/sectionimg/flag1.webp" alt="" className="flags1" />
                                                         </div>
                                                     </div>
                                                 </div>
                                                 <div className="col-lg-3 col-md-6">
                                                     <div className="countries-placearea text-center">
                                                         <div className="countriesfirstimg">
-                                                            <img src="/assets/images/sectionimg/countriesimg5.png" alt="" />
+                                                            <img src="/assets/images/sectionimg/countriesimg5.webp" alt="" />
                                                         </div>
                                                         <div className="countries-placeauhtor">
                                                             <Link href="/servicemiddle" className="font-outfit font-20 lineh-24 weight-500 colorhp11 d-inline-block margin-b ts">South
@@ -420,7 +420,7 @@ export default function Countries1() {
                                                                 More <span className="ts"><i className="fa-solid fa-arrow-right" /></span></Link>
                                                         </div>
                                                         <div className="flagsarea">
-                                                            <img src="/assets/images/sectionimg/flag5.png" alt="" className="flags1" />
+                                                            <img src="/assets/images/sectionimg/flag5.webp" alt="" className="flags1" />
                                                         </div>
                                                     </div>
                                                 </div>
@@ -433,7 +433,7 @@ export default function Countries1() {
                                                 <div className="col-lg-3 col-md-6">
                                                     <div className="countries-placearea text-center">
                                                         <div className="countriesfirstimg">
-                                                            <img src="/assets/images/sectionimg/countriesimg7.png" alt="" />
+                                                            <img src="/assets/images/sectionimg/countriesimg7.webp" alt="" />
                                                         </div>
                                                         <div className="countries-placeauhtor">
                                                             <Link href="/servicemiddle" className="font-outfit font-20 lineh-24 weight-500 colorhp11 d-inline-block margin-b ts">Brazil</Link>
@@ -444,14 +444,14 @@ export default function Countries1() {
                                                                 More <span className="ts"><i className="fa-solid fa-arrow-right" /></span></Link>
                                                         </div>
                                                         <div className="flagsarea">
-                                                            <img src="/assets/images/sectionimg/flag7.png" alt="" className="flags1" />
+                                                            <img src="/assets/images/sectionimg/flag7.webp" alt="" className="flags1" />
                                                         </div>
                                                     </div>
                                                 </div>
                                                 <div className="col-lg-3 col-md-6">
                                                     <div className="countries-placearea text-center">
                                                         <div className="countriesfirstimg">
-                                                            <img src="/assets/images/sectionimg/countriesimg5.png" alt="" />
+                                                            <img src="/assets/images/sectionimg/countriesimg5.webp" alt="" />
                                                         </div>
                                                         <div className="countries-placeauhtor">
                                                             <Link href="/servicemiddle" className="font-outfit font-20 lineh-24 weight-500 colorhp11 d-inline-block margin-b ts">South
@@ -463,7 +463,7 @@ export default function Countries1() {
                                                                 More <span className="ts"><i className="fa-solid fa-arrow-right" /></span></Link>
                                                         </div>
                                                         <div className="flagsarea">
-                                                            <img src="/assets/images/sectionimg/flag5.png" alt="" className="flags1" />
+                                                            <img src="/assets/images/sectionimg/flag5.webp" alt="" className="flags1" />
                                                         </div>
                                                     </div>
                                                 </div>

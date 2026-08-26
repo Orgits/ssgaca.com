@@ -6,7 +6,7 @@ export default function Service3() {
         <>
 
             <div className="service-tax-area section-padding5">
-                <img src="/assets/images/elementor/elementor5.png" alt="" className="elementoe5" />
+                <img src="/assets/images/elementor/elementor5.webp" alt="" className="elementoe5" />
                 <div className="container">
                     <div className="row">
                         <div className="col-lg-12" data-aos="fade-down" data-aos-duration={800}>
@@ -23,7 +23,7 @@ export default function Service3() {
                         <div className="col-lg-4 col-md-6" data-aos="fade-down" data-aos-duration={1000}>
                             <div className="tax-consulting-box text-center">
                                 <div className="tax-box-area">
-                                    <img src="/assets/images/icons/tax-icon.png" alt="" />
+                                    <img src="/assets/images/icons/tax-icon.webp" alt="" />
                                 </div>
                                 <Link href="/servicemiddle">
                                     <h1 className="font-lora font-24 lineh-26 weight-600 color-17 margin-b">Tax Planning</h1>

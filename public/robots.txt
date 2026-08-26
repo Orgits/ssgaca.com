@@ -10,7 +10,7 @@ Disallow: /*.json$
 Disallow: /*.xml$
 
 # Sitemap
-Sitemap: https://ssgacas.com/sitemap.xml
+Sitemap: https://ssgaca.com/sitemap.xml
 
 # Host
-Host: https://ssgacas.com
+Host: https://ssgaca.com

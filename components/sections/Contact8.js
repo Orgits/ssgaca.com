@@ -5,7 +5,7 @@ export default function Contact8() {
         <>
 
             <div className="contact10-section-area section-padding5">
-                <img src="/assets/images/elementor/elementor62.png" alt="" className="elementors70" />
+                <img src="/assets/images/elementor/elementor62.webp" alt="" className="elementors70" />
                 <div className="container">
                     <div className="row">
                         <div className="col-lg-6 m-auto">
@@ -68,8 +68,8 @@ export default function Contact8() {
                         </div>
                         <div className="col-lg-6" data-aos="zoom-out" data-aos-duration={1400}>
                             <div className="contact10-images">
-                                <img src="/assets/images/sectionimg/contact10img.png" alt="" className="contact10img" />
-                                <img src="/assets/images/elementor/elementor17.png" alt="" className="elementors69 keyframe3" />
+                                <img src="/assets/images/sectionimg/contact10img.webp" alt="" className="contact10img" />
+                                <img src="/assets/images/elementor/elementor17.webp" alt="" className="elementors69 keyframe3" />
                             </div>
                         </div>
                     </div>

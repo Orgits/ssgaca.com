@@ -11,7 +11,7 @@ export default function Footer4() {
                                 <div className="row">
                                     <div className="col-lg-3">
                                         <div className="footer-3logo">
-                                            <img src="/assets/images/logo/logo6.png" alt="" />
+                                            <img src="/assets/images/logo/logo6.webp" alt="" />
                                             <p className="font-nunito font-16 lineh-26 color-26 margin-t margin-b24">Include any
                                                 additional information that may be relevant or helpful for visitors, such as
                                                 FAQs, pricing options, or service packages. Provide contact details.</p>
@@ -49,7 +49,7 @@ export default function Footer4() {
                                             <h1 className="font-20 lineh-20 font-lora weight-600 color-ni">Get in touch</h1>
                                             <div className="location-icon4 margin-t32">
                                                 <div className="image5">
-                                                    <img src="/assets/images/icons/email5.png" alt="" />
+                                                    <img src="/assets/images/icons/email5.webp" alt="" />
                                                 </div>
                                                 <Link href="/mailto:info@ssgaca.com" className="font-nunito font-16 lineh-24 weight-600 color-26">info@ssgaca.com</Link>
                                             </div>
@@ -93,8 +93,8 @@ export default function Footer4() {
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor16.png" alt="" className="elementor-1" />
-                <img src="/assets/images/elementor/elementor20.png" alt="" className="elementor-20" />
+                <img src="/assets/images/elementor/elementor16.webp" alt="" className="elementor-1" />
+                <img src="/assets/images/elementor/elementor20.webp" alt="" className="elementor-20" />
             </div>
 
         </>

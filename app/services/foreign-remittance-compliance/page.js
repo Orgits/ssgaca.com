@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["Foreign Remittance", "Form 15CA", "Form 15CB", "LRS", "FEMA Compliance", "RBI Guidelines", "TDS on Remittance"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/foreign-remittance-compliance", siteName: "SSGA CAs", title: "Foreign Remittance Compliance | SSGA CAs", description: "Ensure compliant, seamless, and tax-efficient foreign remittances.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/foreign-remittance-compliance", siteName: "SSGA CAs", title: "Foreign Remittance Compliance | SSGA CAs", description: "Ensure compliant, seamless, and tax-efficient foreign remittances.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Foreign Remittance Compliance | SSGA CAs", description: "Ensure compliant, seamless, and tax-efficient foreign remittances.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -43,7 +43,7 @@ export default function ForeignRemittanceCompliancePage() {
                         breadcrumbTitle="Foreign Remittance Compliance"
                         mainTitle="Foreign Remittance Compliance"
                         mainDescription="Every remittance from India is strictly regulated under FEMA and monitored by RBI. At SSGA CAs, we ensure your foreign remittances are compliant, seamless, and tax-efficient."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Form 15CA & 15CB Certification – Tax clearance certificates for remittances",
                             "Verification of TDS applicability on foreign payments",

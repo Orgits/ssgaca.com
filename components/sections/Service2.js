@@ -4,7 +4,7 @@ export default function Service2() {
     return (
         <>
             <div className="service2-section-areas section-padding8">
-                <img src="/assets/images/elementor/elementor9.png" alt="" className="elementoe5" />
+                <img src="/assets/images/elementor/elementor9.webp" alt="" className="elementoe5" />
                 <div className="container">
                     <div className="row">
                         <div className="col-lg-12" data-aos="fade-down" data-aos-duration={800}>
@@ -54,7 +54,7 @@ export default function Service2() {
                         <div className="col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration={1200} data-aos-easing="linear">
                             <div className="service-after-before">
                                 <div className="service2-icon">
-                                    <img src="/assets/images/icons/icon4.png" alt="Corporate & Secretarial Services" />
+                                    <img src="/assets/images/icons/icon4.webp" alt="Corporate & Secretarial Services" />
                                 </div>
                                 <Link href="/services/corporate-compliance">
                                     <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">Corporate & Secretarial Services</h1>
@@ -66,7 +66,7 @@ export default function Service2() {
                         <div className="col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration={1400} data-aos-easing="linear">
                             <div className="service-after-before">
                                 <div className="service2-icon">
-                                    <img src="/assets/images/icons/icon6.png" alt="Accounting, Payroll & Tax Filing" />
+                                    <img src="/assets/images/icons/icon6.webp" alt="Accounting, Payroll & Tax Filing" />
                                 </div>
                                 <Link href="/services/accounting-finance">
                                     <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">Accounting, Payroll & Tax Filing</h1>
@@ -84,7 +84,7 @@ export default function Service2() {
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor8.png" alt="" className="elementor-7 aniamtion-key-2" />
+                <img src="/assets/images/elementor/elementor8.webp" alt="" className="elementor-7 aniamtion-key-2" />
             </div>
         </>
     )

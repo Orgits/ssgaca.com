@@ -82,7 +82,7 @@ export default function TaxationPage() {
                             <div className="row">
                                 <div className="col-lg-8">
                                     <div className="serviceauthior-area p-0">
-                                        <img src="/assets/images/sectionimg/servicedeailsimg1.png" alt="Taxation & Litigation Services" />
+                                        <img src="/assets/images/sectionimg/servicedeailsimg1.webp" alt="Taxation & Litigation Services" />
                                         <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">Taxation & Litigation Services</h1>
                                         <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">SSGA CAs provides comprehensive taxation and litigation services covering direct taxes, corporate law disputes, and regulatory compliance. Our team of experienced tax professionals delivers strategic advice and robust representation to optimize your tax position and resolve disputes effectively.</p>
                                         <p className="font-ks font-16 lineh-26 weight-500 color-30">We combine deep technical expertise with practical business understanding to deliver solutions that are both compliant and commercially viable. From routine tax filings to complex litigation, we stand with you at every step.</p>
@@ -216,7 +216,7 @@ export default function TaxationPage() {
                                                 </div>
                                                 <div className="col-lg-6">
                                                     <div className="service3-imag1">
-                                                        <img src="/assets/images/sectionimg/servicev1img1.png" alt={service.name} />
+                                                        <img src="/assets/images/sectionimg/servicev1img1.webp" alt={service.name} />
                                                     </div>
                                                 </div>
                                             </div>
@@ -228,7 +228,7 @@ export default function TaxationPage() {
                     </div>
                     {/*===== FAQ STARTS=======*/}
                     <div className="faq-section-area section-padding5 otherbg">
-                        <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor24" />
+                        <img src="/assets/images/elementor/elementor23.webp" alt="" className="elementor24" />
                         <div className="container">
                             <div className="row">
                                 <div className="col-lg-7 m-auto">
@@ -352,12 +352,12 @@ export default function TaxationPage() {
                                 </div>
                             </div>
                         </div>
-                        <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor25" />
+                        <img src="/assets/images/elementor/elementor23.webp" alt="" className="elementor25" />
                     </div>
                     {/*===== FAQ END=======*/}
                     {/*===== CTA STARST=======*/}
                     <div className="cta5-section-area section-padding4">
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
+                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors72" />
                         <div className="container">
                             <div className="row align-items-center">
                                 <div className="col-lg-6">
@@ -381,7 +381,7 @@ export default function TaxationPage() {
                                 </div>
                             </div>
                         </div>
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
+                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors73" />
                     </div>
                 </div>
             </Layout>

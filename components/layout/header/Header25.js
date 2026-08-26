@@ -11,7 +11,7 @@ export default function Header25({ scroll, isMobileMenu, handleMobileMenu }) {
                             <div className="col-12">
                                 <div className="header-elements">
                                     <div className="site-logo">
-                                        <Link href="/index1"><img src="/assets/images/logo/logopreview.png" alt="" /></Link>
+                                        <Link href="/index1"><img src="/assets/images/logo/logopreview.webp" alt="" /></Link>
                                     </div>
                                     <div className="main-menu-ex homepage5 mainmenuex previewdemo">
                                         <ul>

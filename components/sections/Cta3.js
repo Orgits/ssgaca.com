@@ -27,7 +27,7 @@ export default function Cta3() {
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor13.png" alt="" className="elementor-13" />
+                <img src="/assets/images/elementor/elementor13.webp" alt="" className="elementor-13" />
             </div>
         </>
     )

@@ -14,7 +14,7 @@ export default function Home() {
                                 <div className="col-lg-1" />
                                 <div className="col-lg-10">
                                     <div className="serviceauthior-area p-0">
-                                        <img src="/assets/images/sectionimg/caseleftimg1.png" alt="" />
+                                        <img src="/assets/images/sectionimg/caseleftimg1.webp" alt="" />
                                         <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">Business Growth
                                             Plan</h1>
                                         <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">We are dedicated to providing
@@ -70,7 +70,7 @@ export default function Home() {
                                                 <div className="checkservice-area">
                                                     <ul>
                                                         <li>
-                                                            <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span>Business
+                                                            <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.webp" alt="" /></span>Business
                                                                 Planning</p>
                                                         </li>
                                                     </ul>
@@ -78,7 +78,7 @@ export default function Home() {
                                                 <div className="checkservice-area">
                                                     <ul>
                                                         <li>
-                                                            <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span>Next
+                                                            <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.webp" alt="" /></span>Next
                                                                 Accounting</p>
                                                         </li>
                                                     </ul>
@@ -88,7 +88,7 @@ export default function Home() {
                                                 <div className="checkservice-area">
                                                     <ul>
                                                         <li>
-                                                            <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span>International
+                                                            <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.webp" alt="" /></span>International
                                                                 Business </p>
                                                         </li>
                                                     </ul>
@@ -96,7 +96,7 @@ export default function Home() {
                                                 <div className="checkservice-area">
                                                     <ul>
                                                         <li>
-                                                            <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span>Business
+                                                            <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.webp" alt="" /></span>Business
                                                                 Finance Planning</p>
                                                         </li>
                                                     </ul>
@@ -106,7 +106,7 @@ export default function Home() {
                                                 <div className="checkservice-area">
                                                     <ul>
                                                         <li>
-                                                            <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span>Purposive
+                                                            <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.webp" alt="" /></span>Purposive
                                                                 Business</p>
                                                         </li>
                                                     </ul>
@@ -114,7 +114,7 @@ export default function Home() {
                                                 <div className="checkservice-area">
                                                     <ul>
                                                         <li>
-                                                            <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span>Business
+                                                            <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.webp" alt="" /></span>Business
                                                                 Strategy </p>
                                                         </li>
                                                     </ul>
@@ -129,7 +129,7 @@ export default function Home() {
                     {/*===== SERVCEMIDDLE END=======*/}
                     {/*===== FAQ STARTS=======*/}
                     <div className="faq-section-area section-padding8">
-                        <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor24" />
+                        <img src="/assets/images/elementor/elementor23.webp" alt="" className="elementor24" />
                         <div className="container">
                             <div className="row">
                                 <div className="col-lg-7 m-auto">
@@ -142,7 +142,7 @@ export default function Home() {
                                 <div className="col-lg-4">
                                     <div className="single-portfolio singlecase">
                                         <div className="portfolio-images singleportfolio">
-                                            <img src="/assets/images/sectionimg/case-img1.png" alt="" />
+                                            <img src="/assets/images/sectionimg/case-img1.webp" alt="" />
                                         </div>
                                         <div className="portfolio-textarea">
                                             <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14"><Link href="/casemiddle" className="color-17">Problem Statement</Link></h1>
@@ -161,7 +161,7 @@ export default function Home() {
                                 <div className="col-lg-4">
                                     <div className="single-portfolio singlecase">
                                         <div className="portfolio-images singleportfolio">
-                                            <img src="/assets/images/sectionimg/case-img2.png" alt="" />
+                                            <img src="/assets/images/sectionimg/case-img2.webp" alt="" />
                                         </div>
                                         <div className="portfolio-textarea">
                                             <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14"><Link href="/casemiddle" className="color-17">Business Strategy</Link></h1>
@@ -180,7 +180,7 @@ export default function Home() {
                                 <div className="col-lg-4">
                                     <div className="single-portfolio singlecase">
                                         <div className="portfolio-images singleportfolio">
-                                            <img src="/assets/images/sectionimg/case-img3.png" alt="" />
+                                            <img src="/assets/images/sectionimg/case-img3.webp" alt="" />
                                         </div>
                                         <div className="portfolio-textarea">
                                             <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14"><Link href="/casemiddle" className="color-17">Solutions Development</Link></h1>
@@ -198,12 +198,12 @@ export default function Home() {
                                 </div>
                             </div>
                         </div>
-                        <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor25" />
+                        <img src="/assets/images/elementor/elementor23.webp" alt="" className="elementor25" />
                     </div>
                     {/*===== FAQ END=======*/}
                     {/*===== CTA STARST=======*/}
                     <div className="cta5-section-area section-padding4">
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
+                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors72" />
                         <div className="container">
                             <div className="row align-items-center">
                                 <div className="col-lg-6">
@@ -226,7 +226,7 @@ export default function Home() {
                                 </div>
                             </div>
                         </div>
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
+                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors73" />
                     </div>
                 </div>
 

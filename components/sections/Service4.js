@@ -6,7 +6,7 @@ export default function Service4() {
         <>
 
             <div className="service-2-section-area section-padding8">
-                <img src="/assets/images/elementor/elementor1.png" alt="" className="elementor7" />
+                <img src="/assets/images/elementor/elementor1.webp" alt="" className="elementor7" />
                 <div className="container">
                     <div className="row">
                         <div className="col-lg-12" data-aos="zoom-out" data-aos-duration={1000}>
@@ -38,7 +38,7 @@ export default function Service4() {
                             <div className="service-single-box-area">
                                 <div className="service-single-box">
                                     <div className="taxs-icon">
-                                        <img src="/assets/images/icons/tax-icon.png" alt="" />
+                                        <img src="/assets/images/icons/tax-icon.webp" alt="" />
                                     </div>
                                     <Link href="/servicemiddle">
                                         <h1 className="font-lora font-20 lineh-20 weight-500 color-17 margin-b14">Tax Planning and

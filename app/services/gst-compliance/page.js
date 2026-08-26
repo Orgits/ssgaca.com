@@ -20,7 +20,7 @@ const serviceData = {
     slug: "gst-compliance",
     category: "Tax & GST Litigation, Advisory and Dispute Resolution",
     categorySlug: "taxation",
-    image: "/assets/images/services/GST Compliance.png",
+    image: "/assets/images/services/GST Compliance.webp",
     metaTitle: "GST Compliance & Litigation Services | GSTAT Representation — SSGA CAs",
     metaDescription: "End-to-end GST compliance, returns, refunds, and litigation support — including representation before the now-operational GST Appellate Tribunal (GSTAT).",
     h1: "GST Compliance & Litigation Services",
@@ -82,10 +82,10 @@ const serviceData = {
 }
 
 const breadcrumbs = [
-    { name: 'Home', url: 'https://ssgacas.com' },
-    { name: 'Services', url: 'https://ssgacas.com/services' },
-    { name: 'Tax & GST Litigation, Advisory and Dispute Resolution', url: 'https://ssgacas.com/services/taxation' },
-    { name: 'GST Compliance & Litigation', url: 'https://ssgacas.com/services/gst-compliance' },
+    { name: 'Home', url: 'https://ssgaca.com' },
+    { name: 'Services', url: 'https://ssgaca.com/services' },
+    { name: 'Tax & GST Litigation, Advisory and Dispute Resolution', url: 'https://ssgaca.com/services/taxation' },
+    { name: 'GST Compliance & Litigation', url: 'https://ssgaca.com/services/gst-compliance' },
 ]
 
 export const metadata = {
@@ -94,7 +94,7 @@ export const metadata = {
     keywords: ["GST Compliance", "GST Registration", "GST Return Filing", "ITC Reconciliation", "GST Litigation", "GST Refunds", "GST Audit", "GSTAT", "GST Appellate Tribunal"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/gst-compliance", siteName: "SSGA CAs", title: serviceData.metaTitle, description: serviceData.metaDescription, images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/gst-compliance", siteName: "SSGA CAs", title: serviceData.metaTitle, description: serviceData.metaDescription, images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: serviceData.metaTitle, description: serviceData.metaDescription, images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -106,8 +106,8 @@ export default function GSTCompliancePage() {
             <WebPageSchema
                 name={`${serviceData.name} | SSGA CAs`}
                 description={serviceData.metaDescription}
-                url="https://ssgacas.com/services/gst-compliance"
-                image="https://ssgacas.com/assets/images/services/GST Compliance.png"
+                url="https://ssgaca.com/services/gst-compliance"
+                image="https://ssgaca.com/assets/images/services/GST Compliance.webp"
                 author="SSGA CAs"
             />
             <FAQSchema faqs={faqs} />
@@ -129,7 +129,7 @@ export default function GSTCompliancePage() {
                         breadcrumbTitle="GST Compliance & Litigation"
                         mainTitle="GST Compliance & Litigation"
                         mainDescription="The Goods and Services Tax (GST) regime has transformed the way businesses in India operate. With frequent changes in rules, multiple return filings, and strict deadlines, ensuring accurate GST compliance is crucial for avoiding penalties and maintaining smooth operations. At SSGA CAs, we provide end-to-end GST compliance services to simplify tax management for your business."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "GST Registration & Amendments – Assistance in obtaining and updating GSTIN",
                             "GST Return Filing – Timely filing of GSTR-1, GSTR-3B, GSTR-9, and other returns",

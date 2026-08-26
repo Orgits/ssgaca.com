@@ -22,7 +22,7 @@ const serviceData = {
     slug: "statutory-audit",
     category: "Audit & Assurance Services",
     categorySlug: "audit-assurance",
-    image: "/assets/images/services/Statutory Audit.jpg",
+    image: "/assets/images/services/Statutory Audit.webp",
     metaTitle: "Statutory Audit Services | SSGA CAs",
     metaDescription: "Independent Statutory Audit services per Companies Act 2013 - financial statement verification, internal controls evaluation, compliance certification, and governance enhancement for companies and LLPs.",
     h1: "Statutory Audit Services",
@@ -51,10 +51,10 @@ const serviceData = {
 }
 
 const breadcrumbs = [
-    { name: 'Home', url: 'https://ssgacas.com' },
-    { name: 'Services', url: 'https://ssgacas.com/services' },
-    { name: 'Audit & Assurance Services', url: 'https://ssgacas.com/services/audit-assurance' },
-    { name: 'Statutory Audit', url: 'https://ssgacas.com/services/audit-assurance/statutory-audit' },
+    { name: 'Home', url: 'https://ssgaca.com' },
+    { name: 'Services', url: 'https://ssgaca.com/services' },
+    { name: 'Audit & Assurance Services', url: 'https://ssgaca.com/services/audit-assurance' },
+    { name: 'Statutory Audit', url: 'https://ssgaca.com/services/audit-assurance/statutory-audit' },
 ]
 
 export const metadata = {
@@ -63,7 +63,7 @@ export const metadata = {
     keywords: ["Statutory Audit", "Companies Act Audit", "Financial Statement Audit", "Internal Controls", "ROC Compliance", "LLP Audit"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/audit-assurance/statutory-audit", siteName: "SSGA CAs", title: serviceData.metaTitle, description: serviceData.metaDescription, images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/audit-assurance/statutory-audit", siteName: "SSGA CAs", title: serviceData.metaTitle, description: serviceData.metaDescription, images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: serviceData.metaTitle, description: serviceData.metaDescription, images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -75,8 +75,8 @@ export default function StatutoryAuditPage() {
             <WebPageSchema
                 name={`${serviceData.name} | SSGA CAs`}
                 description={serviceData.metaDescription}
-                url="https://ssgacas.com/services/audit-assurance/statutory-audit"
-                image="https://ssgacas.com/assets/images/services/Statutory Audit.jpg"
+                url="https://ssgaca.com/services/audit-assurance/statutory-audit"
+                image="https://ssgaca.com/assets/images/services/Statutory Audit.webp"
                 author="SSGA CAs"
             />
             <FAQSchema faqs={faqs} />
@@ -98,7 +98,7 @@ export default function StatutoryAuditPage() {
                         breadcrumbTitle="Statutory Audit"
                         mainTitle="Statutory Audit"
                         mainDescription="At SSGA CAs, we provide independent and reliable Statutory Audit services in compliance with the Companies Act and applicable regulatory requirements. Our audit approach goes beyond ensuring statutory compliance — we focus on enhancing transparency, building stakeholder confidence, and identifying opportunities for better governance."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Examination of financial statements to ensure true and fair presentation",
                             "Compliance check with the provisions of the Companies Act, 2013 and applicable accounting standards",

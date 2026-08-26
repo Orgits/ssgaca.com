@@ -6,7 +6,7 @@ export default function Welcome6() {
         <>
 
             <div className="welcome3-section-area1 headerh5bg">
-                <img src="/assets/images/elementor/elementor36.png" alt="" className="elementor-12 aniamtion-key-1" />
+                <img src="/assets/images/elementor/elementor36.webp" alt="" className="elementor-12 aniamtion-key-1" />
                 <div className="container">
                     <div className="row align-items-center">
                         <div className="col-lg-6">
@@ -22,7 +22,7 @@ export default function Welcome6() {
                                         Financial Advice</Link>
                                     <div className="all-phoneflex" data-aos="fade-up" data-aos-duration={1400}>
                                         <div className="phonwiicone">
-                                            <Link href="/tel:123-456-7890"><img src="/assets/images/icons/phoneiicon1.png" alt="" className="ts" /></Link>
+                                            <Link href="/tel:123-456-7890"><img src="/assets/images/icons/phoneiicon1.webp" alt="" className="ts" /></Link>
                                         </div>
                                         <div className="phoneiicona">
                                             <span className="font-nunito font-16 weight-500 color-nuni margin-b8 d-inline-block lineh-16">Free
@@ -35,15 +35,15 @@ export default function Welcome6() {
                         </div>
                         <div className="col-lg-6">
                             <div className="homewelcome6">
-                                <img src="/assets/images/sectionimg/welcome6img1.png" alt="" className="welcomesix" data-aos="zoom-out" data-aos-duration={1000} />
-                                <img src="/assets/images/sectionimg/expertimg1.png" alt="" className="expert1 aniamtion-key-1" data-aos="zoom-out" data-aos-duration={1400} />
-                                <img src="/assets/images/sectionimg/imagesbg.png" alt="" className="imagesgreen" data-aos="zoom-in" data-aos-duration={1200} />
+                                <img src="/assets/images/sectionimg/welcome6img1.webp" alt="" className="welcomesix" data-aos="zoom-out" data-aos-duration={1000} />
+                                <img src="/assets/images/sectionimg/expertimg1.webp" alt="" className="expert1 aniamtion-key-1" data-aos="zoom-out" data-aos-duration={1400} />
+                                <img src="/assets/images/sectionimg/imagesbg.webp" alt="" className="imagesgreen" data-aos="zoom-in" data-aos-duration={1200} />
                             </div>
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor37.png" alt="" className="elementor-16" />
-                <img src="/assets/images/elementor/elementor38.png" alt="" className="elementors5" />
+                <img src="/assets/images/elementor/elementor37.webp" alt="" className="elementor-16" />
+                <img src="/assets/images/elementor/elementor38.webp" alt="" className="elementors5" />
             </div>
         </>
     )

@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["Payroll Processing", "Payroll Outsourcing", "Salary Computation", "PF Compliance", "ESI Compliance", "TDS on Salary", "Full & Final Settlement"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/payroll-processing", siteName: "SSGA CAs", title: "Payroll Processing Services | SSGA CAs", description: "End-to-end payroll solutions ensuring compliance, accuracy, and employee satisfaction.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/payroll-processing", siteName: "SSGA CAs", title: "Payroll Processing Services | SSGA CAs", description: "End-to-end payroll solutions ensuring compliance, accuracy, and employee satisfaction.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Payroll Processing Services | SSGA CAs", description: "End-to-end payroll solutions ensuring compliance, accuracy, and employee satisfaction.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -43,7 +43,7 @@ export default function PayrollProcessingPage() {
                         breadcrumbTitle="Payroll Processing"
                         mainTitle="Payroll Processing"
                         mainDescription="Managing payroll is more than just calculating salaries — it involves compliance, accuracy, and employee satisfaction. At SSGA CAs, we offer comprehensive payroll processing solutions that ensure your employees are paid on time, statutory deductions are managed correctly, and compliance is never compromised."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Salary Structuring & Computation – Gross pay, allowances, deductions, and net pay calculation",
                             "Statutory Compliance – PF, ESI, PT, TDS, and Labour Welfare Fund deductions and filings",

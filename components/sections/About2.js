@@ -9,17 +9,17 @@ export default function About2() {
                         <div className="col-lg-6">
                             <div className="about2-author-images">
                                 <div className="about2-scetion-images" data-aos="zoom-out" data-aos-duration={1200}>
-                                    <img src="/assets/images/sectionimg/about3-img.png" alt="SSGA CAs Team" />
+                                    <img src="/assets/images/sectionimg/about3-img.webp" alt="SSGA CAs Team" />
                                 </div>
                                 <div className="row">
                                     <div className="col-lg-6" data-aos="fade-up" data-aos-duration={1400}>
                                         <div className="about-2-authr1">
-                                            <img src="/assets/images/sectionimg/about4-img.png" alt="SSGA CAs Office" />
+                                            <img src="/assets/images/sectionimg/about4-img.webp" alt="SSGA CAs Office" />
                                         </div>
                                     </div>
                                     <div className="col-lg-6" data-aos="fade-up" data-aos-duration={1600}>
                                         <div className="about-2-authr1">
-                                            <img src="/assets/images/sectionimg/about5-img.png" alt="SSGA CAs Client Meeting" />
+                                            <img src="/assets/images/sectionimg/about5-img.webp" alt="SSGA CAs Client Meeting" />
                                         </div>
                                     </div>
                                 </div>

@@ -11,7 +11,7 @@ export default function Footer5() {
                                 <div className="row">
                                     <div className="col-lg-4 col-md-6">
                                         <div className="footer-logo2">
-                                            <img src="/assets/images/logo/logo8.png" alt="" />
+                                            <img src="/assets/images/logo/logo8.webp" alt="" />
                                             <p className="font-16 lineh-26 color weight-400 font-outfit margin-b24 margin-t">Include
                                                 any additional information that may <br /> be relevant or helpful for visitors,
                                                 such as <br /> FAQs, pricing options, or service packages. <br /> Provide contact
@@ -108,7 +108,7 @@ export default function Footer5() {
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor35.png" alt="" className="elementors4" />
+                <img src="/assets/images/elementor/elementor35.webp" alt="" className="elementors4" />
             </div>
 
         </>

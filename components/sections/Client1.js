@@ -97,7 +97,7 @@ export default function Client1() {
                         </div>
                         <div className="col-lg-6" data-aos="fade-left" data-aos-duration={1000}>
                             <div className="client4-img1">
-                                <img src="/assets/images/sectionimg/client2.png" alt="" data-aos="zoom-in" data-aos-duration={1200} />
+                                <img src="/assets/images/sectionimg/client2.webp" alt="" data-aos="zoom-in" data-aos-duration={1200} />
                             </div>
                         </div>
                     </div>

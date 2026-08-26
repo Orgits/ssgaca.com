@@ -4,7 +4,7 @@ export default function Footer3() {
     return (
         <>
             <div className="cta-footer-sectin-area">
-                <img src="/assets/images/elementor/elementor1.png" alt="" className="elementor1" />
+                <img src="/assets/images/elementor/elementor1.webp" alt="" className="elementor1" />
                 <div className="container">
                     <div className="row">
                         <div className="col-lg-12">
@@ -42,7 +42,7 @@ export default function Footer3() {
                     <div className="row section-padding12">
                         <div className="col-lg-3">
                             <div className="footer-logo-text">
-                                <img src="/assets/images/logo/logo2.png" alt="" className="margin-b" />
+                                <img src="/assets/images/logo/logo2.webp" alt="" className="margin-b" />
                                 <p className="font-ks font-15 lineh-26 color-21 weight-500">Personal Tax Planning: Our tax
                                     consultants work closely with individuals to develop comprehensive tax plans tailored to
                                     their unique financial situations.</p>
@@ -102,11 +102,11 @@ export default function Footer3() {
                                 <h1 className="font-lora font-20 lineh-20 weight-500 color">Contact Us</h1>
                                 <div className="law-firm-list">
                                     <ul>
-                                        <li><Link href="/tel:123-456-7890" className="font-16 font-ks lineh-16 weight-500 color-21 margin-t"> <img src="/assets/images/icons/phone2.png" alt="" />123-456-7890 </Link></li>
+                                        <li><Link href="/tel:123-456-7890" className="font-16 font-ks lineh-16 weight-500 color-21 margin-t"> <img src="/assets/images/icons/phone2.webp" alt="" />123-456-7890 </Link></li>
                                         <li><Link href="mailto:info@ssgaca.com" className="font-16 font-ks lineh-16 weight-500 color-21 margin-t"><img src="/assets/images/icons/email2.svg" alt="" />info@ssgaca.com </Link></li>
                                     </ul>
                                     <span className="location-fooetr">
-                                        <img src="/assets/images/icons/location2.png" alt="" />
+                                        <img src="/assets/images/icons/location2.webp" alt="" />
                                         <Link href="#" className="font-16 font-ks lineh-26 weight-500 color-21 margin-t">8701 New
                                             Trails, Suite 200 The Woodlands, Texas 77381</Link>
                                     </span>

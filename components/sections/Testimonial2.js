@@ -84,7 +84,7 @@ export default function Testimonial2() {
     return (
         <>
             <div className="testimonial2-scetion-area section-padding5">
-                <img src="/assets/images/elementor/elementor8.png" alt="" className="elementor-5 aniamtion-key-1" />
+                <img src="/assets/images/elementor/elementor8.webp" alt="" className="elementor-5 aniamtion-key-1" />
                 <div className="container">
                     <div className="row">
                         <div className="col-lg-12" data-aos="fade-down" data-aos-duration={800}>
@@ -125,7 +125,7 @@ export default function Testimonial2() {
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor11.png" alt="" className="elementor-11" />
+                <img src="/assets/images/elementor/elementor11.webp" alt="" className="elementor-11" />
             </div>
         </>
     )

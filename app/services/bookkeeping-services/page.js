@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["Bookkeeping Services", "Accounting Outsourcing", "Bank Reconciliation", "Accounts Payable", "Accounts Receivable", "Financial Reporting"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/bookkeeping-services", siteName: "SSGA CAs", title: "Bookkeeping Services | SSGA CAs", description: "Accurate and timely bookkeeping as your extended finance team.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/bookkeeping-services", siteName: "SSGA CAs", title: "Bookkeeping Services | SSGA CAs", description: "Accurate and timely bookkeeping as your extended finance team.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Bookkeeping Services | SSGA CAs", description: "Accurate and timely bookkeeping as your extended finance team.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -43,7 +43,7 @@ export default function BookkeepingServicesPage() {
                         breadcrumbTitle="Bookkeeping Services"
                         mainTitle="Bookkeeping Services"
                         mainDescription="Accurate and timely bookkeeping is the foundation of strong financial management. At SSGA CAs, we provide professional bookkeeping services that help businesses maintain error-free records, ensure compliance, and make informed financial decisions. Whether you are a startup, SME, or growing enterprise, we act as your extended finance team."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Recording & Classification of Transactions – Day-to-day accounting of sales, purchases, expenses, and receipts",
                             "Bank Reconciliation – Regular reconciliation of bank accounts with books of accounts",

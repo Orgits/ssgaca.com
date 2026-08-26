@@ -6,7 +6,7 @@ export default function Contact2() {
         <>
 
             <div className="contact2-section-area section-padding5">
-                <img src="/assets/images/elementor/elementor8.png" alt="" className="elementor14 aniamtion-key-1" />
+                <img src="/assets/images/elementor/elementor8.webp" alt="" className="elementor14 aniamtion-key-1" />
                 <div className="container">
                     <div className="row">
                         <div className="col-lg-12" data-aos="fade-down" data-aos-duration={800}>
@@ -124,7 +124,7 @@ export default function Contact2() {
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor12.png" className="elementor13" alt="" />
+                <img src="/assets/images/elementor/elementor12.webp" className="elementor13" alt="" />
             </div>
         </>
     )

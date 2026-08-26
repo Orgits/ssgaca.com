@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["Virtual CFO", "Fractional CFO", "Financial Planning", "Cash Flow Management", "Investor Relations", "Fundraising Support", "Management Reporting"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/virtual-cfo-services", siteName: "SSGA CAs", title: "Virtual CFO Services | SSGA CAs", description: "Strategic financial leadership without the cost of a full-time CFO.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/virtual-cfo-services", siteName: "SSGA CAs", title: "Virtual CFO Services | SSGA CAs", description: "Strategic financial leadership without the cost of a full-time CFO.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Virtual CFO Services | SSGA CAs", description: "Strategic financial leadership without the cost of a full-time CFO.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -43,7 +43,7 @@ export default function VirtualCFOServicesPage() {
                         breadcrumbTitle="Virtual CFO Services"
                         mainTitle="Virtual CFO Services"
                         mainDescription="In today's competitive business environment, financial expertise is crucial for growth — but not every organization can afford a full-time CFO. At SSGA CAs, we offer Virtual CFO Services that bring you the strategic insights of an experienced CFO without the cost of hiring in-house. We act as your trusted financial partner, helping you manage, monitor, and grow your business with confidence."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Financial Planning & Budgeting – Strategic planning to optimize resources and achieve growth targets",
                             "Cash Flow & Working Capital Management – Ensuring liquidity and efficiency",

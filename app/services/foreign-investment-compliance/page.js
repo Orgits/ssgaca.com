@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["Foreign Investment Compliance", "FEMA Compliance", "RBI Regulations", "FDI Policy", "Cross-Border Investment", "Regulatory Approvals"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/foreign-investment-compliance", siteName: "SSGA CAs", title: "Foreign Investment Compliance | SSGA CAs", description: "Expert foreign investment compliance for cross-border transactions.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/foreign-investment-compliance", siteName: "SSGA CAs", title: "Foreign Investment Compliance | SSGA CAs", description: "Expert foreign investment compliance for cross-border transactions.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Foreign Investment Compliance | SSGA CAs", description: "Expert foreign investment compliance for cross-border transactions.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -43,7 +43,7 @@ export default function ForeignInvestmentCompliancePage() {
                         breadcrumbTitle="Foreign Investment Compliance"
                         mainTitle="Foreign Investment Compliance"
                         mainDescription="At SSGA CAs, we provide expert advisory on Foreign Investment Compliance to help businesses and investors adhere to Indian regulations while making cross-border investments. Our services ensure smooth operations and full compliance with regulatory requirements."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Advisory on compliance with FEMA and RBI regulations",
                             "Guidance on FDI policy requirements for various sectors",

@@ -10,7 +10,7 @@ export const metadata = {
     openGraph: {
         type: "website",
         locale: "en_IN",
-        url: "https://ssgacas.com/industries/details",
+        url: "https://ssgaca.com/industries/details",
         siteName: "SSGA CAs",
         title: "Industries We Serve | SSGA CAs - Deep Sector Expertise Across Diverse Industries",
         description: "SSGA CAs provides specialized audit, tax, and advisory services across diverse industries with deep sector expertise.",
@@ -52,7 +52,7 @@ const industries = [
             "Cost record maintenance under Companies Act",
             "Capital allowance optimization"
         ],
-        image: "/assets/images/sectionimg/servicev1img1.png"
+        image: "/assets/images/sectionimg/servicev1img1.webp"
     },
     {
         name: "Technology & IT Services",
@@ -74,7 +74,7 @@ const industries = [
             "ESOP valuation and tax implications",
             "Cross-border data flow regulations"
         ],
-        image: "/assets/images/sectionimg/servicev1img1.png"
+        image: "/assets/images/sectionimg/servicev1img1.webp"
     },
     {
         name: "Financial Services",
@@ -96,7 +96,7 @@ const industries = [
             "AML/KYC framework implementation",
             "Corporate governance standards"
         ],
-        image: "/assets/images/sectionimg/servicev1img1.png"
+        image: "/assets/images/sectionimg/servicev1img1.webp"
     },
     {
         name: "Real Estate & Construction",
@@ -118,7 +118,7 @@ const industries = [
             "RERA compliance and project registration",
             "REIT/InvIT structuring and listing"
         ],
-        image: "/assets/images/sectionimg/servicev1img1.png"
+        image: "/assets/images/sectionimg/servicev1img1.webp"
     },
     {
         name: "Healthcare & Pharmaceuticals",
@@ -140,7 +140,7 @@ const industries = [
             "FDI policy in pharmaceutical sector",
             "Hospital revenue recognition"
         ],
-        image: "/assets/images/sectionimg/servicev1img1.png"
+        image: "/assets/images/sectionimg/servicev1img1.webp"
     },
     {
         name: "Startups & E-Commerce",
@@ -162,7 +162,7 @@ const industries = [
             "Fundraising compliance and documentation",
             "Scale-up organizational restructuring"
         ],
-        image: "/assets/images/sectionimg/servicev1img1.png"
+        image: "/assets/images/sectionimg/servicev1img1.webp"
     },
     {
         name: "Not-for-Profit & NGOs",
@@ -184,7 +184,7 @@ const industries = [
             "Foreign contribution regulation",
             "Board governance for non-profits"
         ],
-        image: "/assets/images/sectionimg/servicev1img1.png"
+        image: "/assets/images/sectionimg/servicev1img1.webp"
     },
     {
         name: "High Net-Worth Individuals (HNIs)",
@@ -206,7 +206,7 @@ const industries = [
             "Family office structuring",
             "Global reporting requirements"
         ],
-        image: "/assets/images/sectionimg/servicev1img1.png"
+        image: "/assets/images/sectionimg/servicev1img1.webp"
     },
 ]
 
@@ -220,7 +220,7 @@ export default function IndustriesDetailsPage() {
                             <div className="row">
                                 <div className="col-lg-8">
                                     <div className="serviceauthior-area p-0">
-                                        <img src="/assets/images/sectionimg/servicev1img1.png" alt="Industries We Serve" />
+                                        <img src="/assets/images/sectionimg/servicev1img1.webp" alt="Industries We Serve" />
                                         <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">Industries We Serve</h1>
                                         <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">SSGA CAs provides specialized audit, tax, and advisory services across diverse industries. Our professionals combine technical excellence with deep sector-specific insights to deliver tailored solutions that address the unique challenges and opportunities of each industry.</p>
                                         <p className="font-ks font-16 lineh-26 weight-500 color-30">With 9+ years of experience serving 500+ clients across 10+ industries, we understand the regulatory landscape, operational complexities, and strategic imperatives that define each sector. Our integrated approach ensures that industry-specific nuances are considered in every engagement.</p>
@@ -342,7 +342,7 @@ export default function IndustriesDetailsPage() {
                     </div>
                     {/*===== RELATED INDUSTRIES / CASE STUDIES =====*/}
                     <div className="faq-section-area section-padding8">
-                        <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor24" />
+                        <img src="/assets/images/elementor/elementor23.webp" alt="" className="elementor24" />
                         <div className="container">
                             <div className="row">
                                 <div className="col-lg-7 m-auto">
@@ -372,11 +372,11 @@ export default function IndustriesDetailsPage() {
                                 ))}
                             </div>
                         </div>
-                        <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor25" />
+                        <img src="/assets/images/elementor/elementor23.webp" alt="" className="elementor25" />
                     </div>
                     {/*===== CTA SECTION =====*/}
                     <div className="cta5-section-area section-padding4">
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
+                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors72" />
                         <div className="container">
                             <div className="row align-items-center">
                                 <div className="col-lg-6">
@@ -400,7 +400,7 @@ export default function IndustriesDetailsPage() {
                                 </div>
                             </div>
                         </div>
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
+                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors73" />
                     </div>
                 </div>
             </Layout>

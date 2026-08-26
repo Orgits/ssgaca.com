@@ -5,7 +5,7 @@ export default function Counter1() {
     return (
         <>
             <div className="counter2-section-area">
-                <img src="/assets/images/elementor/elementor10.png" alt="" className="elementor-10" />
+                <img src="/assets/images/elementor/elementor10.webp" alt="" className="elementor-10" />
                 <div className="container ">
                     <div className="row">
                         <div className="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-duration={800}>
@@ -42,7 +42,7 @@ export default function Counter1() {
                         </div >
                     </div >
                 </div >
-                <img src="/assets/images/elementor/elementor8.png" alt="" className="elementor-3 aniamtion-key-2" />
+                <img src="/assets/images/elementor/elementor8.webp" alt="" className="elementor-3 aniamtion-key-2" />
             </div >
         </>
     )

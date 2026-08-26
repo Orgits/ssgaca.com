@@ -6,7 +6,7 @@ export default function Blog4() {
         <>
 
             <div className="blog3-section-area section-padding8">
-                <img src="/assets/images/elementor/elementor19.png" alt="" className="elementor-19" />
+                <img src="/assets/images/elementor/elementor19.webp" alt="" className="elementor-19" />
                 <div className="container">
                     <div className="row">
                         <div className="col-lg-12" data-aos="fade-up" data-aos-duration={800}>
@@ -21,11 +21,11 @@ export default function Blog4() {
                         <div className="col-lg-4 col-md-6" data-aos="fade-right" data-aos-duration={1200}>
                             <div className="blog1-boxarea">
                                 <div className="blog1-img">
-                                    <img src="/assets/images/sectionimg/blog4.png" alt="" />
+                                    <img src="/assets/images/sectionimg/blog4.webp" alt="" />
                                 </div>
                                 <div className="blog1-padding">
                                     <div className="blog1-text">
-                                        <img src="/assets/images/icons/vector1.png" alt="" />
+                                        <img src="/assets/images/icons/vector1.webp" alt="" />
                                         <Link href="#" className="color-ni">
                                             <p className="font-nunito font-16 weight-500 color-ni lineh-26">02 Nov 2023</p>
                                         </Link>
@@ -42,11 +42,11 @@ export default function Blog4() {
                         <div className="col-lg-4 col-md-6" data-aos="fade-right" data-aos-duration={1000}>
                             <div className="blog1-boxarea">
                                 <div className="blog1-img">
-                                    <img src="/assets/images/sectionimg/blog5.png" alt="" />
+                                    <img src="/assets/images/sectionimg/blog5.webp" alt="" />
                                 </div>
                                 <div className="blog1-padding">
                                     <div className="blog1-text">
-                                        <img src="/assets/images/icons/vector1.png" alt="" />
+                                        <img src="/assets/images/icons/vector1.webp" alt="" />
                                         <Link href="#" className="color-ni">
                                             <p className="font-nunito font-16 weight-500 color-ni lineh-26">02 Nov 2023</p>
                                         </Link>
@@ -63,11 +63,11 @@ export default function Blog4() {
                         <div className="col-lg-4 col-md-6" data-aos="fade-right" data-aos-duration={800}>
                             <div className="blog1-boxarea">
                                 <div className="blog1-img">
-                                    <img src="/assets/images/sectionimg/blog6.png" alt="" />
+                                    <img src="/assets/images/sectionimg/blog6.webp" alt="" />
                                 </div>
                                 <div className="blog1-padding">
                                     <div className="blog1-text">
-                                        <img src="/assets/images/icons/vector1.png" alt="" />
+                                        <img src="/assets/images/icons/vector1.webp" alt="" />
                                         <Link href="#" className="color-ni">
                                             <p className="font-nunito font-16 weight-500 color-ni lineh-26">02 Nov 2023</p>
                                         </Link>
@@ -83,7 +83,7 @@ export default function Blog4() {
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor11.png" alt="" className="elementor-11" />
+                <img src="/assets/images/elementor/elementor11.webp" alt="" className="elementor-11" />
             </div>
         </>
     )

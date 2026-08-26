@@ -37,7 +37,7 @@ export default function Service7() {
                         <div className="col-lg-6" data-aos="zoom-in" data-aos-duration={1200}>
                             <div className="service6bor-area6 margin-b30">
                                 <div className="documenticons">
-                                    <img src="/assets/images/icons/calculation3.png" alt="" />
+                                    <img src="/assets/images/icons/calculation3.webp" alt="" />
                                 </div>
                                 <div className="dosuments6">
                                     <Link href="/servicemiddle" className="font-lora font-24 weight-600 colorwel lineh-26 margin-b14 d-inline-block ts">Business
@@ -53,7 +53,7 @@ export default function Service7() {
                         <div className="col-lg-6" data-aos="zoom-in" data-aos-duration={1400}>
                             <div className="service6bor-area6 margin-b30">
                                 <div className="documenticons">
-                                    <img src="/assets/images/icons/analycis1.png" alt="" />
+                                    <img src="/assets/images/icons/analycis1.webp" alt="" />
                                 </div>
                                 <div className="dosuments6">
                                     <Link href="/servicemiddle" className="font-lora font-24 weight-600 colorwel lineh-26 margin-b14 d-inline-block ts">Best
@@ -69,7 +69,7 @@ export default function Service7() {
                         <div className="col-lg-6" data-aos="zoom-in" data-aos-duration={1600}>
                             <div className="service6bor-area6 margin-b30">
                                 <div className="documenticons">
-                                    <img src="/assets/images/icons/managment1.png" alt="" />
+                                    <img src="/assets/images/icons/managment1.webp" alt="" />
                                 </div>
                                 <div className="dosuments6">
                                     <Link href="/servicemiddle" className="font-lora font-24 weight-600 colorwel lineh-26 margin-b14 d-inline-block ts">Tax
@@ -85,7 +85,7 @@ export default function Service7() {
                         <div className="col-lg-6" data-aos="zoom-in" data-aos-duration={1800}>
                             <div className="service6bor-area6 margin-b30">
                                 <div className="documenticons">
-                                    <img src="/assets/images/icons/estata1.png" alt="" />
+                                    <img src="/assets/images/icons/estata1.webp" alt="" />
                                 </div>
                                 <div className="dosuments6">
                                     <Link href="/servicemiddle" className="font-lora font-24 weight-600 colorwel lineh-26 margin-b14 d-inline-block ts">Estate
@@ -101,7 +101,7 @@ export default function Service7() {
                         <div className="col-lg-6" data-aos="zoom-in" data-aos-duration={2000}>
                             <div className="service6bor-area6 margin-b30">
                                 <div className="documenticons">
-                                    <img src="/assets/images/icons/managment2.png" alt="" />
+                                    <img src="/assets/images/icons/managment2.webp" alt="" />
                                 </div>
                                 <div className="dosuments6">
                                     <Link href="/servicemiddle" className="font-lora font-24 weight-600 colorwel lineh-26 margin-b14 d-inline-block ts">Investment

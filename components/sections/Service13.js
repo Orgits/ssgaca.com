@@ -6,7 +6,7 @@ export default function Service13() {
         <>
 
             <div className="service10-section-area section-padding8">
-                <img src="/assets/images/elementor/elementor62.png" alt="" className="elementors62" />
+                <img src="/assets/images/elementor/elementor62.webp" alt="" className="elementors62" />
                 <div className="container">
                     <div className="row">
                         <div className="col-lg-6 m-auto">
@@ -22,7 +22,7 @@ export default function Service13() {
                         <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-duration={800} data-aos-easing="linear">
                             <div className="service10-boxarea text-center">
                                 <div className="welcome-ellipsbox ts">
-                                    <img src="/assets/images/elementor/elementor64.png" alt="" className="keyframe3 ts" />
+                                    <img src="/assets/images/elementor/elementor64.webp" alt="" className="keyframe3 ts" />
                                     <div className="elips-icon6 ts">
                                         <img src="/assets/images/icons/group7.svg" alt="" className="ts" />
                                     </div>
@@ -39,7 +39,7 @@ export default function Service13() {
                         <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-duration={1000} data-aos-easing="linear">
                             <div className="service10-boxarea text-center">
                                 <div className="welcome-ellipsbox ts">
-                                    <img src="/assets/images/elementor/elementor64.png" alt="" className="keyframe3 ts" />
+                                    <img src="/assets/images/elementor/elementor64.webp" alt="" className="keyframe3 ts" />
                                     <div className="elips-icon6 ts">
                                         <img src="/assets/images/icons/group8.svg" alt="" className="ts" />
                                     </div>
@@ -55,7 +55,7 @@ export default function Service13() {
                         <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-duration={1200} data-aos-easing="linear">
                             <div className="service10-boxarea text-center">
                                 <div className="welcome-ellipsbox ts">
-                                    <img src="/assets/images/elementor/elementor64.png" alt="" className="keyframe3 ts" />
+                                    <img src="/assets/images/elementor/elementor64.webp" alt="" className="keyframe3 ts" />
                                     <div className="elips-icon6 ts">
                                         <img src="/assets/images/icons/group9.svg" alt="" className="ts" />
                                     </div>
@@ -71,7 +71,7 @@ export default function Service13() {
                         <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-duration={1400} data-aos-easing="linear">
                             <div className="service10-boxarea text-center">
                                 <div className="welcome-ellipsbox ts">
-                                    <img src="/assets/images/elementor/elementor64.png" alt="" className="keyframe3 ts" />
+                                    <img src="/assets/images/elementor/elementor64.webp" alt="" className="keyframe3 ts" />
                                     <div className="elips-icon6 ts">
                                         <img src="/assets/images/icons/group10.svg" alt="" className="ts" />
                                     </div>
@@ -87,7 +87,7 @@ export default function Service13() {
                         <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-duration={1600} data-aos-easing="linear">
                             <div className="service10-boxarea text-center">
                                 <div className="welcome-ellipsbox ts">
-                                    <img src="/assets/images/elementor/elementor64.png" alt="" className="keyframe3 ts" />
+                                    <img src="/assets/images/elementor/elementor64.webp" alt="" className="keyframe3 ts" />
                                     <div className="elips-icon6 ts">
                                         <img src="/assets/images/icons/group11.svg" alt="" className="ts" />
                                     </div>
@@ -103,7 +103,7 @@ export default function Service13() {
                         <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-duration={1800} data-aos-easing="linear">
                             <div className="service10-boxarea text-center">
                                 <div className="welcome-ellipsbox ts">
-                                    <img src="/assets/images/elementor/elementor64.png" alt="" className="keyframe3 ts" />
+                                    <img src="/assets/images/elementor/elementor64.webp" alt="" className="keyframe3 ts" />
                                     <div className="elips-icon6 ts">
                                         <img src="/assets/images/icons/group12.svg" alt="" className="ts" />
                                     </div>
@@ -118,7 +118,7 @@ export default function Service13() {
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor63.png" alt="" className="elementors63" />
+                <img src="/assets/images/elementor/elementor63.webp" alt="" className="elementors63" />
             </div>
         </>
     )

@@ -21,7 +21,7 @@ export default function Service10() {
                         <div className="col-lg-6" data-aos="zoom-out" data-aos-duration={1000}>
                             <div className="servicebrne8area margin-b30">
                                 <div className="servicebene-icons ts">
-                                    <img src="/assets/images/icons/tax-consulting6.png" alt="" className="ts" />
+                                    <img src="/assets/images/icons/tax-consulting6.webp" alt="" className="ts" />
                                 </div>
                                 <Link href="/servicemiddle" className="font-20 lineh-20 weight-600 color39 d-inline-block margin-b14 font-lora ts">Compliance
                                     with Tax Laws</Link>
@@ -33,7 +33,7 @@ export default function Service10() {
                         <div className="col-lg-6" data-aos="zoom-out" data-aos-duration={1200}>
                             <div className="servicebrne8area margin-b30">
                                 <div className="servicebene-icons ts">
-                                    <img src="/assets/images/icons/taxconsulting1.png" alt="" className="ts" />
+                                    <img src="/assets/images/icons/taxconsulting1.webp" alt="" className="ts" />
                                 </div>
                                 <Link href="/servicemiddle" className="font-20 lineh-20 weight-600 color39 d-inline-block margin-b14 font-lora ts">Tax
                                     Planning and Optimization</Link>
@@ -45,7 +45,7 @@ export default function Service10() {
                         <div className="col-lg-6" data-aos="zoom-out" data-aos-duration={1400}>
                             <div className="servicebrne8area margin-b30">
                                 <div className="servicebene-icons ts">
-                                    <img src="/assets/images/icons/tax-consulting4.png" alt="" className="ts" />
+                                    <img src="/assets/images/icons/tax-consulting4.webp" alt="" className="ts" />
                                 </div>
                                 <Link href="/servicemiddle" className="font-20 lineh-20 weight-600 color39 d-inline-block margin-b14 font-lora ts">Expertise
                                     and Knowledge</Link>
@@ -57,7 +57,7 @@ export default function Service10() {
                         <div className="col-lg-6" data-aos="zoom-out" data-aos-duration={1600}>
                             <div className="servicebrne8area margin-b30">
                                 <div className="servicebene-icons ts">
-                                    <img src="/assets/images/icons/tax-consulting2.png" alt="" className="ts" />
+                                    <img src="/assets/images/icons/tax-consulting2.webp" alt="" className="ts" />
                                 </div>
                                 <Link href="/servicemiddle" className="font-20 lineh-20 weight-600 color39 d-inline-block margin-b14 font-lora ts">Risk
                                     Management</Link>

@@ -50,7 +50,7 @@ export default function Pricing1() {
                         <div className="col-lg-4" data-aos="fade-up" data-aos-duration={1000}>
                             <div className="pricing2-textarea">
                                 <div className="service2-icon margin-b20">
-                                    <img src="/assets/images/icons/icon4.png" alt="Cross-Domain Expertise" />
+                                    <img src="/assets/images/icons/icon4.webp" alt="Cross-Domain Expertise" />
                                 </div>
                                 <h2 className="font-outfit font-24 weight-500 lineh-26 color-17 margin-b20">Cross-Domain Expertise</h2>
                                 <p className="font-outfit font-16 color-15 weight-400 lineh-26">Integrated solutions spanning audit, tax, corporate law, and international regulations—eliminating the need for multiple service providers.</p>
@@ -59,7 +59,7 @@ export default function Pricing1() {
                         <div className="col-lg-4" data-aos="fade-up" data-aos-duration={1200}>
                             <div className="pricing2-textarea">
                                 <div className="service2-icon margin-b20">
-                                    <img src="/assets/images/icons/icon5.png" alt="Technology-Driven" />
+                                    <img src="/assets/images/icons/icon5.webp" alt="Technology-Driven" />
                                 </div>
                                 <h2 className="font-outfit font-24 weight-500 lineh-26 color-17 margin-b20">Technology-Driven Delivery</h2>
                                 <p className="font-outfit font-16 color-15 weight-400 lineh-26">Leveraging modern tools, data analytics, and cloud platforms for efficient, accurate, and transparent service delivery.</p>
@@ -68,7 +68,7 @@ export default function Pricing1() {
                         <div className="col-lg-4" data-aos="fade-up" data-aos-duration={1400}>
                             <div className="pricing2-textarea">
                                 <div className="service2-icon margin-b20">
-                                    <img src="/assets/images/icons/icon6.png" alt="Integrity & Ethics" />
+                                    <img src="/assets/images/icons/icon6.webp" alt="Integrity & Ethics" />
                                 </div>
                                 <h2 className="font-outfit font-24 weight-500 lineh-26 color-17 margin-b20">Integrity & Ethics</h2>
                                 <p className="font-outfit font-16 color-15 weight-400 lineh-26">Uncompromising commitment to professional ethics, confidentiality, and independence in every engagement we undertake.</p>

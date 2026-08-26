@@ -6,7 +6,7 @@ export default function Service9() {
         <>
 
             <div className="secvice8-section-area section-padding8">
-                <img src="/assets/images/elementor/elementor51.png" alt="" className="elementors14" />
+                <img src="/assets/images/elementor/elementor51.webp" alt="" className="elementors14" />
                 <div className="container">
                     <div className="row">
                         <div className="col-lg-7 m-auto">
@@ -22,7 +22,7 @@ export default function Service9() {
                         <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
-                                    <img src="/assets/images/icons/taxconsulting1.png" alt="" className="ts" />
+                                    <img src="/assets/images/icons/taxconsulting1.webp" alt="" className="ts" />
                                 </div>
                                 <Link href="/servicemiddle" className="font-lora font-24 lineh-24 weight-600 color39 d-inline-block margin-b ts">Tax
                                     Planning</Link>
@@ -35,7 +35,7 @@ export default function Service9() {
                         <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
-                                    <img src="/assets/images/icons/tax-consulting2.png" alt="" className="ts" />
+                                    <img src="/assets/images/icons/tax-consulting2.webp" alt="" className="ts" />
                                 </div>
                                 <Link href="/servicemiddle" className="font-lora font-24 lineh-24 weight-600 color39 d-inline-block margin-b ts">Income Tax
                                     Preparation</Link>
@@ -48,7 +48,7 @@ export default function Service9() {
                         <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
-                                    <img src="/assets/images/icons/tax-consulting3.png" alt="" className="ts" />
+                                    <img src="/assets/images/icons/tax-consulting3.webp" alt="" className="ts" />
                                 </div>
                                 <Link href="/servicemiddle" className="font-lora font-24 lineh-24 weight-600 color39 d-inline-block margin-b ts">Corporate
                                     Tax Services</Link>
@@ -61,7 +61,7 @@ export default function Service9() {
                         <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
-                                    <img src="/assets/images/icons/tax-consulting4.png" alt="" className="ts" />
+                                    <img src="/assets/images/icons/tax-consulting4.webp" alt="" className="ts" />
                                 </div>
                                 <Link href="/servicemiddle" className="font-lora font-24 lineh-24 weight-600 color39 d-inline-block margin-b ts">International
                                     Taxation</Link>
@@ -74,7 +74,7 @@ export default function Service9() {
                         <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
-                                    <img src="/assets/images/icons/tax-consulting5.png" alt="" className="ts" />
+                                    <img src="/assets/images/icons/tax-consulting5.webp" alt="" className="ts" />
                                 </div>
                                 <Link href="/servicemiddle" className="font-lora font-24 lineh-24 weight-600 color39 d-inline-block margin-b ts">Sales and
                                     Use Tax Consulting</Link>
@@ -87,7 +87,7 @@ export default function Service9() {
                         <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
-                                    <img src="/assets/images/icons/tax-consulting6.png" alt="" className="ts" />
+                                    <img src="/assets/images/icons/tax-consulting6.webp" alt="" className="ts" />
                                 </div>
                                 <Link href="/servicemiddle" className="font-lora font-24 lineh-24 weight-600 color39 d-inline-block margin-b ts">Tax Audit
                                     Support</Link>

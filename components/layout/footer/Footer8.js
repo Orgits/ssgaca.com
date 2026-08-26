@@ -11,7 +11,7 @@ export default function Footer8() {
                                 <div className="row">
                                     <div className="col-lg-3">
                                         <div className="contact5-logo5-text1">
-                                            <img src="/assets/images/logo/logo13.png" alt="" />
+                                            <img src="/assets/images/logo/logo13.webp" alt="" />
                                             <p className="font-ks font-16 weight-500 lineh-26 colorhp1 margin-t margin-b24">Include
                                                 any additional information that may be relevant or helpful for visitors, such as
                                                 FAQs, pricing options, or service packages. Provide contact details.</p>
@@ -50,7 +50,7 @@ export default function Footer8() {
                                         <div className="contact-footer contactfooter8">
                                             <h1 className="font-20 color39 lineh-20 font-ks margin-b24 weight-600">Contact Us</h1>
                                             <div className="email4">
-                                                <img src="/assets/images/icons/email5.png" alt="" />
+                                                <img src="/assets/images/icons/email5.webp" alt="" />
                                                 <Link href="/mailto:info@ssgaca.com" className="font-16 lineh-24 colorhp1 weight-500 font-ks">info@ssgaca.com</Link>
                                             </div>
                                             <span className="location-fooetr ">
@@ -80,8 +80,8 @@ export default function Footer8() {
                                         </div>
                                     </div>
                                 </div>
-                                <img src="/assets/images/elementor/elementor54.png" alt="" className="elementors18" />
-                                <img src="/assets/images/elementor/elementor55.png" alt="" className="elementor19" />
+                                <img src="/assets/images/elementor/elementor54.webp" alt="" className="elementors18" />
+                                <img src="/assets/images/elementor/elementor55.webp" alt="" className="elementor19" />
                             </div>
                             <div className="border7" />
                             <div className="copyright6 text-center">

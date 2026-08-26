@@ -1,7 +1,7 @@
 'use client'
 
 export function OrganizationSchema() {
-    const siteUrl = 'https://ssgacas.com'
+    const siteUrl = 'https://ssgaca.com'
     const siteName = 'SSGA CAs'
 
     const schema = {
@@ -12,8 +12,8 @@ export function OrganizationSchema() {
         logo: `${siteUrl}/assets/images/logo/ssgaca-logo.svg`,
         sameAs: [
             'https://www.linkedin.com/company/ssga-cas',
-            'https://twitter.com/ssgacas',
-            'https://www.facebook.com/ssgacas',
+            'https://twitter.com/ssgaca',
+            'https://www.facebook.com/ssgaca',
         ],
         telephone: '+91-99538-56288',
         email: 'info@ssgaca.com',
@@ -70,7 +70,7 @@ export function OrganizationSchema() {
 }
 
 export function WebSiteSchema() {
-    const siteUrl = 'https://ssgacas.com'
+    const siteUrl = 'https://ssgaca.com'
     const siteName = 'SSGA CAs'
 
     const schema = {
@@ -96,7 +96,7 @@ export function WebSiteSchema() {
     )
 }
 
-export function ServiceSchema({ service, category, categorySlug, siteUrl = 'https://ssgacas.com' }) {
+export function ServiceSchema({ service, category, categorySlug, siteUrl = 'https://ssgaca.com' }) {
     const schema = {
         '@context': 'https://schema.org',
         '@type': 'Service',
@@ -191,7 +191,7 @@ export function WebPageSchema({ name, description, url, image, datePublished, da
         isPartOf: {
             '@type': 'WebSite',
             name: 'SSGA CAs',
-            url: 'https://ssgacas.com',
+            url: 'https://ssgaca.com',
         },
     }
 

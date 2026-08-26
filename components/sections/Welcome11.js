@@ -22,14 +22,14 @@ export default function Welcome11() {
                         </div>
                         <div className="col-lg-6">
                             <div className="welcome11-headerimages" data-aos="zoom-out" data-aos-duration={1200}>
-                                <img src="/assets/images/sectionimg/welcome11img1.png" alt="" className="welcomeiamges" />
-                                <img src="/assets/images/elementor/elementor75.png" alt="" className="elemnetors75 keyframe5" />
+                                <img src="/assets/images/sectionimg/welcome11img1.webp" alt="" className="welcomeiamges" />
+                                <img src="/assets/images/elementor/elementor75.webp" alt="" className="elemnetors75 keyframe5" />
                             </div>
                         </div>
                     </div>
 
                 </div>
-                <img src="/assets/images/elementor/elementor76.png" alt="" className="elementors76" />
+                <img src="/assets/images/elementor/elementor76.webp" alt="" className="elementors76" />
             </div>
         </>
     )

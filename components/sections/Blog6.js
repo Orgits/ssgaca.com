@@ -6,7 +6,7 @@ export default function Blog6() {
         <>
 
             <div className="BLOG6-SECTION-6AREA section-padding">
-                <img src="/assets/images/elementor/elemenor39.png" alt="" className="elementors6" />
+                <img src="/assets/images/elementor/elemenor39.webp" alt="" className="elementors6" />
                 <div className="container">
                     <div className="row">
                         <div className="col-lg-6 m-auto">
@@ -20,12 +20,12 @@ export default function Blog6() {
                         <div className="col-lg-6">
                             <div className="blog2-author-area">
                                 <div className="blog2-images" data-aos="zoom-out" data-aos-duration={1200}>
-                                    <img src="/assets/images/sectionimg/blog6img1.png" alt="" />
+                                    <img src="/assets/images/sectionimg/blog6img1.webp" alt="" />
                                 </div>
                                 <div className="blog-auhtor2-text blog2-author-poition " data-aos="zoom-out" data-aos-duration={1400}>
                                     <div className="blog2-ahtuor2 blog-2ahthor blog5auhto6 blog6scetio7">
                                         <div className="blog-date-list margin-b">
-                                            <img src="/assets/images/icons/daterane.png" alt="" />
+                                            <img src="/assets/images/icons/daterane.webp" alt="" />
                                             <Link href="#" className="font-16 lineh-16 font-nunito weight-600 colorwel ts">14 May
                                                 2023</Link>
                                         </div>
@@ -45,12 +45,12 @@ export default function Blog6() {
                         <div className="col-lg-6">
                             <div className="blog2-author-area">
                                 <div className="blog2-images" data-aos="zoom-out" data-aos-duration={1400}>
-                                    <img src="/assets/images/sectionimg/service5img1.png" alt="" />
+                                    <img src="/assets/images/sectionimg/service5img1.webp" alt="" />
                                 </div>
                                 <div className="blog-auhtor2-text blog2-author-poition" data-aos="zoom-out" data-aos-duration={1400}>
                                     <div className="blog2-ahtuor2 blog-2ahthor blog5auhto6 blog6scetio7">
                                         <div className="blog-date-list margin-b">
-                                            <img src="/assets/images/icons/daterane.png" alt="" />
+                                            <img src="/assets/images/icons/daterane.webp" alt="" />
                                             <Link href="#" className="font-16 lineh-16 font-nunito weight-600 colorwel ts">14 May
                                                 2023</Link>
                                         </div>
@@ -69,7 +69,7 @@ export default function Blog6() {
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor40.png" alt="" className="elemnetors7" />
+                <img src="/assets/images/elementor/elementor40.webp" alt="" className="elemnetors7" />
             </div>
         </>
     )

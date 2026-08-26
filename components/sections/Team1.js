@@ -21,7 +21,7 @@ export default function Team1() {
                         <div className="col-lg-3 margin-b30 col-md-6" data-aos="fade-right" data-aos-duration={1400}>
                             <div className="project-item-two">
                                 <div className="project-thumb-two">
-                                    <img src="/assets/images/sectionimg/team1.png" alt="" />
+                                    <img src="/assets/images/sectionimg/team1.webp" alt="" />
                                 </div>
                                 <div className="project-content-two">
                                     <ul>
@@ -40,7 +40,7 @@ export default function Team1() {
                         <div className="col-lg-3 margin-b30 col-md-6" data-aos="fade-right" data-aos-duration={1200}>
                             <div className="project-item-two">
                                 <div className="project-thumb-two">
-                                    <img src="/assets/images/sectionimg/team2.png" alt="" />
+                                    <img src="/assets/images/sectionimg/team2.webp" alt="" />
                                 </div>
                                 <div className="project-content-two">
                                     <ul>
@@ -60,7 +60,7 @@ export default function Team1() {
                         <div className="col-lg-3 margin-b30 col-md-6" data-aos="fade-right" data-aos-duration={1000}>
                             <div className="project-item-two">
                                 <div className="project-thumb-two">
-                                    <img src="/assets/images/sectionimg/team1.png" alt="" />
+                                    <img src="/assets/images/sectionimg/team1.webp" alt="" />
                                 </div>
                                 <div className="project-content-two">
                                     <ul>
@@ -80,7 +80,7 @@ export default function Team1() {
                         <div className="col-lg-3 margin-b30 col-md-6" data-aos="fade-right" data-aos-duration={800}>
                             <div className="project-item-two">
                                 <div className="project-thumb-two">
-                                    <img src="/assets/images/sectionimg/team3.png" alt="" />
+                                    <img src="/assets/images/sectionimg/team3.webp" alt="" />
                                 </div>
                                 <div className="project-content-two">
                                     <ul>

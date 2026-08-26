@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["DTAA Advisory", "Double Taxation Avoidance", "Tax Treaty", "Foreign Tax Credit", "Withholding Tax", "Cross-Border Tax"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/international-taxation/dtaa", siteName: "SSGA CAs", title: "DTAA Advisory Services | SSGA CAs", description: "Specialized advisory on Double Taxation Avoidance Agreements.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/international-taxation/dtaa", siteName: "SSGA CAs", title: "DTAA Advisory Services | SSGA CAs", description: "Specialized advisory on Double Taxation Avoidance Agreements.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "DTAA Advisory Services | SSGA CAs", description: "Specialized advisory on Double Taxation Avoidance Agreements.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -20,12 +20,12 @@ const siblingServices = [
 ]
 
 const relatedCategories = [
-    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img1.png" },
-    { name: "Audit & Assurance", href: "/services/audit-assurance", image: "/assets/images/sectionimg/servicev1img2.png" },
-    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img3.png" },
-    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img4.png" },
-    { name: "Accounting & Finance", href: "/services/accounting-finance", image: "/assets/images/sectionimg/servicev1img1.png" },
-    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.png" },
+    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img1.webp" },
+    { name: "Audit & Assurance", href: "/services/audit-assurance", image: "/assets/images/sectionimg/servicev1img2.webp" },
+    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img3.webp" },
+    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img4.webp" },
+    { name: "Accounting & Finance", href: "/services/accounting-finance", image: "/assets/images/sectionimg/servicev1img1.webp" },
+    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.webp" },
 ]
 
 const faqs = [
@@ -60,7 +60,7 @@ export default function DTAAPage() {
                         breadcrumbTitle="DTAA Advisory"
                         mainTitle="DTAA (Double Taxation Avoidance Agreement)"
                         mainDescription="We provide specialized advisory on DTAA to help businesses and individuals avoid being taxed twice on the same income in different countries. Our services ensure compliance with international tax treaties while optimizing tax liability."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Advisory on applicability of DTAA provisions for cross-border income",
                             "Assistance in claiming tax relief and exemptions under DTAA",

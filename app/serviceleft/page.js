@@ -97,7 +97,7 @@ export default function Home() {
                                 </div>
                                 <div className="col-lg-8">
                                     <div className="serviceauthior-area">
-                                        <img src="/assets/images/sectionimg/servicedeailsimg1.png" alt="" />
+                                        <img src="/assets/images/sectionimg/servicedeailsimg1.webp" alt="" />
                                         <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">Business Growth
                                             Plan</h1>
                                         <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">We are dedicated to providing
@@ -153,31 +153,31 @@ export default function Home() {
                                         <div className="row">
                                             <div className="col-lg-4">
                                                 <div className="checkservice-area">
-                                                    <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span>Management Consulting
+                                                    <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.webp" alt="" /></span>Management Consulting
                                                     </p>
                                                 </div>
                                                 <div className="checkservice-area">
-                                                    <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span>Financial Consulting
+                                                    <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.webp" alt="" /></span>Financial Consulting
                                                     </p>
                                                 </div>
                                             </div>
                                             <div className="col-lg-4">
                                                 <div className="checkservice-area">
-                                                    <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span>Customize Consulting
+                                                    <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.webp" alt="" /></span>Customize Consulting
                                                     </p>
                                                 </div>
                                                 <div className="checkservice-area">
-                                                    <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span>Clear Scope and
+                                                    <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.webp" alt="" /></span>Clear Scope and
                                                         Goals:</p>
                                                 </div>
                                             </div>
                                             <div className="col-lg-4">
                                                 <div className="checkservice-area">
-                                                    <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span>Sustainability
+                                                    <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.webp" alt="" /></span>Sustainability
                                                         Consulting</p>
                                                 </div>
                                                 <div className="checkservice-area">
-                                                    <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.png" alt="" /></span>Problem Solving </p>
+                                                    <p className="font-ks font-16 lineh-16 weight-600 color-29"><span><img src="/assets/images/icons/check1.webp" alt="" /></span>Problem Solving </p>
                                                 </div>
                                             </div>
                                         </div>
@@ -218,7 +218,7 @@ export default function Home() {
                                             </div>
                                             <div className="col-lg-6">
                                                 <div className="service3-imag1">
-                                                    <img src="/assets/images/sectionimg/servicev1img1.png" alt="" />
+                                                    <img src="/assets/images/sectionimg/servicev1img1.webp" alt="" />
                                                 </div>
                                             </div>
                                         </div>
@@ -241,7 +241,7 @@ export default function Home() {
                                             </div>
                                             <div className="col-lg-6">
                                                 <div className="service3-imag1">
-                                                    <img src="/assets/images/sectionimg/servicev1img2.png" alt="" />
+                                                    <img src="/assets/images/sectionimg/servicev1img2.webp" alt="" />
                                                 </div>
                                             </div>
                                         </div>
@@ -264,7 +264,7 @@ export default function Home() {
                                             </div>
                                             <div className="col-lg-6">
                                                 <div className="service3-imag1">
-                                                    <img src="/assets/images/sectionimg/servicev1img3.png" alt="" />
+                                                    <img src="/assets/images/sectionimg/servicev1img3.webp" alt="" />
                                                 </div>
                                             </div>
                                         </div>
@@ -287,7 +287,7 @@ export default function Home() {
                                             </div>
                                             <div className="col-lg-6">
                                                 <div className="service3-imag1">
-                                                    <img src="/assets/images/sectionimg/servicev1img4.png" alt="" />
+                                                    <img src="/assets/images/sectionimg/servicev1img4.webp" alt="" />
                                                 </div>
                                             </div>
                                         </div>
@@ -299,7 +299,7 @@ export default function Home() {
                     {/*===== SERVICE ENDS=======*/}
                     {/*===== FAQ STARTS=======*/}
                     <div className="faq-section-area section-padding5 otherbg">
-                        <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor24" />
+                        <img src="/assets/images/elementor/elementor23.webp" alt="" className="elementor24" />
                         <div className="container">
                             <div className="row">
                                 <div className="col-lg-7 m-auto">
@@ -452,12 +452,12 @@ export default function Home() {
                                 </div>
                             </div>
                         </div>
-                        <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor25" />
+                        <img src="/assets/images/elementor/elementor23.webp" alt="" className="elementor25" />
                     </div>
                     {/*===== FAQ END=======*/}
                     {/*===== CTA STARST=======*/}
                     <div className="cta5-section-area section-padding4">
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
+                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors72" />
                         <div className="container">
                             <div className="row align-items-center">
                                 <div className="col-lg-6">
@@ -480,7 +480,7 @@ export default function Home() {
                                 </div>
                             </div>
                         </div>
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
+                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors73" />
                     </div>
                 </div>
 

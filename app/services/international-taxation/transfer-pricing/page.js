@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["Transfer Pricing", "Arm's Length Pricing", "Transfer Pricing Documentation", "Benchmarking", "Country-by-Country Reporting", "Safe Harbor"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/international-taxation/transfer-pricing", siteName: "SSGA CAs", title: "Transfer Pricing Services | SSGA CAs", description: "End-to-end transfer pricing services for compliance with Indian and international tax regulations.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/international-taxation/transfer-pricing", siteName: "SSGA CAs", title: "Transfer Pricing Services | SSGA CAs", description: "End-to-end transfer pricing services for compliance with Indian and international tax regulations.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Transfer Pricing Services | SSGA CAs", description: "End-to-end transfer pricing services for compliance with Indian and international tax regulations.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -20,12 +20,12 @@ const siblingServices = [
 ]
 
 const relatedCategories = [
-    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img1.png" },
-    { name: "Audit & Assurance", href: "/services/audit-assurance", image: "/assets/images/sectionimg/servicev1img2.png" },
-    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img3.png" },
-    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img4.png" },
-    { name: "Accounting & Finance", href: "/services/accounting-finance", image: "/assets/images/sectionimg/servicev1img1.png" },
-    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.png" },
+    { name: "Taxation & Litigation", href: "/services/taxation", image: "/assets/images/sectionimg/servicev1img1.webp" },
+    { name: "Audit & Assurance", href: "/services/audit-assurance", image: "/assets/images/sectionimg/servicev1img2.webp" },
+    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img3.webp" },
+    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img4.webp" },
+    { name: "Accounting & Finance", href: "/services/accounting-finance", image: "/assets/images/sectionimg/servicev1img1.webp" },
+    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.webp" },
 ]
 
 const faqs = [
@@ -60,7 +60,7 @@ export default function TransferPricingPage() {
                         breadcrumbTitle="Transfer Pricing"
                         mainTitle="Transfer Pricing"
                         mainDescription="We provide end-to-end Transfer Pricing services to help businesses comply with Indian and international tax regulations while optimizing their global operations. Our services are designed to ensure that all cross-border and related-party transactions meet the arm's length standard and are fully documented to withstand regulatory scrutiny."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Arm's Length Pricing: Determination of fair pricing for international and domestic related-party transactions in line with OECD and Indian regulations",
                             "Documentation Compliance: Preparation and maintenance of transfer pricing documentation, master file, and country-by-country reporting",

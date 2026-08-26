@@ -30,7 +30,7 @@ export default function Counter2() {
                         </div>
                         <div className="col-lg-6">
                             <div className="counter-area">
-                                <img src="/assets/images/background/counetrbg.png" alt="" className="counetrbg" />
+                                <img src="/assets/images/background/counetrbg.webp" alt="" className="counetrbg" />
                                 <div className="row align-items-center">
                                     <div className="col-lg-6 col-md-6" data-aos="zoom-in" data-aos-duration={800}>
                                         <div className="counter1">
@@ -43,7 +43,7 @@ export default function Counter2() {
                                     <div className="col-lg-6 col-md-6" data-aos="zoom-in" data-aos-duration={1000}>
                                         <div className="counter1">
                                             <div className="counter-boxarea">
-                                                <img src="/assets/images/elementor/elementor4.png" alt="" className="elementor6" />
+                                                <img src="/assets/images/elementor/elementor4.webp" alt="" className="elementor6" />
                                                 <h1 className="font-40 font-lora weight-600 color-19 margin-b lineh-50"> <CounterUp count={35000} /></h1>
                                                 <p className="font-ks font-20 lineh-20 colorp weight-500">Retail Investors</p>
                                             </div>

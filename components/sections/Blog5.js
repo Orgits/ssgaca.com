@@ -21,12 +21,12 @@ export default function Blog5() {
                         <div className="col-lg-6">
                             <div className="blog2-author-area" data-aos="zoom-in" data-aos-duration={1000}>
                                 <div className="blog2-images">
-                                    <img src="/assets/images/sectionimg/blog2-img.png" alt="" />
+                                    <img src="/assets/images/sectionimg/blog2-img.webp" alt="" />
                                 </div>
                                 <div className="blog-auhtor2-text blog2-author-poition " data-aos="zoom-out" data-aos-duration={1200}>
                                     <div className="blog2-ahtuor2 blog-2ahthor blog5auhto6">
                                         <div className="blog-date-list margin-b">
-                                            <img src="/assets/images/icons/daterange1.png" alt="" />
+                                            <img src="/assets/images/icons/daterange1.webp" alt="" />
                                             <Link href="#" className="font-16 lineh-16 font-outfit weight-500 color ts">14 May 2023</Link>
                                         </div>
                                         <Link href="/blogmiddle" className="ts">
@@ -46,7 +46,7 @@ export default function Blog5() {
                             <div className="blog-auhtor2-text margin-b30" data-aos="zoom-in" data-aos-duration={1000} data-aos-easing="linear">
                                 <div className="blog2-ahtuor2 blog5auhto5">
                                     <div className="blog-date-list margin-b">
-                                        <img src="/assets/images/icons/daterane.png" alt="" className="ts" />
+                                        <img src="/assets/images/icons/daterane.webp" alt="" className="ts" />
                                         <Link href="#" className="font-16 lineh-16 font-outfit weight-500 color-17 ts">14 May 2023</Link>
                                     </div>
                                     <Link href="/blogmiddle">
@@ -63,7 +63,7 @@ export default function Blog5() {
                             <div className="blog-auhtor2-text " data-aos="zoom-in" data-aos-duration={1200} data-aos-easing="linear">
                                 <div className="blog2-ahtuor2 blog5auhto5">
                                     <div className="blog-date-list margin-b">
-                                        <img src="/assets/images/icons/daterane.png" alt="" className="ts" />
+                                        <img src="/assets/images/icons/daterane.webp" alt="" className="ts" />
                                         <Link href="#" className="font-16 lineh-16 font-outfit weight-500 color-17 ts">14 May 2023</Link>
                                     </div>
                                     <Link href="/blogmiddle">

@@ -18,7 +18,7 @@ export default function FAQAccordionClient({ faqs }) {
 
     return (
         <div className="faq-section-area section-padding5 otherbg">
-            <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor24" />
+            <img src="/assets/images/elementor/elementor23.webp" alt="" className="elementor24" />
             <div className="container">
                 <div className="row">
                     <div className="col-lg-7 m-auto">
@@ -74,7 +74,7 @@ export default function FAQAccordionClient({ faqs }) {
                     </div>
                 </div>
             </div>
-            <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor25" />
+            <img src="/assets/images/elementor/elementor23.webp" alt="" className="elementor25" />
         </div>
     )
 }

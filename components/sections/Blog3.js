@@ -20,11 +20,11 @@ export default function Blog3() {
                         <div className="col-lg-4 col-md-6" data-aos="fade-right" data-aos-duration={1000}>
                             <div className="blog1-boxarea">
                                 <div className="blog1-img">
-                                    <img src="/assets/images/sectionimg/blog1.png" alt="" />
+                                    <img src="/assets/images/sectionimg/blog1.webp" alt="" />
                                 </div>
                                 <div className="blog1-padding">
                                     <div className="blog1-text">
-                                        <img src="/assets/images/icons/vector1.png" alt="" />
+                                        <img src="/assets/images/icons/vector1.webp" alt="" />
                                         <Link href="#">
                                             <p className="font-ks font-16 weight-500 color-18 lineh-26">02 Nov 2023</p>
                                         </Link>
@@ -41,11 +41,11 @@ export default function Blog3() {
                         <div className="col-lg-4 col-md-6" data-aos="fade-right" data-aos-duration={1200}>
                             <div className="blog1-boxarea">
                                 <div className="blog1-img">
-                                    <img src="/assets/images/sectionimg/blog2.png" alt="" />
+                                    <img src="/assets/images/sectionimg/blog2.webp" alt="" />
                                 </div>
                                 <div className="blog1-padding">
                                     <div className="blog1-text">
-                                        <img src="/assets/images/icons/vector1.png" alt="" />
+                                        <img src="/assets/images/icons/vector1.webp" alt="" />
                                         <Link href="#">
                                             <p className="font-ks font-16 weight-500 color-18 lineh-26">02 Nov 2023</p>
                                         </Link>
@@ -62,11 +62,11 @@ export default function Blog3() {
                         <div className="col-lg-4 col-md-6" data-aos="fade-right" data-aos-duration={1400}>
                             <div className="blog1-boxarea">
                                 <div className="blog1-img">
-                                    <img src="/assets/images/sectionimg/blog3.png" alt="" />
+                                    <img src="/assets/images/sectionimg/blog3.webp" alt="" />
                                 </div>
                                 <div className="blog1-padding">
                                     <div className="blog1-text">
-                                        <img src="/assets/images/icons/vector1.png" alt="" />
+                                        <img src="/assets/images/icons/vector1.webp" alt="" />
                                         <Link href="#">
                                             <p className="font-ks font-16 weight-500 color-18 lineh-26">02 Nov 2023</p>
                                         </Link>

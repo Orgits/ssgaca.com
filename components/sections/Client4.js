@@ -98,13 +98,13 @@ export default function Client4() {
                         <div className="col-lg-1" />
                         <div className="col-lg-6" data-aos="zoom-out" data-aos-duration={1600}>
                             <div className="companyimgaes">
-                                <img src="/assets/images/sectionimg/companyimg2.png" alt="" />
+                                <img src="/assets/images/sectionimg/companyimg2.webp" alt="" />
                             </div>
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor37.png" alt="" className="elementor-16" />
-                <img src="/assets/images/elementor/elementor38.png" alt="" className="elementors5" />
+                <img src="/assets/images/elementor/elementor37.webp" alt="" className="elementor-16" />
+                <img src="/assets/images/elementor/elementor38.webp" alt="" className="elementors5" />
             </div>
         </>
     )

@@ -6,7 +6,7 @@ export default function Welcome3() {
         <>
 
             <div className="welcome-header-area">
-                <img src="/assets/images/elementor/elementor1.png" alt="" className="elementor1" />
+                <img src="/assets/images/elementor/elementor1.webp" alt="" className="elementor1" />
                 <div className="container">
                     <div className="row align-items-center">
                         <div className="col-lg-6" data-aos="fade-left" data-aos-duration={1000}>
@@ -25,16 +25,16 @@ export default function Welcome3() {
                         <div className="col-lg-6">
                             <div className="welcome-headerimg" data-aos="zoom-out" data-aos-duration={1000}>
                                 <div className="welcome-img1">
-                                    <img src="/assets/images/sectionimg/welcome-img1.png" alt="" className="imgw-100" />
+                                    <img src="/assets/images/sectionimg/welcome-img1.webp" alt="" className="imgw-100" />
                                 </div>
                                 <div className="elementor-imgages">
-                                    <img src="/assets/images/elementor/elementor3.png" alt="" className="elementor3" />
+                                    <img src="/assets/images/elementor/elementor3.webp" alt="" className="elementor3" />
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor2.png" alt="" className="elementor-2" />
+                <img src="/assets/images/elementor/elementor2.webp" alt="" className="elementor-2" />
             </div>
         </>
     )

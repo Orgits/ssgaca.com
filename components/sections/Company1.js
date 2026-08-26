@@ -48,7 +48,7 @@ export default function Company1() {
                         </div>
                         <div className="col-lg-6" data-aos="zoom-out" data-aos-duration={1000}>
                             <div className="company-images">
-                                <img src="/assets/images/sectionimg/company-img1.png" alt="SSGA CAs Expertise" />
+                                <img src="/assets/images/sectionimg/company-img1.webp" alt="SSGA CAs Expertise" />
                             </div>
                         </div>
                     </div>

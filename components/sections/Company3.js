@@ -32,7 +32,7 @@ export default function Company3() {
                         <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={1200}>
                             <div className="works9-boxarea margin-b30">
                                 <div className="works-author-icon margin-b24">
-                                    <img src="/assets/images/icons/exporticon2.png" alt="" className="ts" />
+                                    <img src="/assets/images/icons/exporticon2.webp" alt="" className="ts" />
                                     <h1 className="title-head font-42 weight-600 lineh-40 font-lora color-21">02</h1>
                                 </div>
                                 <Link href="/servicemiddle" className="font-lora font-24 lineh-26 ts weight-600 color-h9 d-inline-block margin-b">Nexa Guard

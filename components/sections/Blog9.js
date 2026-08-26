@@ -20,11 +20,11 @@ export default function Blog9() {
                         <div className="col-lg-6  col-md-6" data-aos="zoom-out" data-aos-easing="linear" data-aos-duration={1000}>
                             <div className="blog9-boxarea">
                                 <div className="blog9-authorarea">
-                                    <img src="/assets/images/sectionimg/blog9img1.png" alt="" />
+                                    <img src="/assets/images/sectionimg/blog9img1.webp" alt="" />
                                 </div>
                                 <div className="blog9auhtor-texrea">
                                     <div className="blog1-text">
-                                        <img src="/assets/images/icons/vector1.png" alt="" className="ts" />
+                                        <img src="/assets/images/icons/vector1.webp" alt="" className="ts" />
                                         <Link href="#" className="color-h7">
                                             <p className="font-ks font-16 weight-500 color-h7 lineh-26 ts">02 Nov 2023</p>
                                         </Link>
@@ -42,11 +42,11 @@ export default function Blog9() {
                         <div className="col-lg-6  col-md-6" data-aos="zoom-out" data-aos-easing="linear" data-aos-duration={1200}>
                             <div className="blog9-boxarea">
                                 <div className="blog9-authorarea">
-                                    <img src="/assets/images/sectionimg/blog9img2.png" alt="" />
+                                    <img src="/assets/images/sectionimg/blog9img2.webp" alt="" />
                                 </div>
                                 <div className="blog9auhtor-texrea">
                                     <div className="blog1-text">
-                                        <img src="/assets/images/icons/vector1.png" alt="" className="ts" />
+                                        <img src="/assets/images/icons/vector1.webp" alt="" className="ts" />
                                         <Link href="#" className="color-h7">
                                             <p className="font-ks font-16 weight-500 color-h7 lineh-26 ts">02 Nov 2023</p>
                                         </Link>

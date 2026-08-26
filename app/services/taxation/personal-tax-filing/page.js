@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["Personal Tax Filing", "ITR Filing", "Tax Planning", "Capital Gains", "DTAA Relief", "TDS Reconciliation"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/taxation/personal-tax-filing", siteName: "SSGA CAs", title: "Personal Tax Filing Services | SSGA CAs", description: "Personal income tax filing for salaried, self-employed, and investors.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/taxation/personal-tax-filing", siteName: "SSGA CAs", title: "Personal Tax Filing Services | SSGA CAs", description: "Personal income tax filing for salaried, self-employed, and investors.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Personal Tax Filing Services | SSGA CAs", description: "Personal income tax filing for salaried, self-employed, and investors.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -19,12 +19,12 @@ const siblingServices = [
 ]
 
 const relatedCategories = [
-    { name: "Audit & Assurance", href: "/services/audit-assurance", image: "/assets/images/sectionimg/servicev1img1.png" },
-    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img2.png" },
-    { name: "International Taxation", href: "/services/international-taxation", image: "/assets/images/sectionimg/servicev1img3.png" },
-    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img4.png" },
-    { name: "Accounting & Finance", href: "/services/accounting-finance", image: "/assets/images/sectionimg/servicev1img1.png" },
-    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.png" },
+    { name: "Audit & Assurance", href: "/services/audit-assurance", image: "/assets/images/sectionimg/servicev1img1.webp" },
+    { name: "Corporate Compliance", href: "/services/corporate-compliance", image: "/assets/images/sectionimg/servicev1img2.webp" },
+    { name: "International Taxation", href: "/services/international-taxation", image: "/assets/images/sectionimg/servicev1img3.webp" },
+    { name: "GST Compliance", href: "/services/gst-compliance", image: "/assets/images/sectionimg/servicev1img4.webp" },
+    { name: "Accounting & Finance", href: "/services/accounting-finance", image: "/assets/images/sectionimg/servicev1img1.webp" },
+    { name: "NRI Services", href: "/services/nri-services", image: "/assets/images/sectionimg/servicev1img2.webp" },
 ]
 
 const faqs = [
@@ -59,7 +59,7 @@ export default function PersonalTaxFilingPage() {
                         breadcrumbTitle="Personal Tax Filing"
                         mainTitle="Personal Tax Filing"
                         mainDescription="Filing income tax returns can be confusing with ever-changing rules, deductions, and compliance requirements. We make personal tax filing simple, accurate, and stress-free. Whether you are a salaried individual, self-employed professional, or investor, our experts ensure maximum tax savings while keeping you fully compliant."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Filing of ITR for Salaried, Self-Employed, and Investors",
                             "Computation of Income from salary, house property, capital gains, business/profession, and other sources",

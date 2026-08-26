@@ -11,7 +11,7 @@ export default function Footer12() {
                                 <div className="row">
                                     <div className="col-lg-3 col-md-6">
                                         <div className="footer-all-logos">
-                                            <img src="/assets/images/logo/logo20.png" alt="" />
+                                            <img src="/assets/images/logo/logo20.webp" alt="" />
                                             <p className="font-outfit font-16 lineh-26 weight-400 color opacity1 margin-t">Include
                                                 any additional information that may be relevant or helpful for visitors, such as
                                                 FAQs, pricing options, or service packages. Provide contact details.</p>
@@ -97,7 +97,7 @@ export default function Footer12() {
                             </div>
                         </div>
                     </div>
-                    <img src="/assets/images/elementor/elementor79.png" alt="" className="elementors79" />
+                    <img src="/assets/images/elementor/elementor79.webp" alt="" className="elementors79" />
                 </div>
             </div>
 

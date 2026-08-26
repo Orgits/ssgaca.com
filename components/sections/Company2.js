@@ -29,7 +29,7 @@ export default function Company2() {
                         <div className="col-lg-6">
                             <div className="works-servicearea margin-b30 equel" data-aos="fade-right" data-aos-duration={1000}>
                                 <div className="worksicons5">
-                                    <img src="/assets/images/icons/document4.png" alt="" />
+                                    <img src="/assets/images/icons/document4.webp" alt="" />
                                 </div>
                                 <div className="workstext">
                                     <Link href="/servicemiddle" className="font-outfit font-24 weight-600 color37 margin-b14 lineh-26 d-inline-block ts">Understanding
@@ -40,7 +40,7 @@ export default function Company2() {
                             </div>
                             <div className="works-servicearea margin-b30" data-aos="fade-right" data-aos-duration={1200}>
                                 <div className="worksicons5">
-                                    <img src="/assets/images/icons/calculator1.png" alt="" />
+                                    <img src="/assets/images/icons/calculator1.webp" alt="" />
                                 </div>
                                 <div className="workstext">
                                     <Link href="/servicemiddle" className="font-outfit font-24 weight-600 color37 margin-b14 lineh-26 d-inline-block ts">Comprehensive
@@ -51,7 +51,7 @@ export default function Company2() {
                             </div>
                             <div className="works-servicearea" data-aos="fade-right" data-aos-duration={1400}>
                                 <div className="worksicons5">
-                                    <img src="/assets/images/icons/financial1.png" alt="" />
+                                    <img src="/assets/images/icons/financial1.webp" alt="" />
                                 </div>
                                 <div className="workstext">
                                     <Link href="/servicemiddle" className="font-outfit font-24 weight-600 color37 margin-b14 lineh-26 d-inline-block ts">Success

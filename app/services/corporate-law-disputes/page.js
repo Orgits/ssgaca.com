@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["Corporate Law Disputes", "Shareholder Disputes", "Director Disputes", "NCLT", "NCLAT", "Corporate Governance"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/corporate-law-disputes", siteName: "SSGA CAs", title: "Corporate Law Disputes | SSGA CAs", description: "Expert advisory and representation in Corporate Law Disputes.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/corporate-law-disputes", siteName: "SSGA CAs", title: "Corporate Law Disputes | SSGA CAs", description: "Expert advisory and representation in Corporate Law Disputes.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Corporate Law Disputes | SSGA CAs", description: "Expert advisory and representation in Corporate Law Disputes.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -44,7 +44,7 @@ export default function CorporateLawDisputesPage() {
                         breadcrumbTitle="Corporate Law Disputes"
                         mainTitle="Corporate Law Disputes"
                         mainDescription="At SSGA CAs, we provide expert advisory and representation in Corporate Law Disputes, helping businesses resolve conflicts related to governance, shareholders, directors, and compliance matters. Our team ensures that disputes are managed efficiently while minimizing disruption to operations."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Handling shareholder and director disputes",
                             "Resolution of conflicts arising from corporate governance issues",

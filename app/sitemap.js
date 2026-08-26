@@ -1,7 +1,7 @@
 import { serviceCategories, allServices } from '@/lib/services'
 
 export default function sitemap() {
-    const baseUrl = 'https://ssgacas.com'
+    const baseUrl = 'https://ssgaca.com'
     const lastModified = new Date()
 
     const staticPages = [

@@ -6,7 +6,7 @@ export default function Service1() {
         <>
 
             <div className="service-3-section-area section-padding5">
-                <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor24" />
+                <img src="/assets/images/elementor/elementor23.webp" alt="" className="elementor24" />
                 <div className="container">
                     <div className="row">
                         <div className="col-lg-12" data-aos="fade-up" data-aos-duration={800}>
@@ -22,7 +22,7 @@ export default function Service1() {
                             <div className="service4-boxarea5 text-center margin-b24">
                                 <div className="service5-boxarea5">
                                     <div className="service5-icons margin-b20">
-                                        <img src="/assets/images/icons/defense1.png" alt="" />
+                                        <img src="/assets/images/icons/defense1.webp" alt="" />
                                     </div>
                                     <Link href="/servicemiddle">
                                         <p className="font-lora font-20 lineh-26 weight-600 color-31">Criminal Defense</p>
@@ -34,7 +34,7 @@ export default function Service1() {
                             <div className="service4-boxarea5 text-center margin-b24">
                                 <div className="service5-boxarea5">
                                     <div className="service5-icons margin-b20">
-                                        <img src="/assets/images/icons/injury1.png" alt="" />
+                                        <img src="/assets/images/icons/injury1.webp" alt="" />
                                     </div>
                                     <Link href="/servicemiddle">
                                         <p className="font-lora font-20 lineh-26 weight-600 color-31">Personal Injury</p>
@@ -46,7 +46,7 @@ export default function Service1() {
                             <div className="service4-boxarea5 text-center margin-b24">
                                 <div className="service5-boxarea5">
                                     <div className="service5-icons margin-b20">
-                                        <img src="/assets/images/icons/law1.png" alt="" />
+                                        <img src="/assets/images/icons/law1.webp" alt="" />
                                     </div>
                                     <Link href="/servicemiddle">
                                         <p className="font-lora font-20 lineh-26 weight-600 color-31">Family Law</p>
@@ -58,7 +58,7 @@ export default function Service1() {
                             <div className="service4-boxarea5 text-center margin-b24">
                                 <div className="service5-boxarea5">
                                     <div className="service5-icons margin-b20">
-                                        <img src="/assets/images/icons/law2.png" alt="" />
+                                        <img src="/assets/images/icons/law2.webp" alt="" />
                                     </div>
                                     <Link href="/servicemiddle">
                                         <p className="font-lora font-20 lineh-26 weight-600 color-31">Financial Law</p>
@@ -70,7 +70,7 @@ export default function Service1() {
                             <div className="service4-boxarea5 text-center">
                                 <div className="service5-boxarea5">
                                     <div className="service5-icons margin-b20">
-                                        <img src="/assets/images/icons/litigation1.png" alt="" />
+                                        <img src="/assets/images/icons/litigation1.webp" alt="" />
                                     </div>
                                     <Link href="/servicemiddle">
                                         <p className="font-lora font-20 lineh-26 weight-600 color-31">Civil Litigation</p>
@@ -82,7 +82,7 @@ export default function Service1() {
                             <div className="service4-boxarea5 text-center">
                                 <div className="service5-boxarea5">
                                     <div className="service5-icons margin-b20">
-                                        <img src="/assets/images/icons/law3.png" alt="" />
+                                        <img src="/assets/images/icons/law3.webp" alt="" />
                                     </div>
                                     <Link href="/servicemiddle">
                                         <p className="font-lora font-20 lineh-26 weight-600 color-31">Insurance Law</p>
@@ -94,7 +94,7 @@ export default function Service1() {
                             <div className="service4-boxarea5 text-center">
                                 <div className="service5-boxarea5">
                                     <div className="service5-icons margin-b20">
-                                        <img src="/assets/images/icons/personal1.png" alt="" />
+                                        <img src="/assets/images/icons/personal1.webp" alt="" />
                                     </div>
                                     <Link href="/servicemiddle">
                                         <p className="font-lora font-20 lineh-26 weight-600 color-31">Sexual Harassment</p>
@@ -106,7 +106,7 @@ export default function Service1() {
                             <div className="service4-boxarea5 text-center">
                                 <div className="service5-boxarea5">
                                     <div className="service5-icons margin-b20">
-                                        <img src="/assets/images/icons/rules1.png" alt="" />
+                                        <img src="/assets/images/icons/rules1.webp" alt="" />
                                     </div>
                                     <Link href="/servicemiddle">
                                         <p className="font-lora font-20 lineh-26 weight-600 color-31">Rules and Legislation</p>
@@ -122,7 +122,7 @@ export default function Service1() {
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor25" />
+                <img src="/assets/images/elementor/elementor23.webp" alt="" className="elementor25" />
             </div>
         </>
     )

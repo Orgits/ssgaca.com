@@ -6,7 +6,7 @@ export default function Service11() {
         <>
 
             <div className="service9-section-area section-padding8">
-                <img src="/assets/images/elementor/elementor59.png" alt="" className="elementors59" />
+                <img src="/assets/images/elementor/elementor59.webp" alt="" className="elementors59" />
                 <div className="container">
                     <div className="row">
                         <div className="col-lg-6 m-auto">
@@ -22,10 +22,10 @@ export default function Service11() {
                         <div className="col-lg-4 col-md-6" data-aos="fade-right" data-aos-duration={1000}>
                             <div className="service9-boxarea margin-b30">
                                 <div className="service9-images">
-                                    <img src="/assets/images/sectionimg/service9img1.png" alt="" />
+                                    <img src="/assets/images/sectionimg/service9img1.webp" alt="" />
                                 </div>
                                 <div className="service9icons">
-                                    <img src="/assets/images/icons/service9icon4.png" alt="" />
+                                    <img src="/assets/images/icons/service9icon4.webp" alt="" />
                                 </div>
                                 <div className="service9-texreas">
                                     <Link href="/servicemiddle" className="font-lora font-24 weight-600 lineh-26 color-h9 margin-b d-inline-block ts">Risk
@@ -41,10 +41,10 @@ export default function Service11() {
                         <div className="col-lg-4 col-md-6" data-aos="fade-right" data-aos-duration={1200}>
                             <div className="service9-boxarea margin-b30">
                                 <div className="service9-images">
-                                    <img src="/assets/images/sectionimg/service9img2.png" alt="" />
+                                    <img src="/assets/images/sectionimg/service9img2.webp" alt="" />
                                 </div>
                                 <div className="service9icons">
-                                    <img src="/assets/images/icons/service9icon5.png" alt="" />
+                                    <img src="/assets/images/icons/service9icon5.webp" alt="" />
                                 </div>
                                 <div className="service9-texreas">
                                     <Link href="/servicemiddle" className="font-lora font-24 weight-600 lineh-26 color-h9 margin-b d-inline-block ts">Beacon
@@ -60,10 +60,10 @@ export default function Service11() {
                         <div className="col-lg-4 col-md-6" data-aos="fade-right" data-aos-duration={1400}>
                             <div className="service9-boxarea margin-b30">
                                 <div className="service9-images">
-                                    <img src="/assets/images/sectionimg/service9img3.png" alt="" />
+                                    <img src="/assets/images/sectionimg/service9img3.webp" alt="" />
                                 </div>
                                 <div className="service9icons">
-                                    <img src="/assets/images/icons/service9icon6.png" alt="" />
+                                    <img src="/assets/images/icons/service9icon6.webp" alt="" />
                                 </div>
                                 <div className="service9-texreas">
                                     <Link href="/servicemiddle" className="font-lora font-24 weight-600 lineh-26 color-h9 margin-b d-inline-block ts">Risk
@@ -78,7 +78,7 @@ export default function Service11() {
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor60.png" alt="" className="elementors60" />
+                <img src="/assets/images/elementor/elementor60.webp" alt="" className="elementors60" />
             </div>
         </>
     )

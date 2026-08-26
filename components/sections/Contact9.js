@@ -9,9 +9,9 @@ export default function Contact9() {
                     <div className="row align-items-center">
                         <div className="col-lg-6" data-aos="fade-right" data-aos-duration={1000}>
                             <div className="contact3-image3">
-                                <img src="/assets/images/elementor/elementor17.png" alt="" className="elementor-17" />
+                                <img src="/assets/images/elementor/elementor17.webp" alt="" className="elementor-17" />
                                 <div className="contact1-img">
-                                    <img src="/assets/images/sectionimg/contact1.png" alt="" />
+                                    <img src="/assets/images/sectionimg/contact1.webp" alt="" />
                                 </div>
                             </div>
                         </div>

@@ -8,7 +8,7 @@ export const metadata = {
     keywords: ["Expat Taxation", "Expatriate Tax", "Foreign Tax Credit", "FEMA", "RBI", "Relocation Tax"],
     authors: [{ name: "SSGA CAs" }],
     robots: "index, follow",
-    openGraph: { type: "website", locale: "en_IN", url: "https://ssgacas.com/services/expat-taxation", siteName: "SSGA CAs", title: "Expat Taxation Services | SSGA CAs", description: "Specialized expat tax services for cross-border compliance.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
+    openGraph: { type: "website", locale: "en_IN", url: "https://ssgaca.com/services/expat-taxation", siteName: "SSGA CAs", title: "Expat Taxation Services | SSGA CAs", description: "Specialized expat tax services for cross-border compliance.", images: [{ url: "/assets/images/logo/ssgaca-logo.svg", width: 1200, height: 630, alt: "SSGA CAs" }] },
     twitter: { card: "summary_large_image", title: "Expat Taxation Services | SSGA CAs", description: "Specialized expat tax services for cross-border compliance.", images: ["/assets/images/logo/ssgaca-logo.svg"] },
 }
 
@@ -43,7 +43,7 @@ export default function ExpatTaxationPage() {
                         breadcrumbTitle="Expat Taxation"
                         mainTitle="Expat Taxation"
                         mainDescription="At SSGA CAs, we provide specialized Expat Taxation services for individuals working abroad or relocating to India. Our advisory ensures compliance with Indian and foreign tax laws while optimizing tax efficiency."
-                        mainImage="/assets/images/sectionimg/servicedeailsimg1.png"
+                        mainImage="/assets/images/sectionimg/servicedeailsimg1.webp"
                         services={[
                             "Income tax filing and advisory for expatriates in India and Indians working overseas",
                             "Guidance on claiming tax exemptions, deductions, and foreign tax credits",

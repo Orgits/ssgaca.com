@@ -6,7 +6,7 @@ export default function Service14() {
         <>
 
             <div className="servicebene10-section-area section-padding8">
-                <img src="/assets/images/elementor/elementor65.png" alt="" className="elementors65" />
+                <img src="/assets/images/elementor/elementor65.webp" alt="" className="elementors65" />
                 <div className="container">
                     <div className="row">
                         <div className="col-lg-6 m-auto">
@@ -23,7 +23,7 @@ export default function Service14() {
                             <div className="servicebene10-boxarea">
                                 <div className="servicespan">
                                     <div className="service-allspan">
-                                        <img src="/assets/images/icons/check1.png" alt="" className="ts" />
+                                        <img src="/assets/images/icons/check1.webp" alt="" className="ts" />
                                     </div>
                                     <div className="service10-textarea ts">
                                         <Link href="/servicemiddle" className="font-lora font-20 lineh-20 weight-600 colorhp3 margin-b d-inline-block ts">Tailored
@@ -40,7 +40,7 @@ export default function Service14() {
                                 <div className="servicespan">
                                     <div className="service-allspan">
                                         <span>
-                                            <img src="/assets/images/icons/check1.png" alt="" className="ts" />
+                                            <img src="/assets/images/icons/check1.webp" alt="" className="ts" />
                                         </span>
                                     </div>
                                     <div className="service10-textarea ts">
@@ -58,7 +58,7 @@ export default function Service14() {
                                 <div className="servicespan">
                                     <div className="service-allspan">
                                         <span>
-                                            <img src="/assets/images/icons/check1.png" alt="" className="ts" />
+                                            <img src="/assets/images/icons/check1.webp" alt="" className="ts" />
                                         </span>
                                     </div>
                                     <div className="service10-textarea ts">
@@ -76,7 +76,7 @@ export default function Service14() {
                                 <div className="servicespan">
                                     <div className="service-allspan">
                                         <span>
-                                            <img src="/assets/images/icons/check1.png" alt="" className="ts" />
+                                            <img src="/assets/images/icons/check1.webp" alt="" className="ts" />
                                         </span>
                                     </div>
                                     <div className="service10-textarea ts">
@@ -91,7 +91,7 @@ export default function Service14() {
                         </div>
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor66.png" alt="" className="elmentors66" />
+                <img src="/assets/images/elementor/elementor66.webp" alt="" className="elmentors66" />
             </div>
         </>
     )

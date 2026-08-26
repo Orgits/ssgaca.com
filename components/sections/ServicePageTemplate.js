@@ -18,12 +18,12 @@ export default function ServicePage({ slug }: ServicePageProps) {
     }
 
     const siblingServices = getSiblingServices(slug)
-    const serviceUrl = `https://ssgacas.com/services/${service.categorySlug}/${slug}`
+    const serviceUrl = `https://ssgaca.com/services/${service.categorySlug}/${slug}`
 
     const breadcrumbs = [
-        { name: 'Home', url: 'https://ssgacas.com' },
-        { name: 'Services', url: 'https://ssgacas.com/services' },
-        { name: service.category, url: `https://ssgacas.com/services/${service.categorySlug}` },
+        { name: 'Home', url: 'https://ssgaca.com' },
+        { name: 'Services', url: 'https://ssgaca.com/services' },
+        { name: service.category, url: `https://ssgaca.com/services/${service.categorySlug}` },
         { name: service.name, url: serviceUrl },
     ]
 
@@ -37,7 +37,7 @@ export default function ServicePage({ slug }: ServicePageProps) {
                 name={`${service.name} | SSGA CAs`}
                 description={service.metaDescription}
                 url={serviceUrl}
-                image={service.image ? `https://ssgacas.com${service.image}` : undefined}
+                image={service.image ? `https://ssgaca.com${service.image}` : undefined}
                 author="SSGA CAs"
             />
             {faqs.length > 0 && <FAQSchema faqs={faqs} />}
@@ -76,7 +76,7 @@ export default function ServicePage({ slug }: ServicePageProps) {
                                                                 <div key={bulletIndex} className="col-lg-6 margin-b16">
                                                                     <div className="checkservice-area">
                                                                         <p className="font-ks font-16 lineh-16 weight-600 color-29">
-                                                                            <span><img src="/assets/images/icons/check1.png" alt="" /></span> {bullet}
+                                                                            <span><img src="/assets/images/icons/check1.webp" alt="" /></span> {bullet}
                                                                         </p>
                                                                     </div>
                                                                 </div>
@@ -94,7 +94,7 @@ export default function ServicePage({ slug }: ServicePageProps) {
                                             <ul>
                                                 {service.whyChoose.map((reason, index) => (
                                                     <li key={index} className="font-ks font-16 lineh-26 weight-500 color-30 margin-b12">
-                                                        <span><img src="/assets/images/icons/check1.png" alt="" className="margin-r10" /></span> {reason}
+                                                        <span><img src="/assets/images/icons/check1.webp" alt="" className="margin-r10" /></span> {reason}
                                                     </li>
                                                 ))}
                                             </ul>
@@ -193,7 +193,7 @@ export default function ServicePage({ slug }: ServicePageProps) {
                 {faqs.length > 0 && <FAQAccordion faqs={faqs} />}
                 {service.ctaText && (
                     <div className="cta5-section-area section-padding4">
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
+                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors72" />
                         <div className="container">
                             <div className="row align-items-center">
                                 <div className="col-lg-6">
@@ -217,7 +217,7 @@ export default function ServicePage({ slug }: ServicePageProps) {
                                 </div>
                             </div>
                         </div>
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
+                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors73" />
                     </div>
                 )}
             </div>
