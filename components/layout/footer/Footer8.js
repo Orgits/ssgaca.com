@@ -1,4 +1,6 @@
+"use client";
 import Link from "next/link"
+import NewsletterForm from "@/components/sections/NewsletterForm"
 
 export default function Footer8() {
     return (
@@ -69,13 +71,13 @@ export default function Footer8() {
                                             <div className="contact6-ctafrom8">
                                                 <h1 className="font-20 font-lora weight-600 lineh-20 color39">Subscribe Our
                                                     Newsletter</h1>
-                                                <form className="form7">
-                                                    <input type="text" placeholder="Enter Your email" />
-                                                    <div className="contact5-btn15">
-                                                        <button className="font-ks font-16 weight-700 lineh-16 color consulitingbt7 text-right">Subscribe
-                                                            <span><i className="fa-solid fa-arrow-right" /></span></button>
-                                                    </div>
-                                                </form>
+                                                <NewsletterForm 
+                                                    formType="newsletter"
+                                                    inputPlaceholder="Enter Your email"
+                                                    buttonText="Subscribe"
+                                                    buttonClassName="font-ks font-16 weight-700 lineh-16 color consulitingbt7 text-right"
+                                                    formClassName="form7"
+                                                />
                                             </div>
                                         </div>
                                     </div>

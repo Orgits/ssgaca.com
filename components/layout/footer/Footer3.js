@@ -1,4 +1,6 @@
+"use client";
 import Link from "next/link"
+import NewsletterForm from "@/components/sections/NewsletterForm"
 
 export default function Footer3() {
     return (
@@ -21,15 +23,13 @@ export default function Footer3() {
                                     <div className="col-lg-2" />
                                     <div className="col-lg-4" data-aos="fade-left" data-aos-duration={1000}>
                                         <div className="cta-from-area">
-                                            <form>
-                                                <div className="input-area">
-                                                    <input type="text" placeholder="Enter Your email" />
-                                                </div>
-                                                <div className="theme-btn2 margin-t32 cta-from">
-                                                    <button type="submit" className="font-16 weight-700 lineh-26 color font-ks theme-get-tex">Subscribe
-                                                        <img src="/assets/images/icons/arrowright.svg" alt="" /></button>
-                                                </div>
-                                            </form>
+                                            <NewsletterForm 
+                                                formType="newsletter"
+                                                inputPlaceholder="Enter Your email"
+                                                buttonText="Subscribe"
+                                                buttonClassName="font-16 weight-700 lineh-26 color font-ks theme-get-tex"
+                                                formClassName=""
+                                            />
                                         </div>
                                     </div>
                                 </div>

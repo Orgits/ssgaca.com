@@ -85,6 +85,8 @@ export default function PayrollProcessingPage() {
                             { text: "Get a Quote", href: "/contact", variant: "secondary" },
                         ]}
                         categoryTitle="Accounting & Finance Services"
+                        currentSlug="payroll-processing"
+                        currentCategoryHref="/services/accounting-finance"
                     />
                 </div>
             </Layout>

@@ -1,9 +1,31 @@
-
+"use client";
+import { useState, useRef } from "react";
+import { useWeb3Form } from "@/hooks/useWeb3Form";
 
 export default function Cta11() {
+    const formRef = useRef(null);
+    const { submitForm, isSubmitting, submitStatus, submitMessage } = useWeb3Form('newsletter');
+
+    const handleSubmit = async (e) => {
+        e.preventDefault();
+        const form = formRef.current;
+        if (!form) return;
+
+        const formData = new FormData(form);
+        const data = {
+            email: formData.get('email') || '',
+            page_url: typeof window !== 'undefined' ? window.location.href : '',
+        };
+
+        const result = await submitForm(data);
+
+        if (result.success) {
+            form.reset();
+        }
+    };
+
     return (
         <>
-
             <div className="cta11-section-area section-padding4">
                 <div className="container">
                     <div className="row align-items-center">
@@ -19,9 +41,16 @@ export default function Cta11() {
                         <div className="col-lg-1" />
                         <div className="col-lg-4">
                             <div className="cta11-authorarea">
-                                <form>
-                                    <input type="text" placeholder="Email Adderss" />
-                                    <button type="submit">Subscribe Now</button>
+                                <form ref={formRef} onSubmit={handleSubmit} noValidate>
+                                    <input type="email" name="email" placeholder="Email Address" required />
+                                    {submitStatus && (
+                                        <div className={`form-message ${submitStatus}`} style={{ marginTop: '10px', padding: '10px', borderRadius: '4px', backgroundColor: submitStatus === 'success' ? '#d4edda' : '#f8d7da', color: submitStatus === 'success' ? '#155724' : '#721c24', fontSize: '14px' }}>
+                                            {submitMessage}
+                                        </div>
+                                    )}
+                                    <button type="submit" disabled={isSubmitting}>
+                                        {isSubmitting ? 'Subscribing...' : 'Subscribe Now'}
+                                    </button>
                                 </form>
                             </div>
                         </div>

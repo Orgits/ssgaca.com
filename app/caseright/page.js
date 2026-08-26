@@ -1,11 +1,36 @@
-
+"use client";
 import Layout from "@/components/layout/Layout"
 import Link from "next/link"
-export default function Home() {
+import { useState, useRef } from "react"
+import { useWeb3Form } from "@/hooks/useWeb3Form"
+
+export default function CaseRightPage() {
+    const quoteFormRef = useRef(null);
+    const { submitForm, isSubmitting, submitStatus, submitMessage } = useWeb3Form('quote_request');
+
+    const handleQuoteSubmit = async (e) => {
+        e.preventDefault();
+        const form = quoteFormRef.current;
+        if (!form) return;
+
+        const formData = new FormData(form);
+        const data = {
+            name: formData.get('name') || '',
+            email: formData.get('email') || '',
+            phone: formData.get('phone') || '',
+            message: formData.get('message') || '',
+            page_url: typeof window !== 'undefined' ? window.location.href : '',
+        };
+
+        const result = await submitForm(data);
+
+        if (result.success) {
+            form.reset();
+        }
+    };
 
     return (
         <>
-
             <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Business Strategy">
                 <div>
                     <div className="serviceleft-section-area section-padding5">
@@ -122,169 +147,176 @@ export default function Home() {
                                         </div>
                                     </div>
                                 </div>
-                                <div className="col-lg-4">
-                                    <div className="secrch-areacase">
-                                        <h1 className="font-24 lineh-24 weight-600 color-29  font-lora margin-b24">Search</h1>
-                                        <form>
-                                            <div className="caseinput-area">
-                                                <input type="text" placeholder="Search..." />
-                                                <span><i className="fa-solid fa-magnifying-glass" /></span>
-                                            </div>
-                                        </form>
-                                    </div>
-                                    <div className="tags-area margin-t32">
-                                        <h1 className="font-24 lineh-24 weight-600 color-29  font-lora margin-b24">Popular Tags</h1>
-                                        <ul>
-                                            <li><Link href="#" className="font-ks font-16 lineh-26 weight-500 color-29 m-0">Consulting</Link></li>
-                                            <li><Link href="#" className="font-ks font-16 lineh-26 weight-500 color-29">Business</Link></li>
-                                            <li><Link href="#" className="font-ks font-16 lineh-26 weight-500 color-29">Finance</Link></li>
-                                        </ul>
-                                        <ul>
-                                            <li><Link href="#" className="font-ks font-16 lineh-26 weight-500 color-29 m-0">Business
-                                                Evaluation</Link></li>
-                                            <li><Link href="#" className="font-ks font-16 lineh-26 weight-500 color-29">Advice Business</Link>
-                                            </li>
-                                        </ul>
-                                        <ul>
-                                            <li><Link href="#" className="font-ks font-16 lineh-26 weight-500 color-29 m-0">Consulting
-                                                Process</Link></li>
-                                            <li><Link href="#" className="font-ks font-16 lineh-26 weight-500 color-29">Marketing</Link></li>
-                                        </ul>
-                                    </div>
-                                    <div className="needed-section">
-                                        <h1 className="font-lora font-24 lineh-30 weight-600 color-29 margin-b24">If You Need Any Help
-                                            Contact With Us</h1>
-                                        <Link href="#" className="font-16 weight-700 color fon-ks lineh-16"><img src="/assets/images/icons/phone9.svg" alt="" />+91 705 2101 786</Link>
-                                    </div>
-                                    <div className="quito-contact">
-                                        <h1 className="font-24 lineh-24 weight-600 color-29  font-lora margin-b20">Get A Free Quote</h1>
-                                        <div className="row">
-                                            <div className="col-lg-12">
-                                                <div className="quitoinput">
-                                                    <input type="text" placeholder="Your Name" />
-                                                </div>
-                                                <div className="quitoinput">
-                                                    <input type="email" placeholder="Email Adderss" />
-                                                </div>
-                                                <div className="quitoinput">
-                                                    <input type="number" placeholder="Phone Number" />
-                                                </div>
-                                                <div className="quitoinput">
-                                                    <textarea cols={30} rows={10} placeholder="Your Message" />
-                                                </div>
-                                                <button type="submit" className="quitobtn font-ks font-16 lineh-16 weight-700 color ">Submit
-                                                    Now <span><i className="fa-solid fa-arrow-right" /></span></button>
-                                            </div>
+                            </div>
+                            <div className="col-lg-4">
+                                <div className="secrch-areacase">
+                                    <h1 className="font-24 lineh-24 weight-600 color-29  font-lora margin-b24">Search</h1>
+                                    <form>
+                                        <div className="caseinput-area">
+                                            <input type="text" placeholder="Search..." />
+                                            <span><i className="fa-solid fa-magnifying-glass" /></span>
                                         </div>
-                                    </div>
+                                    </form>
+                                </div>
+                                <div className="tags-area margin-t32">
+                                    <h1 className="font-24 lineh-24 weight-600 color-29  font-lora margin-b24">Popular Tags</h1>
+                                    <ul>
+                                        <li><Link href="#" className="font-ks font-16 lineh-26 weight-500 color-29 m-0">Consulting</Link></li>
+                                        <li><Link href="#" className="font-ks font-16 lineh-26 weight-500 color-29">Business</Link></li>
+                                        <li><Link href="#" className="font-ks font-16 lineh-26 weight-500 color-29">Finance</Link></li>
+                                    </ul>
+                                    <ul>
+                                        <li><Link href="#" className="font-ks font-16 lineh-26 weight-500 color-29 m-0">Business
+                                            Evaluation</Link></li>
+                                        <li><Link href="#" className="font-ks font-16 lineh-26 weight-500 color-29">Advice Business</Link>
+                                        </li>
+                                    </ul>
+                                    <ul>
+                                        <li><Link href="#" className="font-ks font-16 lineh-26 weight-500 color-29 m-0">Consulting
+                                            Process</Link></li>
+                                        <li><Link href="#" className="font-ks font-16 lineh-26 weight-500 color-29">Marketing</Link></li>
+                                    </ul>
+                                </div>
+                                <div className="needed-section">
+                                    <h1 className="font-lora font-24 lineh-30 weight-600 color-29 margin-b24">If You Need Any Help
+                                        Contact With Us</h1>
+                                    <Link href="#" className="font-16 weight-700 color fon-ks lineh-16"><img src="/assets/images/icons/phone9.svg" alt="" />+91 705 2101 786</Link>
+                                </div>
+                                <div className="quito-contact">
+                                    <h1 className="font-24 lineh-24 weight-600 color-29  font-lora margin-b20">Get A Free Quote</h1>
+                                    <form ref={quoteFormRef} onSubmit={handleQuoteSubmit} className="row" noValidate>
+                                        <div className="col-lg-12">
+                                            <div className="quitoinput">
+                                                <input type="text" name="name" placeholder="Your Name" required />
+                                            </div>
+                                            <div className="quitoinput">
+                                                <input type="email" name="email" placeholder="Email Address" required />
+                                            </div>
+                                            <div className="quitoinput">
+                                                <input type="tel" name="phone" placeholder="Phone Number" required />
+                                            </div>
+                                            <div className="quitoinput">
+                                                <textarea name="message" cols={30} rows={10} placeholder="Your Message" required></textarea>
+                                            </div>
+                                            {submitStatus && (
+                                                <div className="col-lg-12">
+                                                    <div className={`form-message ${submitStatus}`} style={{ marginTop: '16px', padding: '12px', borderRadius: '4px', backgroundColor: submitStatus === 'success' ? '#d4edda' : '#f8d7da', color: submitStatus === 'success' ? '#155724' : '#721c24' }}>
+                                                        {submitMessage}
+                                                    </div>
+                                                </div>
+                                            )}
+                                            <button type="submit" className="quitobtn font-ks font-16 lineh-16 weight-700 color " disabled={isSubmitting}>
+                                                {isSubmitting ? 'Submitting...' : 'Submit Now'} <span><i className="fa-solid fa-arrow-right" /></span>
+                                            </button>
+                                        </div>
+                                    </form>
                                 </div>
                             </div>
                         </div>
-                    </div>
-                    {/*===== SERVCERIGHT END=======*/}
-                    {/*===== FAQ STARTS=======*/}
-                    <div className="faq-section-area section-padding8">
-                        <img src="/assets/images/elementor/elementor23.webp" alt="" className="elementor24" />
-                        <div className="container">
-                            <div className="row">
-                                <div className="col-lg-7 m-auto">
-                                    <div className="faq-textarea margin-b60 text-center">
-                                        <h1 className="font-lora font-48 lineh-52 color-29 weight-600 margin-b">View More Case Study</h1>
-                                    </div>
-                                </div>
-                            </div>
-                            <div className="row">
-                                <div className="col-lg-4">
-                                    <div className="single-portfolio singlecase">
-                                        <div className="portfolio-images singleportfolio">
-                                            <img src="/assets/images/sectionimg/case-img1.webp" alt="" />
-                                        </div>
-                                        <div className="portfolio-textarea">
-                                            <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14"><Link href="/casemiddle" className="color-17">Problem Statement</Link></h1>
-                                            <p className="font-outfit weight-400 color-17 lineh-26 font-16">The landing page should clearly
-                                                to the tax communicate the unique value and benefits. </p>
-                                            <div className="portfolio-visible-textarea margin-t">
-                                                <p className="font-outfit weight-400 color-17 lineh-26 font-16">Discuss how the consultant
-                                                    worked with the client to implement the proposed solution. To this may involve
-                                                    outlining the steps taken.</p>
-                                                <Link href="/casemiddle" className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more">LEARN
-                                                    MORE <span><i className="fa-solid fa-arrow-right-long" /></span></Link>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="col-lg-4">
-                                    <div className="single-portfolio singlecase">
-                                        <div className="portfolio-images singleportfolio">
-                                            <img src="/assets/images/sectionimg/case-img2.webp" alt="" />
-                                        </div>
-                                        <div className="portfolio-textarea">
-                                            <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14"><Link href="/casemiddle" className="color-17">Business Strategy</Link></h1>
-                                            <p className="font-outfit weight-400 color-17 lineh-26 font-16">The landing page should clearly
-                                                to the tax communicate the unique value and benefits. </p>
-                                            <div className="portfolio-visible-textarea margin-t">
-                                                <p className="font-outfit weight-400 color-17 lineh-26 font-16">Discuss how the consultant
-                                                    worked with the client to implement the proposed solution. To this may involve
-                                                    outlining the steps taken.</p>
-                                                <Link href="/casemiddle" className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more">LEARN
-                                                    MORE <span><i className="fa-solid fa-arrow-right-long" /></span></Link>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="col-lg-4">
-                                    <div className="single-portfolio singlecase">
-                                        <div className="portfolio-images singleportfolio">
-                                            <img src="/assets/images/sectionimg/case-img3.webp" alt="" />
-                                        </div>
-                                        <div className="portfolio-textarea">
-                                            <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14"><Link href="/casemiddle" className="color-17">Solutions Development</Link></h1>
-                                            <p className="font-outfit weight-400 color-17 lineh-26 font-16">The landing page should clearly
-                                                to the tax communicate the unique value and benefits. </p>
-                                            <div className="portfolio-visible-textarea margin-t">
-                                                <p className="font-outfit weight-400 color-17 lineh-26 font-16">Discuss how the consultant
-                                                    worked with the client to implement the proposed solution. To this may involve
-                                                    outlining the steps taken.</p>
-                                                <Link href="/casemiddle" className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more">LEARN
-                                                    MORE <span><i className="fa-solid fa-arrow-right-long" /></span></Link>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <img src="/assets/images/elementor/elementor23.webp" alt="" className="elementor25" />
-                    </div>
-                    {/*===== FAQ END=======*/}
-                    {/*===== CTA STARST=======*/}
-                    <div className="cta5-section-area section-padding4">
-                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors72" />
-                        <div className="container">
-                            <div className="row align-items-center">
-                                <div className="col-lg-6">
-                                    <div className="cta5-auhtor6-area">
-                                        <h1 className="font-lora font-48 lineh-52 color weight-600 margin-b text-capitalize">Get expert Law
-                                            advice on criminal strategies</h1>
-                                        <p className="font-ks font-16 lineh-26 weight-500 color-21">We believe that informed clients make
-                                            better Law decisions. As part of our service, we'll provide educational resources and
-                                            workshops to help.</p>
-                                    </div>
-                                </div>
-                                <div className="col-lg-2" />
-                                <div className="col-lg-4">
-                                    <div className="cta5-btn5-sexction">
-                                        <Link href="/contact1" className="theme6-btn6 bakgrnd5 font-ks lineh-16 weight-700 color font-16">Get Law Advice
-                                            <span><i className="fa-solid fa-arrow-right" /></span></Link>
-                                        <Link href="/contact2" className="theme6-btn6 backgrnd6 font-ks lineh-16 weight-700 color-29 font-16">Contact Us
-                                            <span><i className="fa-solid fa-arrow-right" /></span></Link>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors73" />
                     </div>
                 </div>
-
+                {/*===== SERVCERIGHT END=======*/}
+                {/*===== FAQ STARTS=======*/}
+                <div className="faq-section-area section-padding8">
+                    <img src="/assets/images/elementor/elementor23.webp" alt="" className="elementor24" />
+                    <div className="container">
+                        <div className="row">
+                            <div className="col-lg-7 m-auto">
+                                <div className="faq-textarea margin-b60 text-center">
+                                    <h1 className="font-lora font-48 lineh-52 color-29 weight-600 margin-b">View More Case Study</h1>
+                                </div>
+                            </div>
+                        </div>
+                        <div className="row">
+                            <div className="col-lg-4">
+                                <div className="single-portfolio singlecase">
+                                    <div className="portfolio-images singleportfolio">
+                                        <img src="/assets/images/sectionimg/case-img1.webp" alt="" />
+                                    </div>
+                                    <div className="portfolio-textarea">
+                                        <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14"><Link href="/casemiddle" className="color-17">Problem Statement</Link></h1>
+                                        <p className="font-outfit weight-400 color-17 lineh-26 font-16">The landing page should clearly
+                                            to the tax communicate the unique value and benefits. </p>
+                                        <div className="portfolio-visible-textarea margin-t">
+                                            <p className="font-outfit weight-400 color-17 lineh-26 font-16">Discuss how the consultant
+                                                worked with the client to implement the proposed solution. To this may involve
+                                                outlining the steps taken.</p>
+                                            <Link href="/casemiddle" className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more">LEARN
+                                                MORE <span><i className="fa-solid fa-arrow-right-long" /></span></Link>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div className="col-lg-4">
+                                <div className="single-portfolio singlecase">
+                                    <div className="portfolio-images singleportfolio">
+                                        <img src="/assets/images/sectionimg/case-img2.webp" alt="" />
+                                    </div>
+                                    <div className="portfolio-textarea">
+                                        <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14"><Link href="/casemiddle" className="color-17">Business Strategy</Link></h1>
+                                        <p className="font-outfit weight-400 color-17 lineh-26 font-16">The landing page should clearly
+                                            to the tax communicate the unique value and benefits. </p>
+                                        <div className="portfolio-visible-textarea margin-t">
+                                            <p className="font-outfit weight-400 color-17 lineh-26 font-16">Discuss how the consultant
+                                                worked with the client to implement the proposed solution. To this may involve
+                                                outlining the steps taken.</p>
+                                            <Link href="/casemiddle" className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more">LEARN
+                                                MORE <span><i className="fa-solid fa-arrow-right-long" /></span></Link>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div className="col-lg-4">
+                                <div className="single-portfolio singlecase">
+                                    <div className="portfolio-images singleportfolio">
+                                        <img src="/assets/images/sectionimg/case-img3.webp" alt="" />
+                                    </div>
+                                    <div className="portfolio-textarea">
+                                        <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14"><Link href="/casemiddle" className="color-17">Solutions Development</Link></h1>
+                                        <p className="font-outfit weight-400 color-17 lineh-26 font-16">The landing page should clearly
+                                            to the tax communicate the unique value and benefits. </p>
+                                        <div className="portfolio-visible-textarea margin-t">
+                                            <p className="font-outfit weight-400 color-17 lineh-26 font-16">Discuss how the consultant
+                                                worked with the client to implement the proposed solution. To this may involve
+                                                outlining the steps taken.</p>
+                                            <Link href="/casemiddle" className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more">LEARN
+                                                MORE <span><i className="fa-solid fa-arrow-right-long" /></span></Link>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <img src="/assets/images/elementor/elementor23.webp" alt="" className="elementor25" />
+                </div>
+                {/*===== FAQ END=======*/}
+                {/*===== CTA STARST=======*/}
+                <div className="cta5-section-area section-padding4">
+                    <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors72" />
+                    <div className="container">
+                        <div className="row align-items-center">
+                            <div className="col-lg-6">
+                                <div className="cta5-auhtor6-area">
+                                    <h1 className="font-lora font-48 lineh-52 color weight-600 margin-b text-capitalize">Get expert Law
+                                        advice on criminal strategies</h1>
+                                    <p className="font-ks font-16 lineh-26 weight-500 color-21">We believe that informed clients make
+                                        better Law decisions. As part of our service, we'll provide educational resources and
+                                        workshops to help.</p>
+                                </div>
+                            </div>
+                            <div className="col-lg-2" />
+                            <div className="col-lg-4">
+                                <div className="cta5-btn5-sexction">
+                                    <Link href="/contact1" className="theme6-btn6 bakgrnd5 font-ks lineh-16 weight-700 color font-16">Get Law Advice
+                                        <span><i className="fa-solid fa-arrow-right" /></span></Link>
+                                    <Link href="/contact2" className="theme6-btn6 backgrnd6 font-ks lineh-16 weight-700 color-29 font-16">Contact Us
+                                        <span><i className="fa-solid fa-arrow-right" /></span></Link>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors73" />
+                </div>
             </Layout>
         </>
     )

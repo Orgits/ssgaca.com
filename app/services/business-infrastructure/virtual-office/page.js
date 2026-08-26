@@ -83,6 +83,8 @@ export default function VirtualOfficePage() {
                             { text: "Get a Quote", href: "/contact", variant: "secondary" },
                         ]}
                         categoryTitle="Business Infrastructure Services"
+                        currentSlug="virtual-office-services"
+                        currentCategoryHref="/services/business-infrastructure"
                     />
                 </div>
             </Layout>

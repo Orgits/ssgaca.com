@@ -82,6 +82,8 @@ export default function ResidentDirectorPage() {
                             { text: "Get a Quote", href: "/contact", variant: "secondary" },
                         ]}
                         categoryTitle="Business Infrastructure Services"
+                        currentSlug="resident-director-services"
+                        currentCategoryHref="/services/business-infrastructure"
                     />
                 </div>
             </Layout>

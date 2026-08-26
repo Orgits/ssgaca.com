@@ -86,6 +86,8 @@ export default function PersonalTaxFilingPage() {
                             { text: "Get a Quote", href: "/contact", variant: "secondary" },
                         ]}
                         categoryTitle="Taxation & Litigation Services"
+                        currentSlug="personal-tax-filing"
+                        currentCategoryHref="/services/taxation"
                     />
                 </div>
             </Layout>

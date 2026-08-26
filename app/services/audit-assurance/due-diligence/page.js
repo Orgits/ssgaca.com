@@ -83,6 +83,8 @@ export default function DueDiligencePage() {
                             { text: "Get a Quote", href: "/contact", variant: "secondary" },
                         ]}
                         categoryTitle="Audit & Assurance Services"
+                        currentSlug="due-diligence"
+                        currentCategoryHref="/services/audit-assurance"
                     />
                 </div>
             </Layout>

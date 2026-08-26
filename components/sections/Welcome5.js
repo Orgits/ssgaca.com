@@ -1,9 +1,31 @@
-
+"use client";
+import { useState, useRef } from "react";
+import { useWeb3Form } from "@/hooks/useWeb3Form";
 
 export default function Welcome5() {
+    const formRef = useRef(null);
+    const { submitForm, isSubmitting, submitStatus, submitMessage } = useWeb3Form('welcome_consultation');
+
+    const handleSubmit = async (e) => {
+        e.preventDefault();
+        const form = formRef.current;
+        if (!form) return;
+
+        const formData = new FormData(form);
+        const data = {
+            email: formData.get('email') || '',
+            page_url: typeof window !== 'undefined' ? window.location.href : '',
+        };
+
+        const result = await submitForm(data);
+
+        if (result.success) {
+            form.reset();
+        }
+    };
+
     return (
         <>
-
             <div className="welcome5-section-area">
                 <img src="/assets/images/elementor/ball1.webp" alt="" className="ball1 aniamtion-key-2" />
                 <img src="/assets/images/elementor/ball2.webp" alt="" className="ball2 aniamtion-key-4" />
@@ -21,13 +43,19 @@ export default function Welcome5() {
                                     is unique. Our consultants work closely with you to comprehend your objectives, challenges,
                                     and aspirations. </p>
                                 <div className="form5-srea" data-aos="fade-up" data-aos-duration={1200}>
-                                    <form>
+                                    <form ref={formRef} onSubmit={handleSubmit} noValidate>
                                         <div className="inputhome5">
-                                            <input type="email" placeholder="Enter your email" />
+                                            <input type="email" name="email" placeholder="Enter your email" required />
                                         </div>
+                                        {submitStatus && (
+                                            <div className={`form-message ${submitStatus}`} style={{ marginTop: '10px', padding: '10px', borderRadius: '4px', backgroundColor: submitStatus === 'success' ? '#d4edda' : '#f8d7da', color: submitStatus === 'success' ? '#155724' : '#721c24', fontSize: '14px' }}>
+                                                {submitMessage}
+                                            </div>
+                                        )}
                                         <div className="home5button">
-                                            <button type="submit" className="font-outfit font-16 lineh-16 weight-700 color button13">Schedule A
-                                                Consultation</button>
+                                            <button type="submit" className="font-outfit font-16 lineh-16 weight-700 color button13" disabled={isSubmitting}>
+                                                {isSubmitting ? 'Scheduling...' : 'Schedule A Consultation'}
+                                            </button>
                                         </div>
                                     </form>
                                 </div>

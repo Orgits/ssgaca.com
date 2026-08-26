@@ -84,6 +84,8 @@ export default function BookkeepingPage() {
                             { text: "Get a Quote", href: "/contact", variant: "secondary" },
                         ]}
                         categoryTitle="Accounting & Finance Services"
+                        currentSlug="bookkeeping-services"
+                        currentCategoryHref="/services/accounting-finance"
                     />
                 </div>
             </Layout>

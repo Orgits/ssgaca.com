@@ -83,6 +83,8 @@ export default function CorporateGovernancePage() {
                             { text: "Get a Quote", href: "/contact", variant: "secondary" },
                         ]}
                         categoryTitle="Corporate Compliance Services"
+                        currentSlug="corporate-governance"
+                        currentCategoryHref="/services/corporate-compliance"
                     />
                 </div>
             </Layout>

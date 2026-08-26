@@ -1,8 +1,37 @@
 
+"use client";
 import VideoPopup from "@/components/elements/VideoPopup"
 import Layout from "@/components/layout/Layout"
 import Link from "next/link"
-export default function Home() {
+import { useRef } from "react"
+import { useWeb3Form } from "@/hooks/useWeb3Form"
+
+export default function BlogLeftPage() {
+    const commentFormRef = useRef(null);
+    const { submitForm, isSubmitting, submitStatus, submitMessage } = useWeb3Form('blog_comment');
+
+    const handleCommentSubmit = async (e) => {
+        e.preventDefault();
+        const form = commentFormRef.current;
+        if (!form) return;
+
+        const formData = new FormData(form);
+        const data = {
+            first_name: formData.get('first_name') || '',
+            last_name: formData.get('last_name') || '',
+            email: formData.get('email') || '',
+            phone: formData.get('phone') || '',
+            subject: formData.get('subject') || '',
+            message: formData.get('message') || '',
+            page_url: typeof window !== 'undefined' ? window.location.href : '',
+        };
+
+        const result = await submitForm(data);
+
+        if (result.success) {
+            form.reset();
+        }
+    };
 
     return (
         <>
@@ -348,42 +377,52 @@ export default function Home() {
                                         <p className="font-ks font-16 lineh-26 weight-500 color-30">Provide clear contact information,
                                             including phone number, email, and address.</p>
                                         <div className="row">
-                                            <div className="col-lg-6">
-                                                <div className="bloginput">
-                                                    <input type="text" placeholder="First Name" />
+                                            <form ref={commentFormRef} onSubmit={handleCommentSubmit} noValidate>
+                                                <div className="col-lg-6">
+                                                    <div className="bloginput">
+                                                        <input type="text" name="first_name" placeholder="First Name" required />
+                                                    </div>
                                                 </div>
-                                            </div>
-                                            <div className="col-lg-6">
-                                                <div className="bloginput">
-                                                    <input type="text" placeholder="Last Name" className="font-ks" />
+                                                <div className="col-lg-6">
+                                                    <div className="bloginput">
+                                                        <input type="text" name="last_name" placeholder="Last Name" className="font-ks" required />
+                                                    </div>
                                                 </div>
-                                            </div>
-                                            <div className="col-lg-6">
-                                                <div className="bloginput">
-                                                    <input type="email" placeholder="Email" className="font-ks" />
+                                                <div className="col-lg-6">
+                                                    <div className="bloginput">
+                                                        <input type="email" name="email" placeholder="Email" className="font-ks" required />
+                                                    </div>
                                                 </div>
-                                            </div>
-                                            <div className="col-lg-6">
-                                                <div className="bloginput">
-                                                    <input type="number" placeholder="Phone" className="font-ks" />
+                                                <div className="col-lg-6">
+                                                    <div className="bloginput">
+                                                        <input type="tel" name="phone" placeholder="Phone" className="font-ks" />
+                                                    </div>
                                                 </div>
-                                            </div>
-                                            <div className="col-lg-12">
-                                                <div className="bloginput">
-                                                    <input type="text" placeholder="Subject" className="font-ks" />
+                                                <div className="col-lg-12">
+                                                    <div className="bloginput">
+                                                        <input type="text" name="subject" placeholder="Subject" className="font-ks" required />
+                                                    </div>
                                                 </div>
-                                            </div>
-                                            <div className="col-lg-12">
-                                                <div className="bloginput">
-                                                    <textarea cols={30} rows={10} placeholder="Message" className="font-ks" />
+                                                <div className="col-lg-12">
+                                                    <div className="bloginput">
+                                                        <textarea name="message" cols={30} rows={10} placeholder="Message" className="font-ks" required></textarea>
+                                                    </div>
                                                 </div>
-                                            </div>
-                                            <div className="col-lg-12 text-right">
-                                                <div className="textbtn">
-                                                    <button type="submit" className="quitobtn font-ks font-16 lineh-16 weight-700 color text-right">Submit
-                                                        Now <span><i className="fa-solid fa-arrow-right" /></span></button>
+                                                {submitStatus && (
+                                                    <div className="col-lg-12">
+                                                        <div className={`form-message ${submitStatus}`} style={{ marginTop: '16px', padding: '12px', borderRadius: '4px', backgroundColor: submitStatus === 'success' ? '#d4edda' : '#f8d7da', color: submitStatus === 'success' ? '#155724' : '#721c24' }}>
+                                                            {submitMessage}
+                                                        </div>
+                                                    </div>
+                                                )}
+                                                <div className="col-lg-12 text-right">
+                                                    <div className="textbtn">
+                                                        <button type="submit" className="quitobtn font-ks font-16 lineh-16 weight-700 color text-right" disabled={isSubmitting}>
+                                                            {isSubmitting ? 'Submitting...' : 'Submit Now'} <span><i className="fa-solid fa-arrow-right" /></span>
+                                                        </button>
+                                                    </div>
                                                 </div>
-                                            </div>
+                                            </form>
                                         </div>
                                     </div>
                                 </div>

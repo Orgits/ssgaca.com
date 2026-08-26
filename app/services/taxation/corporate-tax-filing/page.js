@@ -87,6 +87,8 @@ export default function CorporateTaxFilingPage() {
                             { text: "Get a Quote", href: "/contact", variant: "secondary" },
                         ]}
                         categoryTitle="Taxation & Litigation Services"
+                        currentSlug="corporate-tax-filing"
+                        currentCategoryHref="/services/taxation"
                     />
                 </div>
             </Layout>

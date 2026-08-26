@@ -82,6 +82,8 @@ export default function CorporateLawDisputesPage() {
                             { text: "Get a Quote", href: "/contact", variant: "secondary" },
                         ]}
                         categoryTitle="Taxation & Litigation Services"
+                        currentSlug="corporate-law-disputes"
+                        currentCategoryHref="/services/taxation"
                     />
                 </div>
             </Layout>

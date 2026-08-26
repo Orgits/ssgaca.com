@@ -1,7 +1,8 @@
 "use client";
 import Layout from "@/components/layout/Layout";
 import Link from "next/link";
-import { useState } from "react";
+import { useState, useRef } from "react";
+import { useWeb3Form } from "@/hooks/useWeb3Form";
 
 export default function ContactPage() {
     const [isActive, setIsActive] = useState({
@@ -20,6 +21,33 @@ export default function ContactPage() {
             });
         }
     };
+
+    const formRef = useRef(null);
+    const { submitForm, isSubmitting, submitStatus, submitMessage, resetStatus } = useWeb3Form('contact');
+
+    const handleSubmit = async (e) => {
+        e.preventDefault();
+        const form = formRef.current;
+        if (!form) return;
+
+        const formData = new FormData(form);
+        const data = {
+            first_name: formData.get('first_name') || '',
+            last_name: formData.get('last_name') || '',
+            phone: formData.get('phone') || '',
+            email: formData.get('email') || '',
+            service: formData.get('service') || '',
+            message: formData.get('message') || '',
+            page_url: typeof window !== 'undefined' ? window.location.href : '',
+        };
+
+        const result = await submitForm(data);
+
+        if (result.success) {
+            form.reset();
+        }
+    };
+
     return (
         <>
             <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Contact Us">
@@ -33,33 +61,33 @@ export default function ContactPage() {
                                             <div className="col-lg-6">
                                                 <div className="contact2-maincontact">
                                                     <h1 className="font-24 font-lora lineh-24 color-29 weight-600 margin-b">Send Us A Message</h1>
-                                                    <p className="font-16 font-ks lineh-26 weight-500 color-30 margin-b24">Our response time is within 30 minutes during business hours. Fill out the form and we'll get back to you promptly.</p>
+                                                    <p className="font-16 font-ks lineh-26 weight-500 color-30 margin-b24">For a faster response, give us a call directly. You can also fill out the form, and our team will get back to you promptly.</p>
                                                     <div className="contact-from-area">
-                                                        <div className="row">
+                                                        <form ref={formRef} onSubmit={handleSubmit} className="row" noValidate>
                                                             <div className="col-lg-6">
                                                                 <div className="first-input">
-                                                                    <input type="text" placeholder="First Name" />
+                                                                    <input type="text" name="first_name" placeholder="First Name" required />
                                                                 </div>
                                                             </div>
                                                             <div className="col-lg-6">
                                                                 <div className="first-input">
-                                                                    <input type="text" placeholder="Last Name" />
+                                                                    <input type="text" name="last_name" placeholder="Last Name" required />
                                                                 </div>
                                                             </div>
                                                             <div className="col-lg-6">
                                                                 <div className="first-input">
-                                                                    <input type="tel" placeholder="Phone Number" />
+                                                                    <input type="tel" name="phone" placeholder="Phone Number" required />
                                                                 </div>
                                                             </div>
                                                             <div className="col-lg-6">
                                                                 <div className="first-input">
-                                                                    <input type="email" placeholder="Email Address" />
+                                                                    <input type="email" name="email" placeholder="Email Address" required />
                                                                 </div>
                                                             </div>
                                                             <div className="col-lg-12">
                                                                 <div className="first-input">
                                                                     <div className="first-name-input">
-                                                                        <select name="service" id="service" className="country-area nice-select6">
+                                                                        <select name="service" id="service" className="country-area nice-select6" required>
                                                                             <option value="" data-display="Service of Interest">Service of Interest
                                                                             </option>
                                                                             <option value="audit">Audit & Assurance</option>
@@ -77,20 +105,27 @@ export default function ContactPage() {
                                                             </div>
                                                             <div className="col-lg-12">
                                                                 <div className="textarea">
-                                                                    <textarea cols={30} rows={10} placeholder="Message" />
+                                                                    <textarea name="message" cols={30} rows={10} placeholder="Message" required></textarea>
                                                                 </div>
                                                             </div>
+                                                            {submitStatus && (
+                                                                <div className="col-lg-12">
+                                                                    <div className={`form-message ${submitStatus}`} style={{ marginTop: '16px', padding: '12px', borderRadius: '4px', backgroundColor: submitStatus === 'success' ? '#d4edda' : '#f8d7da', color: submitStatus === 'success' ? '#155724' : '#721c24' }}>
+                                                                        {submitMessage}
+                                                                    </div>
+                                                                </div>
+                                                            )}
                                                             <div className="col-lg-12">
                                                                 <div className="contact5-btn5 text-left">
-                                                                    <button className="font-ks font-16 lineh-16 weight-700 color margin-t32 contcat5" type="submit">
-                                                                        Schedule Consultation{" "}
+                                                                    <button type="submit" className="font-ks font-16 lineh-16 weight-700 color margin-t32 contcat5" disabled={isSubmitting}>
+                                                                        {isSubmitting ? 'Submitting...' : 'Schedule Consultation'} {" "}
                                                                         <span>
                                                                             <i className="fa-solid fa-arrow-right-long"></i>
                                                                         </span>
                                                                     </button>
                                                                 </div>
                                                             </div>
-                                                        </div>
+                                                        </form>
                                                     </div>
                                                 </div>
                                             </div>

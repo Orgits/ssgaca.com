@@ -97,6 +97,8 @@ export default function InternalAuditPage() {
                             { text: "Get a Quote", href: "/contact", variant: "secondary" },
                         ]}
                         categoryTitle="Audit & Assurance Services"
+                        currentSlug="internal-audit"
+                        currentCategoryHref="/services/audit-assurance"
                     />
                 </div>
             </Layout>

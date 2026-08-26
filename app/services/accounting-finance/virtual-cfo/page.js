@@ -85,6 +85,8 @@ export default function VirtualCFOPage() {
                             { text: "Get a Quote", href: "/contact", variant: "secondary" },
                         ]}
                         categoryTitle="Accounting & Finance Services"
+                        currentSlug="virtual-cfo-services"
+                        currentCategoryHref="/services/accounting-finance"
                     />
                 </div>
             </Layout>

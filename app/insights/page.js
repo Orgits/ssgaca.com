@@ -1,5 +1,6 @@
 import Layout from "@/components/layout/Layout"
 import Link from "next/link"
+import NewsletterForm from "@/components/sections/NewsletterForm"
 
 export const metadata = {
     title: "Insights & Knowledge Center | SSGA CAs - Tax, Audit & Compliance Updates",
@@ -141,16 +142,16 @@ export default function InsightsPage() {
                                 </div>
                                 <div className="col-lg-2" />
                                 <div className="col-lg-4">
-                                    <div className="cta5-btn5-sexction">
-                                        <form>
-                                            <div className="input1-area">
-                                                <input type="email" placeholder="Enter your email" />
-                                            </div>
-                                            <div className="theme5-btn">
-                                                <button type="submit" className="font-16 weight-700 lineh-16 color font-outfit">Subscribe <span><i className="fa-solid fa-arrow-right-long" /></span></button>
-                                            </div>
-                                        </form>
-                                    </div>
+<div className="cta5-btn5-sexction">
+    <NewsletterForm 
+        formType="insights_newsletter"
+        inputPlaceholder="Enter your email"
+        buttonText="Subscribe"
+        buttonClassName="font-16 weight-700 lineh-16 color font-outfit"
+        formClassName=""
+        showStatus={true}
+    />
+</div>
                                 </div>
                             </div>
                         </div>
