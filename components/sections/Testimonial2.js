@@ -51,6 +51,40 @@ const swiperOptions = {
         },
     }
 }
+
+const testimonials = [
+    {
+        name: "Rajiv Mehta",
+        role: "Business Owner",
+        text: "\"SSGA & Co. has been extremely reliable in handling our taxation and compliance requirements. Their team provides clear, practical advice and is always proactive in addressing potential issues.\"",
+        image: "/assets/images/sectionimg/testomonial1.png"
+    },
+    {
+        name: "Ankit Sharma",
+        role: "Managing Director",
+        text: "\"We have had an excellent experience with SSGA & Co. Their understanding of taxation, audit, and business requirements makes them a trusted partner for our organization.\"",
+        image: "/assets/images/sectionimg/testimonial2.png"
+    },
+    {
+        name: "Neha Agarwal",
+        role: "Founder & Director",
+        text: "\"The team at SSGA & Co. combines professional expertise with a very client-focused approach. They take the time to understand our business and provide solutions that are both practical and effective.\"",
+        image: "/assets/images/sectionimg/testimonial3.png"
+    },
+    {
+        name: "Vikram Malhotra",
+        role: "CEO",
+        text: "\"SSGA & Co. has supported us with audit and financial advisory services with exceptional professionalism. Their attention to detail and timely communication have made the entire process seamless.\"",
+        image: "/assets/images/sectionimg/testomonial1.png"
+    },
+    {
+        name: "Rohan Gupta",
+        role: "Entrepreneur",
+        text: "\"Working with SSGA & Co. has given us confidence in our financial and compliance matters. Their expertise and proactive approach have been valuable in helping us make better business decisions.\"",
+        image: "/assets/images/sectionimg/testimonial2.png"
+    }
+];
+
 export default function Testimonial2() {
     return (
         <>
@@ -68,131 +102,33 @@ export default function Testimonial2() {
                     <div className="row">
                         <div className="col-lg-12" data-aos="fade-down" data-aos-duration={1200}>
                             <Swiper {...swiperOptions} className="testomonial2-carousel-area owl-carousel">
-                                <SwiperSlide className="testimonial-autor-area">
-                                    <div className="qutio1 margin-b">
-                                        <img src="/assets/images/icons/quito1.svg" alt="" />
-                                    </div>
-                                    <div className="star-list">
-                                        <ul>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                        </ul>
-                                    </div>
-                                    <p className="font-outfit font-18 lineh-28 weight-400 color-17 margin-b24 margin-t">"SSGA CAs has been instrumental in streamlining our tax compliance and audit processes. Their team's deep expertise and proactive approach have saved us significant time and resources."</p>
-                                    <div className="border-4 margin-b24" />
-                                    <div className="mans-author">
-                                        <div className="mans">
-                                            <img src="/assets/images/sectionimg/testomonial1.png" alt="Client" />
+                                {testimonials.map((testimonial, index) => (
+                                    <SwiperSlide key={index} className="testimonial-autor-area">
+                                        <div className="qutio1 margin-b">
+                                            <img src="/assets/images/icons/quito1.svg" alt="" />
                                         </div>
-                                        <div className="names-text">
-                                            <h1 className="font-16 font-outfit lineh-16 color-17 weight-600 margin-b11">Manufacturing Client</h1>
-                                            <p className="font-14 weight-400 color-15 font-outfit ">[SSGA TO PROVIDE]</p>
+                                        <div className="star-list">
+                                            <ul>
+                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
+                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
+                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
+                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
+                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
+                                            </ul>
                                         </div>
-                                    </div>
-                                </SwiperSlide>
-                                <SwiperSlide className="testimonial-autor-area">
-                                    <div className="qutio1 margin-b">
-                                        <img src="/assets/images/icons/quito1.svg" alt="" />
-                                    </div>
-                                    <div className="star-list">
-                                        <ul>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                        </ul>
-                                    </div>
-                                    <p className="font-outfit font-18 lineh-28 weight-400 color-17 margin-b24 margin-t">"The international taxation advisory from SSGA CAs helped us structure our cross-border operations efficiently. Their knowledge of DTAA and transfer pricing is exceptional."</p>
-                                    <div className="border-4 margin-b24" />
-                                    <div className="mans-author">
-                                        <div className="mans">
-                                            <img src="/assets/images/sectionimg/testimonial2.png" alt="Client" />
+                                        <p className="font-outfit font-18 lineh-28 weight-400 color-17 margin-b24 margin-t">{testimonial.text}</p>
+                                        <div className="border-4 margin-b24" />
+                                        <div className="mans-author">
+                                            <div className="mans">
+                                                <img src={testimonial.image} alt="Client" />
+                                            </div>
+                                            <div className="names-text">
+                                                <h1 className="font-16 font-outfit lineh-16 color-17 weight-600 margin-b11">{testimonial.name}</h1>
+                                                <p className="font-14 weight-400 color-15 font-outfit ">{testimonial.role}</p>
+                                            </div>
                                         </div>
-                                        <div className="names-text">
-                                            <h1 className="font-16 font-outfit lineh-16 color-17 weight-600 margin-b11">Technology Client</h1>
-                                            <p className="font-14 weight-400 color-15 font-outfit ">[SSGA TO PROVIDE]</p>
-                                        </div>
-                                    </div>
-                                </SwiperSlide>
-                                <SwiperSlide className="testimonial-autor-area">
-                                    <div className="qutio1 margin-b">
-                                        <img src="/assets/images/icons/quito1.svg" alt="" />
-                                    </div>
-                                    <div className="star-list">
-                                        <ul>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                        </ul>
-                                    </div>
-                                    <p className="font-outfit font-18 lineh-28 weight-400 color-17 margin-b24 margin-t">"Their NRI tax services made our expatriate compliance seamless. Quick turnaround, accurate filings, and excellent communication throughout the process."</p>
-                                    <div className="border-4 margin-b24" />
-                                    <div className="mans-author">
-                                        <div className="mans">
-                                            <img src="/assets/images/sectionimg/testimonial3.png" alt="Client" />
-                                        </div>
-                                        <div className="names-text">
-                                            <h1 className="font-16 font-outfit lineh-16 color-17 weight-600 margin-b11">NRI Client</h1>
-                                            <p className="font-14 weight-400 color-15 font-outfit ">[SSGA TO PROVIDE]</p>
-                                        </div>
-                                    </div>
-                                </SwiperSlide>
-                                <SwiperSlide className="testimonial-autor-area">
-                                    <div className="qutio1 margin-b">
-                                        <img src="/assets/images/icons/quito1.svg" alt="" />
-                                    </div>
-                                    <div className="star-list">
-                                        <ul>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                        </ul>
-                                    </div>
-                                    <p className="font-outfit font-18 lineh-28 weight-400 color-17 margin-b24 margin-t">"SSGA CAs handled our GST litigation matters with remarkable expertise. Their representation before authorities was professional and effective."</p>
-                                    <div className="border-4 margin-b24" />
-                                    <div className="mans-author">
-                                        <div className="mans">
-                                            <img src="/assets/images/sectionimg/testomonial1.png" alt="Client" />
-                                        </div>
-                                        <div className="names-text">
-                                            <h1 className="font-16 font-outfit lineh-16 color-17 weight-600 margin-b11">Trading Client</h1>
-                                            <p className="font-14 weight-400 color-15 font-outfit ">[SSGA TO PROVIDE]</p>
-                                        </div>
-                                    </div>
-                                </SwiperSlide>
-                                <SwiperSlide className="testimonial-autor-area">
-                                    <div className="qutio1 margin-b">
-                                        <img src="/assets/images/icons/quito1.svg" alt="" />
-                                    </div>
-                                    <div className="star-list">
-                                        <ul>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                        </ul>
-                                    </div>
-                                    <p className="font-outfit font-18 lineh-28 weight-400 color-17 margin-b24 margin-t">"The Virtual CFO service has transformed our financial management. We now have strategic financial insights without the cost of a full-time CFO."</p>
-                                    <div className="border-4 margin-b24" />
-                                    <div className="mans-author">
-                                        <div className="mans">
-                                            <img src="/assets/images/sectionimg/testimonial2.png" alt="Client" />
-                                        </div>
-                                        <div className="names-text">
-                                            <h1 className="font-16 font-outfit lineh-16 color-17 weight-600 margin-b11">Startup Founder</h1>
-                                            <p className="font-14 weight-400 color-15 font-outfit ">[SSGA TO PROVIDE]</p>
-                                        </div>
-                                    </div>
-                                </SwiperSlide>
+                                    </SwiperSlide>
+                                ))}
                             </Swiper>
                         </div>
                     </div>

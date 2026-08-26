@@ -422,44 +422,44 @@ export default function AboutPage() {
                             </div>
                             <div className="row g-4">
                                 <div className="col-lg-3 col-md-6" data-aos="fade-up" data-aos-duration={800} data-aos-delay={0}>
-                                    <div className="approach-card h-100 p-4 text-center border rounded-4 bg-white shadow-sm position-relative">
-                                        <div className="approach-number position-absolute top-0 start-50 translate-middle-x" style={{ top: '-24px' }}>
+                                    <div className="approach-card h-100 border rounded-4 bg-white shadow-sm position-relative text-center" style={{ padding: '80px 16px 16px 16px' }}>
+                                        <div className="approach-number position-absolute top-0 start-50 translate-middle-x" style={{ top: '16px' }}>
                                             <span className="d-inline-flex align-items-center justify-content-center rounded-circle bg-primary text-white font-lora font-32 weight-700" style={{ width: '64px', height: '64px' }}>01</span>
                                         </div>
-                                        <div className="margin-t28">
+                                        <div>
                                             <h3 className="font-lora font-22 lineh-30 weight-600 color-29 margin-b16">Discovery & Understanding</h3>
                                             <p className="font-ks font-15 lineh-26 weight-400 color-30">We invest time to deeply understand your business, challenges, objectives, and regulatory landscape before proposing solutions.</p>
                                         </div>
                                     </div>
                                 </div>
                                 <div className="col-lg-3 col-md-6" data-aos="fade-up" data-aos-duration={800} data-aos-delay={100}>
-                                    <div className="approach-card h-100 p-4 text-center border rounded-4 bg-white shadow-sm position-relative">
-                                        <div className="approach-number position-absolute top-0 start-50 translate-middle-x" style={{ top: '-24px' }}>
+                                    <div className="approach-card h-100 border rounded-4 bg-white shadow-sm position-relative text-center" style={{ padding: '80px 16px 16px 16px' }}>
+                                        <div className="approach-number position-absolute top-0 start-50 translate-middle-x" style={{ top: '16px' }}>
                                             <span className="d-inline-flex align-items-center justify-content-center rounded-circle bg-primary text-white font-lora font-32 weight-700" style={{ width: '64px', height: '64px' }}>02</span>
                                         </div>
-                                        <div className="margin-t28">
+                                        <div>
                                             <h3 className="font-lora font-22 lineh-30 weight-600 color-29 margin-b16">Strategic Planning</h3>
                                             <p className="font-ks font-15 lineh-26 weight-400 color-30">We develop tailored strategies aligned with your goals, leveraging cross-domain expertise to create comprehensive, actionable roadmaps.</p>
                                         </div>
                                     </div>
                                 </div>
                                 <div className="col-lg-3 col-md-6" data-aos="fade-up" data-aos-duration={800} data-aos-delay={200}>
-                                    <div className="approach-card h-100 p-4 text-center border rounded-4 bg-white shadow-sm position-relative">
-                                        <div className="approach-number position-absolute top-0 start-50 translate-middle-x" style={{ top: '-24px' }}>
+                                    <div className="approach-card h-100 border rounded-4 bg-white shadow-sm position-relative text-center" style={{ padding: '80px 16px 16px 16px' }}>
+                                        <div className="approach-number position-absolute top-0 start-50 translate-middle-x" style={{ top: '16px' }}>
                                             <span className="d-inline-flex align-items-center justify-content-center rounded-circle bg-primary text-white font-lora font-32 weight-700" style={{ width: '64px', height: '64px' }}>03</span>
                                         </div>
-                                        <div className="margin-t28">
+                                        <div>
                                             <h3 className="font-lora font-22 lineh-30 weight-600 color-29 margin-b16">Execution & Delivery</h3>
                                             <p className="font-ks font-15 lineh-26 weight-400 color-30">Our experienced professionals execute with precision, maintaining transparent communication and rigorous quality control throughout.</p>
                                         </div>
                                     </div>
                                 </div>
                                 <div className="col-lg-3 col-md-6" data-aos="fade-up" data-aos-duration={800} data-aos-delay={300}>
-                                    <div className="approach-card h-100 p-4 text-center border rounded-4 bg-white shadow-sm position-relative">
-                                        <div className="approach-number position-absolute top-0 start-50 translate-middle-x" style={{ top: '-24px' }}>
+                                    <div className="approach-card h-100 border rounded-4 bg-white shadow-sm position-relative text-center" style={{ padding: '80px 16px 16px 16px' }}>
+                                        <div className="approach-number position-absolute top-0 start-50 translate-middle-x" style={{ top: '16px' }}>
                                             <span className="d-inline-flex align-items-center justify-content-center rounded-circle bg-primary text-white font-lora font-32 weight-700" style={{ width: '64px', height: '64px' }}>04</span>
                                         </div>
-                                        <div className="margin-t28">
+                                        <div>
                                             <h3 className="font-lora font-22 lineh-30 weight-600 color-29 margin-b16">Ongoing Support</h3>
                                             <p className="font-ks font-15 lineh-26 weight-400 color-30">We remain engaged post-delivery, providing continuous advisory, monitoring regulatory changes, and adapting strategies as your business evolves.</p>
                                         </div>

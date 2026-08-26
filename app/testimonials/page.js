@@ -2,6 +2,40 @@
 import Layout from "@/components/layout/Layout"
 import Link from "next/link"
 import { useState } from 'react'
+
+const testimonials = [
+    {
+        name: "Rajiv Mehta",
+        role: "Business Owner",
+        text: "\"SSGA & Co. has been extremely reliable in handling our taxation and compliance requirements. Their team provides clear, practical advice and is always proactive in addressing potential issues.\"",
+        image: "/assets/images/sectionimg/testomonial1.png"
+    },
+    {
+        name: "Ankit Sharma",
+        role: "Managing Director",
+        text: "\"We have had an excellent experience with SSGA & Co. Their understanding of taxation, audit, and business requirements makes them a trusted partner for our organization.\"",
+        image: "/assets/images/sectionimg/testimonial2.png"
+    },
+    {
+        name: "Neha Agarwal",
+        role: "Founder & Director",
+        text: "\"The team at SSGA & Co. combines professional expertise with a very client-focused approach. They take the time to understand our business and provide solutions that are both practical and effective.\"",
+        image: "/assets/images/sectionimg/testimonial3.png"
+    },
+    {
+        name: "Vikram Malhotra",
+        role: "CEO",
+        text: "\"SSGA & Co. has supported us with audit and financial advisory services with exceptional professionalism. Their attention to detail and timely communication have made the entire process seamless.\"",
+        image: "/assets/images/sectionimg/testomonial1.png"
+    },
+    {
+        name: "Rohan Gupta",
+        role: "Entrepreneur",
+        text: "\"Working with SSGA & Co. has given us confidence in our financial and compliance matters. Their expertise and proactive approach have been valuable in helping us make better business decisions.\"",
+        image: "/assets/images/sectionimg/testimonial2.png"
+    }
+];
+
 export default function Home() {
     const [isActive, setIsActive] = useState({
         status: false,
@@ -22,7 +56,6 @@ export default function Home() {
     }
     return (
         <>
-
             <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Testimonial">
                 <div>
                     <div className="testimonialinner-section-area section-padding5">
@@ -34,275 +67,35 @@ export default function Home() {
                                 </div>
                             </div>
                             <div className="row">
-                                <div className="col-lg-4">
-                                    <div className="testimonial-autor-area bginner">
-                                        <div className="qutio1 margin-b">
-                                            <img src="/assets/images/icons/qutio1.png" alt="" />
-                                        </div>
-                                        <div className="star-list">
-                                            <ul>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color33"><i className="fa-solid fa-star" /></span></li>
-                                            </ul>
-                                        </div>
-                                        <p className="font-ks font-18 lineh-28 weight-500 color-29 margin-b24 margin-t">“The team at Consalt
-                                            Company to be demonstrated an in-depth success understanding of our industry. Their tailored
-                                            solutions addressed best.”</p>
-                                        <div className="border-4 margin-b24" />
-                                        <div className="mans-author">
-                                            <div className="mans">
-                                                <img src="/assets/images/sectionimg/testomonial1.png" alt="" />
+                                {testimonials.map((testimonial, index) => (
+                                    <div key={index} className="col-lg-4">
+                                        <div className="testimonial-autor-area bginner">
+                                            <div className="qutio1 margin-b">
+                                                <img src="/assets/images/icons/qutio1.png" alt="" />
                                             </div>
-                                            <div className="names-text">
-                                                <h1 className="font-16 font-lora lineh-18 color-29 weight-600 margin-b11">Tina Wilkinson
-                                                </h1>
-                                                <p className="font-14 weight-500 color-26 font-ks color-30 ">CEO, Wingree Ltd</p>
+                                            <div className="star-list">
+                                                <ul>
+                                                    <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
+                                                    <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
+                                                    <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
+                                                    <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
+                                                    <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
+                                                </ul>
                                             </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="col-lg-4">
-                                    <div className="testimonial-autor-area bginner">
-                                        <div className="qutio1 margin-b">
-                                            <img src="/assets/images/icons/qutio1.png" alt="" />
-                                        </div>
-                                        <div className="star-list">
-                                            <ul>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color33"><i className="fa-solid fa-star" /></span></li>
-                                            </ul>
-                                        </div>
-                                        <p className="font-ks font-18 lineh-28 weight-500 color-29 margin-b24 margin-t">“From the very first
-                                            meeting, it was clear that Consalt Consulting Contact was dedicated to our success. Their
-                                            hands-on approach and for best.”</p>
-                                        <div className="border-4 margin-b24" />
-                                        <div className="mans-author">
-                                            <div className="mans">
-                                                <img src="/assets/images/sectionimg/testimonial2.png" alt="" />
-                                            </div>
-                                            <div className="names-text">
-                                                <h1 className="font-16 font-lora lineh-18 color-29 weight-600 margin-b11">Leland Osinski
-                                                </h1>
-                                                <p className="font-14 weight-500 color-26 font-ks color-30 ">Marketing Director</p>
+                                            <p className="font-ks font-18 lineh-28 weight-500 color-29 margin-b24 margin-t">{testimonial.text}</p>
+                                            <div className="border-4 margin-b24" />
+                                            <div className="mans-author">
+                                                <div className="mans">
+                                                    <img src={testimonial.image} alt="" />
+                                                </div>
+                                                <div className="names-text">
+                                                    <h1 className="font-16 font-lora lineh-18 color-29 weight-600 margin-b11">{testimonial.name}</h1>
+                                                    <p className="font-14 weight-500 color-26 font-ks color-30 ">{testimonial.role}</p>
+                                                </div>
                                             </div>
                                         </div>
                                     </div>
-                                </div>
-                                <div className="col-lg-4">
-                                    <div className="testimonial-autor-area bginner">
-                                        <div className="qutio1 margin-b">
-                                            <img src="/assets/images/icons/qutio1.png" alt="" />
-                                        </div>
-                                        <div className="star-list">
-                                            <ul>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color33"><i className="fa-solid fa-star" /></span></li>
-                                            </ul>
-                                        </div>
-                                        <p className="font-ks font-18 lineh-28 weight-500 color-29 margin-b24 margin-t">“Choosing Consalt
-                                            Consulting to their Company was one of the best to be decisions we made. Their expertise in
-                                            is unparalleled, and they delivered."</p>
-                                        <div className="border-4 margin-b24" />
-                                        <div className="mans-author">
-                                            <div className="mans">
-                                                <img src="/assets/images/sectionimg/testomonial1.png" alt="" />
-                                            </div>
-                                            <div className="names-text">
-                                                <h1 className="font-16 font-lora lineh-18 color-29 weight-600 margin-b11">Elena Orn</h1>
-                                                <p className="font-14 weight-500 color-26 font-ks color-30 ">COO of 123 Enterprises</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="col-lg-4">
-                                    <div className="testimonial-autor-area bginner">
-                                        <div className="qutio1 margin-b">
-                                            <img src="/assets/images/icons/qutio1.png" alt="" />
-                                        </div>
-                                        <div className="star-list">
-                                            <ul>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color33"><i className="fa-solid fa-star" /></span></li>
-                                            </ul>
-                                        </div>
-                                        <p className="font-ks font-18 lineh-28 weight-500 color-29 margin-b24 margin-t">Choosing Consalt
-                                            Consulting to their Company was one of the best to be decisions we made. Their expertise in
-                                            is unparalleled, and they delivered,”</p>
-                                        <div className="border-4 margin-b24" />
-                                        <div className="mans-author">
-                                            <div className="mans">
-                                                <img src="/assets/images/sectionimg/testiinner1.png" alt="" />
-                                            </div>
-                                            <div className="names-text">
-                                                <h1 className="font-16 font-lora lineh-18 color-29 weight-600 margin-b11">Melinda Bradtke
-                                                </h1>
-                                                <p className="font-14 weight-500 color-26 font-ks color-30 ">Founder of LMN Startups</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="col-lg-4">
-                                    <div className="testimonial-autor-area bginner">
-                                        <div className="qutio1 margin-b">
-                                            <img src="/assets/images/icons/qutio1.png" alt="" />
-                                        </div>
-                                        <div className="star-list">
-                                            <ul>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color33"><i className="fa-solid fa-star" /></span></li>
-                                            </ul>
-                                        </div>
-                                        <p className="font-ks font-18 lineh-28 weight-500 color-29 margin-b24 margin-t">“As a small
-                                            business, we were facing numerous challenges. Consulting Company Name not only identified
-                                            these pain points but also guided us.”</p>
-                                        <div className="border-4 margin-b24" />
-                                        <div className="mans-author">
-                                            <div className="mans">
-                                                <img src="/assets/images/sectionimg/testiinner3.png" alt="" />
-                                            </div>
-                                            <div className="names-text">
-                                                <h1 className="font-16 font-lora lineh-18 color-29 weight-600 margin-b11">Valerie Cummings
-                                                </h1>
-                                                <p className="font-14 weight-500 color-26 font-ks color-30 ">Owner of QRS Solutions</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="col-lg-4">
-                                    <div className="testimonial-autor-area bginner">
-                                        <div className="qutio1 margin-b">
-                                            <img src="/assets/images/icons/qutio1.png" alt="" />
-                                        </div>
-                                        <div className="star-list">
-                                            <ul>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color33"><i className="fa-solid fa-star" /></span></li>
-                                            </ul>
-                                        </div>
-                                        <p className="font-ks font-18 lineh-28 weight-500 color-29 margin-b24 margin-t">“Ready to take your
-                                            business to the next level? Contact us today and best experience the same exceptional  to
-                                            results that our clients rave about.”</p>
-                                        <div className="border-4 margin-b24" />
-                                        <div className="mans-author">
-                                            <div className="mans">
-                                                <img src="/assets/images/sectionimg/testiinner4.png" alt="" />
-                                            </div>
-                                            <div className="names-text">
-                                                <h1 className="font-16 font-lora lineh-18 color-29 weight-600 margin-b11">Eduardo Hintz</h1>
-                                                <p className="font-14 weight-500 color-26 font-ks color-30 ">Pinnacle Tech Group/p&gt;
-                                                </p></div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="col-lg-4">
-                                    <div className="testimonial-autor-area bginner">
-                                        <div className="qutio1 margin-b">
-                                            <img src="/assets/images/icons/qutio1.png" alt="" />
-                                        </div>
-                                        <div className="star-list">
-                                            <ul>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color33"><i className="fa-solid fa-star" /></span></li>
-                                            </ul>
-                                        </div>
-                                        <p className="font-ks font-18 lineh-28 weight-500 color-29 margin-b24 margin-t">“Ready to take your
-                                            business to the next level? Contact us today and best experience the same exceptional  to
-                                            results that our clients rave about.”</p>
-                                        <div className="border-4 margin-b24" />
-                                        <div className="mans-author">
-                                            <div className="mans">
-                                                <img src="/assets/images/sectionimg/testiinner5.png" alt="" />
-                                            </div>
-                                            <div className="names-text">
-                                                <h1 className="font-16 font-lora lineh-18 color-29 weight-600 margin-b11">Gilberto Tremblay
-                                                </h1>
-                                                <p className="font-14 weight-500 color-26 font-ks color-30 ">Founder of Innovate Labs</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="col-lg-4">
-                                    <div className="testimonial-autor-area bginner">
-                                        <div className="qutio1 margin-b">
-                                            <img src="/assets/images/icons/qutio1.png" alt="" />
-                                        </div>
-                                        <div className="star-list">
-                                            <ul>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color33"><i className="fa-solid fa-star" /></span></li>
-                                            </ul>
-                                        </div>
-                                        <p className="font-ks font-18 lineh-28 weight-500 color-29 margin-b24 margin-t">“If you're looking
-                                            for consultants who genuinely care about your success, This Consulting Company Name is the
-                                            answer, their dedication, coupled."</p>
-                                        <div className="border-4 margin-b24" />
-                                        <div className="mans-author">
-                                            <div className="mans">
-                                                <img src="/assets/images/sectionimg/testiinner6.png" alt="" />
-                                            </div>
-                                            <div className="names-text">
-                                                <h1 className="font-16 font-lora lineh-18 color-29 weight-600 margin-b11">Conrad Lubowitz
-                                                </h1>
-                                                <p className="font-14 weight-500 color-26 font-ks color-30 ">HR Manager at Visionary</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="col-lg-4">
-                                    <div className="testimonial-autor-area bginner">
-                                        <div className="qutio1 margin-b">
-                                            <img src="/assets/images/icons/qutio1.png" alt="" />
-                                        </div>
-                                        <div className="star-list">
-                                            <ul>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                                <li><span className="color33"><i className="fa-solid fa-star" /></span></li>
-                                            </ul>
-                                        </div>
-                                        <p className="font-ks font-18 lineh-28 weight-500 color-29 margin-b24 margin-t">“After partnering
-                                            with Your Consalt Consulting Company Name], our company's trajectory shifted upward. Their
-                                            strategic advice propelled us .”</p>
-                                        <div className="border-4 margin-b24" />
-                                        <div className="mans-author">
-                                            <div className="mans">
-                                                <img src="/assets/images/sectionimg/testiinner7.png" alt="" />
-                                            </div>
-                                            <div className="names-text">
-                                                <h1 className="font-16 font-lora lineh-18 color-29 weight-600 margin-b11">Valerie Homenick
-                                                </h1>
-                                                <p className="font-14 weight-500 color-26 font-ks color-30 ">Executive Director of Harmony
-                                                </p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
+                                ))}
                             </div>
                             <div className="row">
                                 <div className="col-lg-12 text-center">
@@ -516,7 +309,6 @@ export default function Home() {
                         <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
                     </div>
                 </div>
-
             </Layout>
         </>
     )
