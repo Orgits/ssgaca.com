@@ -35,32 +35,26 @@ export const metadata = {
 const teamMembers = [
     {
         name: "CA Sahil Goyal",
-        role: "Managing Partner",
-        expertise: "Audit & Assurance, Corporate Advisory",
-        image: "/assets/images/sectionimg/team4.png",
+        role: "Partner – Taxation & Advisory",
+        expertise: " Direct & Indirect Taxation, Tax Litigation, Transfer Pricing, Cross-Border Taxation",
+        image: "/assets/images/team/CA-Sahil-Goel.webp",
         linkedin: "#",
     },
     {
-        name: "CA Priya Sharma",
-        role: "Partner - Tax & Litigation",
-        expertise: "Direct Tax, International Taxation, Dispute Resolution",
-        image: "/assets/images/sectionimg/team2.png",
+        name: "CA Shanky Mangla",
+        role: "Partner – Audit & Assurance",
+        expertise: "Statutory Audit, Internal Audit, Tax Audit, Financial & Accounting Advisory",
+        image: "/assets/images/team/CA-Shanky-Mangla-2.webp",
         linkedin: "#",
     },
     {
-        name: "CA Rajesh Kumar",
-        role: "Partner - Audit & Assurance",
-        expertise: "Statutory Audit, Internal Audit, Risk Advisory",
-        image: "/assets/images/sectionimg/team3.png",
+        name: "CA Sunny Garg",
+        role: "Partner – Audit, Risk & Forensic",
+        expertise: "Statutory Audit, Internal Audit, IND AS & IFRS, Forensic Accounting & Fraud Detection",
+        image: "/assets/images/team/CA-Sunny-Garg.webp",
         linkedin: "#",
     },
-    {
-        name: "CA Amit Patel",
-        role: "Partner - International Tax",
-        expertise: "Transfer Pricing, Cross-Border Taxation, DTAA",
-        image: "/assets/images/sectionimg/team1.png",
-        linkedin: "#",
-    },
+
 ];
 
 const coreValues = [
@@ -149,7 +143,7 @@ export default function AboutPage() {
                                                 <div className="col-lg-6 col-md-6">
                                                     <div className="counter3-boxarea4 text-center p-3">
                                                         <div className="counter4-boxarea4">
-                                                            <h1 className="font-lora font-40 lineh-40 color-29 margin-b weight-600"><CounterUp count={25} />+</h1>
+                                                            <h1 className="font-lora font-40 lineh-40 color-29 margin-b weight-600"><CounterUp count={75} />+</h1>
                                                             <p className="font-ks font-16 lineh-16 weight-500 color-30">Professional Team</p>
                                                         </div>
                                                     </div>
@@ -157,7 +151,7 @@ export default function AboutPage() {
                                                 <div className="col-lg-6 col-md-6">
                                                     <div className="counter3-boxarea4 text-center p-3">
                                                         <div className="counter4-boxarea4">
-                                                            <h1 className="font-lora font-40 lineh-40 color-29 margin-b weight-600"><CounterUp count={10} />+</h1>
+                                                            <h1 className="font-lora font-40 lineh-40 color-29 margin-b weight-600"><CounterUp count={30} />+</h1>
                                                             <p className="font-ks font-16 lineh-16 weight-500 color-30">Industries Served</p>
                                                         </div>
                                                     </div>
@@ -267,38 +261,155 @@ export default function AboutPage() {
                     </div>
 
                     {/*===== LEADERSHIP TEAM SECTION =====*/}
-                    <div className="team1-section-area section-padding5 bg-light-gray">
-                        <div className="container">
-                            <div className="row">
-                                <div className="col-lg-12 text-center margin-b60" data-aos="fade-up" data-aos-duration={800}>
-                                    <span className="about3span font-ks lineh-16 font-16 weight-600 color-29 d-inline-block margin-b20">Our Leadership</span>
-                                    <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20">Meet Our Expert Team</h1>
-                                    <p className="font-ks font-16 lineh-28 weight-500 color-30 mx-auto" style={{ maxWidth: '720px' }}>Our partners bring decades of combined experience across audit, taxation, international tax, and corporate advisory. Each leader is deeply committed to delivering exceptional value and building lasting client relationships.</p>
-                                </div>
+
+<div className="team1-section-area section-padding5 bg-light-gray">
+    <div className="container">
+        <div className="row">
+            <div
+                className="col-lg-12 text-center margin-b60"
+                data-aos="fade-up"
+                data-aos-duration={800}
+            >
+                <span className="about3span font-ks lineh-16 font-16 weight-600 color-29 d-inline-block margin-b20">
+                    Our Leadership
+                </span>
+
+                <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20">
+                    Meet Our Expert Team
+                </h1>
+
+                <p
+                    className="font-ks font-16 lineh-28 weight-500 color-30 mx-auto"
+                    style={{ maxWidth: "720px" }}
+                >
+                    Our partners bring decades of combined experience across
+                    audit, taxation, international tax, and corporate advisory.
+                    Each leader is deeply committed to delivering exceptional
+                    value and building lasting client relationships.
+                </p>
+            </div>
+        </div>
+
+        {/* Centered 3 Team Members */}
+        <div
+            className="row justify-content-center g-4"
+            style={{ maxWidth: "1100px", margin: "0 auto" }}
+        >
+            {teamMembers.slice(0, 3).map((member, index) => (
+                <div
+                    key={member.name || index}
+                    className="col-lg-4 col-md-6 col-sm-10"
+                    data-aos="fade-up"
+                    data-aos-duration={800}
+                    data-aos-delay={index * 100}
+                >
+                    <div
+                        className="project-item-two bg-white rounded-4 overflow-hidden shadow-sm hover-shadow-lg transition-all d-flex flex-column"
+                        style={{
+                            width: "100%",
+                            maxWidth: "330px",
+                            height: "100%",
+                            margin: "0 auto",
+                        }}
+                    >
+                        {/* Image */}
+                        <div
+                            className="project-thumb-two position-relative"
+                            style={{
+                                width: "100%",
+                                flexShrink: 0,
+                            }}
+                        >
+                            <div
+                                style={{
+                                    position: "relative",
+                                    width: "100%",
+                                    height: "330px",
+                                    overflow: "hidden",
+                                }}
+                            >
+                                <img
+                                    src={member.image}
+                                    alt={member.name}
+                                    className="img-fluid"
+                                    style={{
+                                        width: "100%",
+                                        height: "100%",
+                                        objectFit: "cover",
+                                        objectPosition: "center top",
+                                        display: "block",
+                                    }}
+                                />
                             </div>
-                            <div className="row g-4">
-                                {teamMembers.map((member, index) => (
-                                    <div key={index} className="col-lg-3 col-md-6" data-aos="fade-up" data-aos-duration={800} data-aos-delay={index * 100}>
-                                        <div className="project-item-two h-100 bg-white rounded-4 overflow-hidden shadow-sm hover-shadow-lg transition-all">
-                                            <div className="project-thumb-two position-relative">
-                                                <img src={member.image} alt={member.name} className="img-fluid w-100" />
-                                                <div className="project-content-two position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center bg-primary-opacity opacity-0 hover-opacity-100 transition-all">
-                                                    <ul className="d-flex gap-3 justify-content-center">
-                                                        <li><a href={member.linkedin} className="d-flex align-items-center justify-content-center rounded-circle bg-white text-primary" style={{ width: '40px', height: '40px' }}><i className="fa-brands fa-linkedin-in" /></a></li>
-                                                    </ul>
-                                                </div>
-                                            </div>
-                                            <div className="team-pera text-center p-4">
-                                                <h3 className="font-lora font-22 lineh-28 color-29 weight-600 margin-b4">{member.name}</h3>
-                                                <p className="font-ks font-15 lineh-24 weight-500 color-29 margin-b8">{member.role}</p>
-                                                <p className="font-ks font-14 lineh-22 weight-400 color-30">{member.expertise}</p>
-                                            </div>
-                                        </div>
-                                     </div>
-                                 ))}
-                             </div>
-                         </div>
-                     </div>
+
+                            {/* LinkedIn Overlay */}
+                            <div
+                                className="project-content-two position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center bg-primary-opacity opacity-0 hover-opacity-100 transition-all"
+                                style={{
+                                    top: 0,
+                                    left: 0,
+                                    width: "100%",
+                                    height: "100%",
+                                }}
+                            >
+                                <ul className="d-flex gap-3 justify-content-center">
+                                    <li>
+                                        <a
+                                            href={member.linkedin}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="d-flex align-items-center justify-content-center rounded-circle bg-white text-primary"
+                                            style={{
+                                                width: "40px",
+                                                height: "40px",
+                                            }}
+                                        >
+                                            <i className="fa-brands fa-linkedin-in" />
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        {/* Content */}
+                        <div
+                            className="team-pera text-center d-flex flex-column"
+                            style={{
+                                padding: "22px 18px 24px",
+                                flex: 1,
+                            }}
+                        >
+                            <h3
+                                className="font-lora font-22 lineh-28 color-29 weight-600"
+                                style={{ marginBottom: "5px" }}
+                            >
+                                {member.name}
+                            </h3>
+
+                            <p
+                                className="font-ks font-15 lineh-24 weight-500 color-29"
+                                style={{ marginBottom: "8px" }}
+                            >
+                                {member.role}
+                            </p>
+
+                            <p
+                                className="font-ks font-14 lineh-22 weight-400 color-30"
+                                style={{ marginBottom: 0 }}
+                            >
+                                {member.expertise}
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            ))}
+        </div>
+    </div>
+</div>
+                    {/*  */}
+                    
+                    
+                    
                     {/*===== APPROACH / METHODOLOGY SECTION =====*/}
                     <div className="approach-section-area section-padding5">
                         <div className="container">
