@@ -56,32 +56,27 @@ const testimonials = [
     {
         name: "Rajiv Mehta",
         role: "Business Owner",
-        text: "\"SSGA & Co. has been extremely reliable in handling our taxation and compliance requirements. Their team provides clear, practical advice and is always proactive in addressing potential issues.\"",
-        image: "/assets/images/sectionimg/testomonial1.png"
+        text: "\"SSGA & Co. has been extremely reliable in handling our taxation and compliance requirements. Their team provides clear, practical advice and is always proactive in addressing potential issues.\""
     },
     {
         name: "Ankit Sharma",
         role: "Managing Director",
-        text: "\"We have had an excellent experience with SSGA & Co. Their understanding of taxation, audit, and business requirements makes them a trusted partner for our organization.\"",
-        image: "/assets/images/sectionimg/testimonial2.png"
+        text: "\"We have had an excellent experience with SSGA & Co. Their understanding of taxation, audit, and business requirements makes them a trusted partner for our organization.\""
     },
     {
         name: "Neha Agarwal",
         role: "Founder & Director",
-        text: "\"The team at SSGA & Co. combines professional expertise with a very client-focused approach. They take the time to understand our business and provide solutions that are both practical and effective.\"",
-        image: "/assets/images/sectionimg/testimonial3.png"
+        text: "\"The team at SSGA & Co. combines professional expertise with a very client-focused approach. They take the time to understand our business and provide solutions that are both practical and effective.\""
     },
     {
         name: "Vikram Malhotra",
         role: "CEO",
-        text: "\"SSGA & Co. has supported us with audit and financial advisory services with exceptional professionalism. Their attention to detail and timely communication have made the entire process seamless.\"",
-        image: "/assets/images/sectionimg/testomonial1.png"
+        text: "\"SSGA & Co. has supported us with audit and financial advisory services with exceptional professionalism. Their attention to detail and timely communication have made the entire process seamless.\""
     },
     {
         name: "Rohan Gupta",
         role: "Entrepreneur",
-        text: "\"Working with SSGA & Co. has given us confidence in our financial and compliance matters. Their expertise and proactive approach have been valuable in helping us make better business decisions.\"",
-        image: "/assets/images/sectionimg/testimonial2.png"
+        text: "\"Working with SSGA & Co. has given us confidence in our financial and compliance matters. Their expertise and proactive approach have been valuable in helping us make better business decisions.\""
     }
 ];
 
@@ -119,10 +114,7 @@ export default function Testimonial2() {
                                         <p className="font-outfit font-18 lineh-28 weight-400 color-17 margin-b24 margin-t">{testimonial.text}</p>
                                         <div className="border-4 margin-b24" />
                                         <div className="mans-author">
-                                            <div className="mans">
-                                                <img src={testimonial.image} alt="Client" />
-                                            </div>
-                                            <div className="names-text">
+                                            <div className="names-text text-center">
                                                 <h1 className="font-16 font-outfit lineh-16 color-17 weight-600 margin-b11">{testimonial.name}</h1>
                                                 <p className="font-14 weight-400 color-15 font-outfit ">{testimonial.role}</p>
                                             </div>
