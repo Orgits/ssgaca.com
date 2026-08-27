@@ -2,6 +2,7 @@
 import Layout from "@/components/layout/Layout"
 import Link from "next/link"
 import { useState } from 'react'
+import { getRelatedCategories } from "@/lib/services"
 
 const subServices = [
     {
@@ -30,14 +31,7 @@ const subServices = [
     },
 ]
 
-const relatedServices = [
-    { name: "Audit & Assurance", href: "/services/audit-assurance" },
-    { name: "International Taxation", href: "/services/international-taxation" },
-    { name: "Corporate Compliance", href: "/services/corporate-compliance" },
-    { name: "GST Compliance", href: "/services/gst-compliance" },
-    { name: "NRI Services", href: "/services/nri-services" },
-    { name: "Accounting & Finance", href: "/services/accounting-finance" },
-]
+const relatedCategories = getRelatedCategories("/services/taxation")
 
 const features = [
     "Income tax return filing for individuals, HUFs, and corporates",
@@ -191,41 +185,39 @@ export default function TaxationPage() {
                         </div>
                     </div>
                     {/*===== RELATED SERVICES =====*/}
-                    <div className="serviceleftblog-section-area section-padding8">
-                        <div className="container">
-                            <div className="row">
-                                <div className="col-lg-7 m-auto">
-                                    <div className="sericeleft text-center margin-b60">
-                                        <h1 className="font-lora font-40 lineh-50 weight-600 color-29">Explore Related Services</h1>
-                                    </div>
-                                </div>
-                            </div>
-                            <div className="row">
-                                {relatedServices.map((service, index) => (
-                                    <div key={index} className="col-lg-4 col-md-6">
-                                        <div className="service3-boxarea margin-b30 bgservice2">
-                                            <div className="row">
-                                                <div className="col-lg-6">
-                                                    <div className="service3-text2">
-                                                        <Link href={service.href}>
-                                                            <h1 className="font-lora font-22 lineh-24 color-29 weight-600 margin-b">{service.name}</h1>
-                                                        </Link>
-                                                        <p className="font-ks font-16 lineh-26 weight-500 color-30">Explore our specialized services under {service.name.toLowerCase()}.</p>
-                                                        <Link href={service.href} className="font-ks font-16 lineh-16 color-29 weight-700 margin-t d-inline-block laearnmore2">View Services <span><i className="fa-solid fa-arrow-right" /></span></Link>
-                                                    </div>
-                                                </div>
-                                                <div className="col-lg-6">
-                                                    <div className="service3-imag1">
-                                                        <img src="/assets/images/sectionimg/servicev1img1.webp" alt={service.name} />
-                                                    </div>
-                                                </div>
-                                            </div>
+                    {relatedCategories.length > 0 && (
+                        <div className="serviceleftblog-section-area section-padding8">
+                            <div className="container">
+                                <div className="row">
+                                    <div className="col-lg-7 m-auto">
+                                        <div className="sericeleft text-center margin-b60">
+                                            <h1 className="font-lora font-40 lineh-50 weight-600 color-29">Explore Related Services</h1>
                                         </div>
                                     </div>
-                                ))}
+                                </div>
+                                <div className="row g-4">
+                                    {relatedCategories.map((service, index) => (
+                                        <div key={index} className="col-lg-4 col-md-6">
+                                            <div className="related-service-card h-100">
+                                                <Link href={service.href} className="d-block h-100 text-decoration-none">
+                                                    <div className="related-service-image">
+                                                        <img src={service.image} alt={service.name} className="img-fluid w-100" />
+                                                    </div>
+                                                    <div className="related-service-content p-4">
+                                                        <h3 className="font-lora font-20 lineh-28 weight-600 color-29 mb-3">{service.name}</h3>
+                                                        <p className="font-ks font-15 lineh-24 weight-500 color-30 mb-3" style={{display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical', overflow: 'hidden'}}>Explore our specialized services under {service.name.toLowerCase()}.</p>
+                                                        <span className="font-ks font-14 lineh-16 weight-600 color-29 d-inline-flex align-items-center">
+                                                            View Details <i className="fa-solid fa-arrow-right ms-2"></i>
+                                                        </span>
+                                                    </div>
+                                                </Link>
+                                            </div>
+                                        </div>
+                                    ))}
+                                </div>
                             </div>
                         </div>
-                    </div>
+                    )}
                     {/*===== FAQ STARTS=======*/}
                     <div className="faq-section-area section-padding5 otherbg">
                         <img src="/assets/images/elementor/elementor23.webp" alt="" className="elementor24" />

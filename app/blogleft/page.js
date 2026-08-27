@@ -3,35 +3,8 @@
 import VideoPopup from "@/components/elements/VideoPopup"
 import Layout from "@/components/layout/Layout"
 import Link from "next/link"
-import { useRef } from "react"
-import { useWeb3Form } from "@/hooks/useWeb3Form"
 
 export default function BlogLeftPage() {
-    const commentFormRef = useRef(null);
-    const { submitForm, isSubmitting, submitStatus, submitMessage } = useWeb3Form('blog_comment');
-
-    const handleCommentSubmit = async (e) => {
-        e.preventDefault();
-        const form = commentFormRef.current;
-        if (!form) return;
-
-        const formData = new FormData(form);
-        const data = {
-            first_name: formData.get('first_name') || '',
-            last_name: formData.get('last_name') || '',
-            email: formData.get('email') || '',
-            phone: formData.get('phone') || '',
-            subject: formData.get('subject') || '',
-            message: formData.get('message') || '',
-            page_url: typeof window !== 'undefined' ? window.location.href : '',
-        };
-
-        const result = await submitForm(data);
-
-        if (result.success) {
-            form.reset();
-        }
-    };
 
     return (
         <>
@@ -190,7 +163,6 @@ export default function BlogLeftPage() {
                                         <div className="alex alex1">
                                             <img src="/assets/images/icons/cmnt1.svg" alt="" />
                                             <Link href="#" className="color-29">
-                                                <p className="font-ks font-16 lineh-24 weight-600 color-29">2 Comments</p>
                                             </Link>
                                         </div>
                                     </div>
@@ -325,106 +297,6 @@ export default function BlogLeftPage() {
                                         </div>
                                     </div>
                                     <div className="boredr30 borderpadding1" />
-                                    <h1 className="font-24 weight-600 color-29 font-lora ">Blog Comments (2)</h1>
-                                    <div className="reply-section-area margin-b30 margin-t32">
-                                        <div className="replyfleex-area">
-                                            <div className="repl-boxarea">
-                                                <div className="replyimg">
-                                                    <img src="/assets/images/sectionimg/replyimg1.webp" alt="" />
-                                                </div>
-                                                <div className="reply-text">
-                                                    <Link href="#" className="color-29">
-                                                        <h1 className="font-lora font-20 lineh-20 weight-600 color-29 margin-b13">
-                                                            Matthew Larson</h1>
-                                                    </Link>
-                                                    <Link href="#" className="color-30">
-                                                        <p className="font-ks font-16 lineh-26 weight-500 color-30">08 Jan 2023</p>
-                                                    </Link>
-                                                </div>
-                                            </div>
-                                            <Link href="#"><span className="font-ks font-16 weight-600 color-29 lineh-20"><i className="fa-solid fa-reply" />Reply</span></Link>
-                                        </div>
-                                        <p className="font-ks font-16 lineh-26 weight-500 color-30 ">As a small business owner, I was
-                                            struggling to identify the best growth strategies. Your Consulting Firm Name] provided
-                                            game-changing insights that not only increased my revenue but also helped me optimize my
-                                            operations. </p>
-                                    </div>
-                                    <div className="reply-section-area">
-                                        <div className="replyfleex-area">
-                                            <div className="repl-boxarea">
-                                                <div className="replyimg">
-                                                    <img src="/assets/images/sectionimg/replyiimg2.webp" alt="" />
-                                                </div>
-                                                <div className="reply-text">
-                                                    <Link href="#" className="color-29">
-                                                        <h1 className="font-lora font-20 lineh-20 weight-600 color-29 margin-b13">Sergio
-                                                            Daugherty</h1>
-                                                    </Link>
-                                                    <Link href="#" className="color-30">
-                                                        <p className="font-ks font-16 lineh-26 weight-500 color-30">08 Jan 2023</p>
-                                                    </Link>
-                                                </div>
-                                            </div>
-                                            <span className="font-ks font-16 weight-600 color-29 lineh-20"><i className="fa-solid fa-reply" />Reply</span>
-                                        </div>
-                                        <p className="font-ks font-16 lineh-26 weight-500 color-30 ">As a small business owner, I was
-                                            struggling to identify the best growth strategies. Your Consulting Firm Name] provided
-                                            game-changing insights that not only increased my revenue but also helped me optimize my
-                                            operations. </p>
-                                    </div>
-                                    <div className="blogontact-section-area">
-                                        <h1 className="font-24 weight-600 color-29 font-lora margin-b">Leave a Reply</h1>
-                                        <p className="font-ks font-16 lineh-26 weight-500 color-30">Provide clear contact information,
-                                            including phone number, email, and address.</p>
-                                        <div className="row">
-                                            <form ref={commentFormRef} onSubmit={handleCommentSubmit} noValidate>
-                                                <div className="col-lg-6">
-                                                    <div className="bloginput">
-                                                        <input type="text" name="first_name" placeholder="First Name" required />
-                                                    </div>
-                                                </div>
-                                                <div className="col-lg-6">
-                                                    <div className="bloginput">
-                                                        <input type="text" name="last_name" placeholder="Last Name" className="font-ks" required />
-                                                    </div>
-                                                </div>
-                                                <div className="col-lg-6">
-                                                    <div className="bloginput">
-                                                        <input type="email" name="email" placeholder="Email" className="font-ks" required />
-                                                    </div>
-                                                </div>
-                                                <div className="col-lg-6">
-                                                    <div className="bloginput">
-                                                        <input type="tel" name="phone" placeholder="Phone" className="font-ks" />
-                                                    </div>
-                                                </div>
-                                                <div className="col-lg-12">
-                                                    <div className="bloginput">
-                                                        <input type="text" name="subject" placeholder="Subject" className="font-ks" required />
-                                                    </div>
-                                                </div>
-                                                <div className="col-lg-12">
-                                                    <div className="bloginput">
-                                                        <textarea name="message" cols={30} rows={10} placeholder="Message" className="font-ks" required></textarea>
-                                                    </div>
-                                                </div>
-                                                {submitStatus && (
-                                                    <div className="col-lg-12">
-                                                        <div className={`form-message ${submitStatus}`} style={{ marginTop: '16px', padding: '12px', borderRadius: '4px', backgroundColor: submitStatus === 'success' ? '#d4edda' : '#f8d7da', color: submitStatus === 'success' ? '#155724' : '#721c24' }}>
-                                                            {submitMessage}
-                                                        </div>
-                                                    </div>
-                                                )}
-                                                <div className="col-lg-12 text-right">
-                                                    <div className="textbtn">
-                                                        <button type="submit" className="quitobtn font-ks font-16 lineh-16 weight-700 color text-right" disabled={isSubmitting}>
-                                                            {isSubmitting ? 'Submitting...' : 'Submit Now'} <span><i className="fa-solid fa-arrow-right" /></span>
-                                                        </button>
-                                                    </div>
-                                                </div>
-                                            </form>
-                                        </div>
-                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -516,8 +388,7 @@ export default function BlogLeftPage() {
                         <div className="row align-items-center">
                             <div className="col-lg-6">
                                 <div className="cta5-auhtor6-area">
-                                    <h1 className="font-lora font-48 lineh-52 color weight-600 margin-b text-capitalize">Get expert Law
-                                        advice on criminal strategies</h1>
+                                    <h1 className="font-lora font-48 lineh-52 color weight-600 margin-b text-capitalize">Make Smarter Financial Decisions</h1>
                                     <p className="font-ks font-16 lineh-26 weight-500 color-21">We believe that informed clients make
                                         better Law decisions. As part of our service, we'll provide educational resources and
                                         workshops to help.</p>
@@ -526,7 +397,7 @@ export default function BlogLeftPage() {
                             <div className="col-lg-2" />
                             <div className="col-lg-4">
                                 <div className="cta5-btn5-sexction">
-                                    <Link href="/contact1" className="theme6-btn6 bakgrnd5 font-ks lineh-16 weight-700 color font-16">Get Law Advice
+                                    <Link href="/contact1" className="theme6-btn6 bakgrnd5 font-ks lineh-16 weight-700 color font-16">Book a Consultation
                                         <span><i className="fa-solid fa-arrow-right" /></span></Link>
                                     <Link href="/contact2" className="theme6-btn6 backgrnd6 font-ks lineh-16 weight-700 color-29 font-16">Contact Us
                                         <span><i className="fa-solid fa-arrow-right" /></span></Link>

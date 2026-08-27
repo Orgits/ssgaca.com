@@ -1,12 +1,11 @@
-
 import VideoPopup from "@/components/elements/VideoPopup"
 import Layout from "@/components/layout/Layout"
 import Link from "next/link"
-export default function Home() {
+
+export default function BlogMiddlePage() {
 
     return (
         <>
-
             <Layout headerStyle={1} footerStyle={2} breadcrumbTitle="Blog Middle">
                 <div>
                     <div className="blogleft-section-area section-padding5">
@@ -36,7 +35,6 @@ export default function Home() {
                                             <div className="alex alex1">
                                                 <img src="/assets/images/icons/cmnt1.svg" alt="" />
                                                 <Link href="#" className="color-29">
-                                                    <p className="font-ks font-16 lineh-24 weight-600 color-29">2 Comments</p>
                                                 </Link>
                                             </div>
                                         </div>
@@ -44,7 +42,7 @@ export default function Home() {
                                             And Leadership Consulting</h1>
                                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">It is important for leaders
                                             to pause and brainstorm ideas to help employees rejuvenate. Companies often believe that
-                                            devoting work hours to team socialization is a waste of time. Let us consider a situation.
+                                            devoting work hours to team socializing is a waste of time. Let us consider a situation.
                                             Imagine a book with no spaces. Yes, all the words put together with the aim to make sense
                                             and deliver knowledge but without spaces. Will it be of any use? What value can it provide
                                             one it? All it can lead to is stress and confusion. Hence, it is important to take breaks.
@@ -171,209 +169,117 @@ export default function Home() {
                                             </div>
                                         </div>
                                         <div className="boredr30 borderpadding1" />
-                                        <h1 className="font-24 weight-600 color-29 font-lora ">Blog Comments (2)</h1>
-                                        <div className="reply-section-area margin-b30 margin-t32">
-                                            <div className="replyfleex-area">
-                                                <div className="repl-boxarea">
-                                                    <div className="replyimg">
-                                                        <img src="/assets/images/sectionimg/replyimg1.webp" alt="" />
-                                                    </div>
-                                                    <div className="reply-text">
-                                                        <Link href="#" className="color-29">
-                                                            <h1 className="font-lora font-20 lineh-20 weight-600 color-29 margin-b13">
-                                                                Matthew Larson</h1>
-                                                        </Link>
-                                                        <Link href="#" className="color-30">
-                                                            <p className="font-ks font-16 lineh-26 weight-500 color-30">08 May 2023</p>
-                                                        </Link>
-                                                    </div>
-                                                </div>
-                                                <Link href="#" className="color-30"><span className="font-ks font-16 weight-600 color-29 lineh-20"><i className="fa-solid fa-reply" />Reply</span></Link>
-                                            </div>
-                                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">As a small business owner, I was
-                                                struggling to identify the best growth strategies. Your Consulting Firm Name] provided
-                                                game-changing insights that not only increased my revenue but also helped me optimize my
-                                                operations. </p>
-                                        </div>
-                                        <div className="reply-section-area">
-                                            <div className="replyfleex-area">
-                                                <div className="repl-boxarea">
-                                                    <div className="replyimg">
-                                                        <img src="/assets/images/sectionimg/replyiimg2.webp" alt="" />
-                                                    </div>
-                                                    <div className="reply-text">
-                                                        <Link href="#" className="color-29">
-                                                            <h1 className="font-lora font-20 lineh-20 weight-600 color-29 margin-b13">Sergio
-                                                                Daugherty</h1>
-                                                        </Link>
-                                                        <Link href="#" className="color-30">
-                                                            <p className="font-ks font-16 lineh-26 weight-500 color-30">08 Sep 2023</p>
-                                                        </Link>
-                                                    </div>
-                                                </div>
-                                                <span className="font-ks font-16 weight-600 color-29 lineh-20"><i className="fa-solid fa-reply" />Reply</span>
-                                            </div>
-                                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">As a small business owner, I was
-                                                struggling to identify the best growth strategies. Your Consulting Firm Name] provided
-                                                game-changing insights that not only increased my revenue but also helped me optimize my
-                                                operations. </p>
-                                        </div>
-                                        <div className="blogontact-section-area">
-                                            <h1 className="font-24 weight-600 color-29 font-lora margin-b">Leave a Reply</h1>
-                                            <p className="font-ks font-16 lineh-26 weight-500 color-30">Provide clear contact information,
-                                                including phone number, email, and address.</p>
-                                            <div className="row">
-                                                <div className="col-lg-6">
-                                                    <div className="bloginput">
-                                                        <input type="text" placeholder="First Name" />
-                                                    </div>
-                                                </div>
-                                                <div className="col-lg-6">
-                                                    <div className="bloginput">
-                                                        <input type="text" placeholder="Last Name" className="font-ks" />
-                                                    </div>
-                                                </div>
-                                                <div className="col-lg-6">
-                                                    <div className="bloginput">
-                                                        <input type="email" placeholder="Email" className="font-ks" />
-                                                    </div>
-                                                </div>
-                                                <div className="col-lg-6">
-                                                    <div className="bloginput">
-                                                        <input type="number" placeholder="Phone" className="font-ks" />
-                                                    </div>
-                                                </div>
-                                                <div className="col-lg-12">
-                                                    <div className="bloginput">
-                                                        <input type="text" placeholder="Subject" className="font-ks" />
-                                                    </div>
-                                                </div>
-                                                <div className="col-lg-12">
-                                                    <div className="bloginput">
-                                                        <textarea cols={30} rows={10} placeholder="Message" className="font-ks" />
-                                                    </div>
-                                                </div>
-                                                <div className="col-lg-12 text-right">
-                                                    <div className="textbtn">
-                                                        <button type="submit" className="quitobtn font-ks font-16 lineh-16 weight-700 color text-right">Submit
-                                                            Now <span><i className="fa-solid fa-arrow-right" /></span></button>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
                                     </div>
                                 </div>
                             </div>
                         </div>
-                    </div>
-                    {/*===== BLOGLEFT  END=======*/}
-                    {/*===== BLOGLEFT BLOG STARTS=======*/}
-                    <div className="blogleft-blog-section-area section-padding8">
-                        <div className="container">
-                            <div className="row">
-                                <div className="col-lg-6 m-auto">
-                                    <div className="blog-left-header text-center margin-b60">
-                                        <h1 className="font-lora font-40 lineh-50 weight-600 color-29">Read Our More Blog</h1>
-                                    </div>
-                                </div>
-                            </div>
-                            <div className="row">
-                                <div className="col-lg-4 col-md-6">
-                                    <div className="blog1-boxarea">
-                                        <div className="blog1-img">
-                                            <img src="/assets/images/sectionimg/blog4.webp" alt="" />
-                                        </div>
-                                        <div className="blog1-padding">
-                                            <div className="blog1-text">
-                                                <img src="/assets/images/icons/vector1.webp" alt="" />
-                                                <Link href="#" className="color-ni">
-                                                    <p className="font-Ks font-16 weight-500 color-ni lineh-26">02 Nov 2023</p>
-                                                </Link>
-                                            </div>
-                                            <Link href="/blogmiddle" className="font-lora font-24 lineh-30 weight-500 color-ni margin-b d-inline-block link-hover">Investment
-                                                strategies: Building wealth with confidence</Link>
-                                            <p className="font-16 font-Ks lineh-26 weight-500 color-26 margin-b">We take pride in the
-                                                success stories of our clients and the trust they place in consult.</p>
-                                            <Link href="/blogmiddle" className="font-Ks font-16 lineh-16 color-29 weight-700  d-inline-block laearnmore2">Learn
-                                                More <span><i className="fa-solid fa-arrow-right-long" /></span></Link>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="col-lg-4 col-md-6">
-                                    <div className="blog1-boxarea">
-                                        <div className="blog1-img">
-                                            <img src="/assets/images/sectionimg/blog5.webp" alt="" />
-                                        </div>
-                                        <div className="blog1-padding">
-                                            <div className="blog1-text">
-                                                <img src="/assets/images/icons/vector1.webp" alt="" />
-                                                <Link href="#" className="color-ni">
-                                                    <p className="font-Ks font-16 weight-500 color-ni lineh-26">02 Nov 2023</p>
-                                                </Link>
-                                            </div>
-                                            <Link href="/blogmiddle" className="font-lora font-24 lineh-30 weight-500 color-ni margin-b d-inline-block link-hover">Retirement
-                                                planning: Securing your golden years</Link>
-                                            <p className="font-16 font-Ks lineh-26 weight-500 color-26 margin-b">We take pride in the
-                                                success stories of our clients and the trust they place in consult.</p>
-                                            <Link href="/blogmiddle" className="font-Ks font-16 lineh-16 color-29 weight-700  d-inline-block laearnmore2">Learn
-                                                More <span><i className="fa-solid fa-arrow-right-long" /></span></Link>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="col-lg-4 col-md-6">
-                                    <div className="blog1-boxarea">
-                                        <div className="blog1-img">
-                                            <img src="/assets/images/sectionimg/blog6.webp" alt="" />
-                                        </div>
-                                        <div className="blog1-padding">
-                                            <div className="blog1-text">
-                                                <img src="/assets/images/icons/vector1.webp" alt="" />
-                                                <Link href="#" className="color-ni">
-                                                    <p className="font-Ks font-16 weight-500 color-ni lineh-26">02 Nov 2023</p>
-                                                </Link>
-                                            </div>
-                                            <Link href="/blogmiddle" className="font-lora font-24 lineh-30 weight-500 color-ni margin-b d-inline-block link-hover">Building
-                                                an emergency fund: Financial safety net consult</Link>
-                                            <p className="font-16 font-Ks lineh-26 weight-500 color-26 margin-b">We take pride in the
-                                                success stories of our clients and the trust they place in consult.</p>
-                                            <Link href="/blogmiddle" className="font-Ks font-16 lineh-16 color-29 weight-700  d-inline-block laearnmore2">Learn
-                                                More <span><i className="fa-solid fa-arrow-right-long" /></span></Link>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    {/*===== BLOGLEFT BLOG END=======*/}
-                    {/*===== CTA STARST=======*/}
-                    <div className="cta5-section-area section-padding4">
-                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors72" />
-                        <div className="container">
-                            <div className="row align-items-center">
-                                <div className="col-lg-6">
-                                    <div className="cta5-auhtor6-area">
-                                        <h1 className="font-lora font-48 lineh-52 color weight-600 margin-b text-capitalize">Get expert Law
-                                            advice on criminal strategies</h1>
-                                        <p className="font-ks font-16 lineh-26 weight-500 color-21">We believe that informed clients make
-                                            better Law decisions. As part of our service, we'll provide educational resources and
-                                            workshops to help.</p>
-                                    </div>
-                                </div>
-                                <div className="col-lg-2" />
-                                <div className="col-lg-4">
-                                    <div className="cta5-btn5-sexction">
-                                        <Link href="/contact1" className="theme6-btn6 bakgrnd5 font-ks lineh-16 weight-700 color font-16">Get Law Advice
-                                            <span><i className="fa-solid fa-arrow-right" /></span></Link>
-                                        <Link href="/contact2" className="theme6-btn6 backgrnd6 font-ks lineh-16 weight-700 color-29 font-16">Contact Us
-                                            <span><i className="fa-solid fa-arrow-right" /></span></Link>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors73" />
                     </div>
                 </div>
-
+                {/*===== BLOGLEFT  END=======*/}
+                {/*===== BLOGLEFT BLOG STARTS=======*/}
+                <div className="blogleft-blog-section-area section-padding8">
+                    <div className="container">
+                        <div className="row">
+                            <div className="col-lg-6 m-auto">
+                                <div className="blog-left-header text-center margin-b60">
+                                    <h1 className="font-lora font-40 lineh-50 weight-600 color-29">Read Our More Blog</h1>
+                                </div>
+                            </div>
+                        </div>
+                        <div className="row">
+                            <div className="col-lg-4 col-md-6">
+                                <div className="blog1-boxarea">
+                                    <div className="blog1-img">
+                                        <img src="/assets/images/sectionimg/blog4.webp" alt="" />
+                                    </div>
+                                    <div className="blog1-padding">
+                                        <div className="blog1-text">
+                                            <img src="/assets/images/icons/vector1.webp" alt="" />
+                                            <Link href="#" className="color-ni">
+                                                <p className="font-Ks font-16 weight-500 color-ni lineh-26">02 Nov 2023</p>
+                                            </Link>
+                                        </div>
+                                        <Link href="/blogmiddle" className="font-lora font-24 lineh-30 weight-500 color-ni margin-b d-inline-block link-hover">Investment
+                                            strategies: Building wealth with confidence</Link>
+                                        <p className="font-16 font-Ks lineh-26 weight-500 color-26 margin-b">We take pride in the
+                                            success stories of our clients and the trust they place in consult.</p>
+                                        <Link href="/blogmiddle" className="font-Ks font-16 lineh-16 color-29 weight-700  d-inline-block laearnmore2">Learn
+                                            More <span><i className="fa-solid fa-arrow-right-long" /></span></Link>
+                                    </div>
+                                </div>
+                            </div>
+                            <div className="col-lg-4 col-md-6">
+                                <div className="blog1-boxarea">
+                                    <div className="blog1-img">
+                                        <img src="/assets/images/sectionimg/blog5.webp" alt="" />
+                                    </div>
+                                    <div className="blog1-padding">
+                                        <div className="blog1-text">
+                                            <img src="/assets/images/icons/vector1.webp" alt="" />
+                                            <Link href="#" className="color-ni">
+                                                <p className="font-Ks font-16 weight-500 color-ni lineh-26">02 Nov 2023</p>
+                                            </Link>
+                                        </div>
+                                        <Link href="/blogmiddle" className="font-lora font-24 lineh-30 weight-500 color-ni margin-b d-inline-block link-hover">Retirement
+                                            planning: Securing your golden years</Link>
+                                        <p className="font-16 font-Ks lineh-26 weight-500 color-26 margin-b">We take pride in the
+                                            success stories of our clients and the trust they place in consult.</p>
+                                        <Link href="/blogmiddle" className="font-Ks font-16 lineh-16 color-29 weight-700  d-inline-block laearnmore2">Learn
+                                            More <span><i className="fa-solid fa-arrow-right-long" /></span></Link>
+                                    </div>
+                                </div>
+                            </div>
+                            <div className="col-lg-4 col-md-6">
+                                <div className="blog1-boxarea">
+                                    <div className="blog1-img">
+                                        <img src="/assets/images/sectionimg/blog6.webp" alt="" />
+                                    </div>
+                                    <div className="blog1-padding">
+                                        <div className="blog1-text">
+                                            <img src="/assets/images/icons/vector1.webp" alt="" />
+                                            <Link href="#" className="color-ni">
+                                                <p className="font-Ks font-16 weight-500 color-ni lineh-26">02 Nov 2023</p>
+                                            </Link>
+                                        </div>
+                                        <Link href="/blogmiddle" className="font-lora font-24 lineh-30 weight-500 color-ni margin-b d-inline-block link-hover">Building
+                                            an emergency fund: Financial safety net consult</Link>
+                                        <p className="font-16 font-Ks lineh-26 weight-500 color-26 margin-b">We take pride in the
+                                            success stories of our clients and the trust they place in consult.</p>
+                                        <Link href="/blogmiddle" className="font-Ks font-16 lineh-16 color-29 weight-700  d-inline-block laearnmore2">Learn
+                                            More <span><i className="fa-solid fa-arrow-right-long" /></span></Link>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                {/*===== BLOGLEFT BLOG END=======*/}
+                {/*===== CTA STARST=======*/}
+                <div className="cta5-section-area section-padding4">
+                    <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors72" />
+                    <div className="container">
+                        <div className="row align-items-center">
+                            <div className="col-lg-6">
+                                <div className="cta5-auhtor6-area">
+                                    <h1 className="font-lora font-48 lineh-52 color weight-600 margin-b text-capitalize">Make Smarter Financial Decisions</h1>
+                                    <p className="font-ks font-16 lineh-26 weight-500 color-21">We believe that informed clients make
+                                        better Law decisions. As part of our service, we'll provide educational resources and
+                                        workshops to help.</p>
+                                </div>
+                            </div>
+                            <div className="col-lg-2" />
+                            <div className="col-lg-4">
+                                <div className="cta5-btn5-sexction">
+                                    <Link href="/contact1" className="theme6-btn6 bakgrnd5 font-ks lineh-16 weight-700 color font-16">Book a Consultation
+                                        <span><i className="fa-solid fa-arrow-right" /></span></Link>
+                                    <Link href="/contact2" className="theme6-btn6 backgrnd6 font-ks lineh-16 weight-700 color-29 font-16">Contact Us
+                                        <span><i className="fa-solid fa-arrow-right" /></span></Link>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors73" />
+                </div>
             </Layout>
         </>
     )
