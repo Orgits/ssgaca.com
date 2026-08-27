@@ -35,7 +35,7 @@ export const metadata = {
 const insights = [
     {
         title: "Union Budget 2024: Key Tax Highlights for Businesses",
-        date: "[SSGA TO PROVIDE DATE]",
+        date: "",
         category: "Tax Updates",
         href: "/insights/budget-2024-key-highlights",
         excerpt: "A comprehensive analysis of the key tax proposals in the Union Budget 2024 and their impact on corporate taxation, personal tax, and GST compliance.",
@@ -43,7 +43,7 @@ const insights = [
     },
     {
         title: "Transfer Pricing Documentation: Compliance Requirements & Best Practices",
-        date: "[SSGA TO PROVIDE DATE]",
+        date: "",
         category: "International Tax",
         href: "/insights/transfer-pricing-documentation",
         excerpt: "Understanding the mandatory documentation requirements for transfer pricing compliance in India and practical tips for maintaining contemporaneous records.",
@@ -51,7 +51,7 @@ const insights = [
     },
     {
         title: "GST Amnesty Scheme: Opportunity for Taxpayers to Regularize Past Non-Compliance",
-        date: "[SSGA TO PROVIDE DATE]",
+        date: "",
         category: "GST",
         href: "/insights/gst-amnesty-scheme",
         excerpt: "Overview of the GST amnesty scheme, eligibility criteria, procedural requirements, and strategic considerations for businesses with historical GST issues.",
@@ -59,7 +59,7 @@ const insights = [
     },
     {
         title: "NRI Tax Filing Simplified: A Complete Guide for FY 2023-24",
-        date: "[SSGA TO PROVIDE DATE]",
+        date: "",
         category: "NRI Services",
         href: "/insights/nri-tax-filing-guide",
         excerpt: "Step-by-step guide for NRIs on residential status determination, taxable income computation, DTAA benefits, and ITR filing requirements.",
@@ -67,7 +67,7 @@ const insights = [
     },
     {
         title: "Corporate Governance Best Practices for Private Companies",
-        date: "[SSGA TO PROVIDE DATE]",
+        date: "",
         category: "Corporate Compliance",
         href: "/insights/corporate-governance-private-companies",
         excerpt: "Essential governance frameworks, board processes, and compliance requirements for private limited companies under the Companies Act, 2013.",
@@ -75,7 +75,7 @@ const insights = [
     },
     {
         title: "Virtual CFO Services: When and Why Your Business Needs One",
-        date: "[SSGA TO PROVIDE DATE]",
+        date: "",
         category: "Accounting & Finance",
         href: "/insights/virtual-cfo-services-guide",
         excerpt: "Understanding the role of a Virtual CFO, engagement models, and how strategic financial leadership can drive growth for SMEs and startups.",

@@ -23,7 +23,7 @@ export default function Blog2() {
                                     <div className="blog2-ahtuor2 blog-2ahthor">
                                         <div className="blog-date-list margin-b">
                                             <img src="/assets/images/icons/daterange1.webp" alt="" />
-                                            <Link href="#" className="font-16 lineh-16 font-outfit weight-500 color ts">[SSGA TO PROVIDE DATE]</Link>
+                                            <Link href="#" className="font-16 lineh-16 font-outfit weight-500 color ts"></Link>
                                         </div>
                                         <Link href="/insights/budget-2024-key-highlights" className="ts">
                                             <h1 className="font-20 font-outfit color lineh-20 weight-600 margin-b ts">Union Budget 2024: Key Tax Highlights for Businesses</h1>
@@ -39,7 +39,7 @@ export default function Blog2() {
                                 <div className="blog2-ahtuor2">
                                     <div className="blog-date-list margin-b">
                                         <img src="/assets/images/icons/daterane.webp" alt="" className="ts" />
-                                        <Link href="#" className="font-16 lineh-16 font-outfit weight-500 color-17 ts">[SSGA TO PROVIDE DATE]</Link>
+                                        <Link href="#" className="font-16 lineh-16 font-outfit weight-500 color-17 ts"></Link>
                                     </div>
                                     <Link href="/insights/transfer-pricing-documentation">
                                         <h1 className="font-20 font-outfit color-17 lineh-20 weight-600 margin-b14 ts">Transfer Pricing Documentation: Compliance Requirements & Best Practices</h1>
@@ -52,7 +52,7 @@ export default function Blog2() {
                                 <div className="blog2-ahtuor2">
                                     <div className="blog-date-list margin-b">
                                         <img src="/assets/images/icons/daterane.webp" alt="" className="ts" />
-                                        <Link href="#" className="font-16 lineh-16 font-outfit weight-500 color-17 ts">[SSGA TO PROVIDE DATE]</Link>
+                                        <Link href="#" className="font-16 lineh-16 font-outfit weight-500 color-17 ts"></Link>
                                     </div>
                                     <Link href="/insights/gst-amnesty-scheme">
                                         <h1 className="font-20 font-outfit color-17 lineh-20 weight-600 margin-b14 ts">GST Amnesty Scheme: Opportunity for Taxpayers to Regularize Past Non-Compliance</h1>
