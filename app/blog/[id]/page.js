@@ -289,8 +289,11 @@ export default function BlogDetails() {
                             </div>
                         </div>
                     <img src="/assets/images/elementor/elementor72.webp" alt="" className="elementors73" />
-                    </div>
-            </Layout>
-        </>
+                </div>
+            </div>
+            </>
+        )}
+    </Layout>
+</>
     )
 }
